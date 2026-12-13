@@ -333,6 +333,9 @@
   .rbox ul.titles{list-style:none;padding:0;margin-top:10px;display:grid;gap:6px}
   .rbox ul.titles li{background:rgba(217,248,74,.08);border:1px solid rgba(217,248,74,.25);border-radius:10px;padding:7px 10px}
   .rbox ul.titles li::before{content:"🏆 "}
+  .rbox ul.awards li::before{content:"🏅 "}
+  .rbox ul.awards li{background:rgba(242,179,61,.08);border-color:rgba(242,179,61,.3)}
+  .pbg{font-size:11px;font-weight:700;letter-spacing:1.2px;color:var(--muted);text-transform:uppercase;margin-top:8px}
   .radar{width:100%;max-width:340px;display:block;margin:0 auto}
   .radar .rg{fill:none;stroke:var(--line)} .radar .ax{stroke:var(--line)}
   .radar .ar{fill:rgba(217,248,74,.22);stroke:var(--accent);stroke-width:2}
@@ -966,9 +969,14 @@ function splitDonut(sp) {
   return `<div class="donut" style="background:conic-gradient(var(--bat) 0 ${a}%,var(--bowl) ${a}% ${b}%,var(--panel3) ${b}% 100%)"><div><b>${Math.round((sp.fours + sp.sixes) / tot * 100)}%</b><span>in boundaries</span></div></div>
     <div class="legend col"><span><i style="background:var(--bat)"></i>Fours: ${sp.fours.toLocaleString('en-IN')} runs</span><span><i style="background:var(--bowl)"></i>Sixes: ${sp.sixes.toLocaleString('en-IN')} runs</span><span><i style="background:var(--panel3)"></i>Running: ${sp.other.toLocaleString('en-IN')} runs</span></div>`;
 }
-function pctBars(pct) {
-  return Object.entries(pct || {}).filter(([, v]) => v != null).map(([k, v]) =>
-    `<div class="pb"><span>${esc(k)}</span><div><i style="width:${v}%" class="${v >= 75 ? 'hi' : v < 35 ? 'lo' : ''}"></i></div><b>${v}%</b></div>`).join('');
+function pctBars(pct, groups) {
+  const names = { bat: '🏏 Batting', bowl: '🎯 Bowling', field: '🧤 Fielding' };
+  return ['bat', 'bowl', 'field'].map(g => {
+    const rows = Object.entries(pct || {}).filter(([k, v]) => v != null && (groups?.[k] || 'field') === g);
+    if (!rows.length) return '';
+    return `<div class="pbg">${names[g]}</div>` + rows.map(([k, v]) =>
+      `<div class="pb"><span>${esc(k)}</span><div><i style="width:${v}%" class="${v >= 75 ? 'hi' : v < 35 ? 'lo' : ''}"></i></div><b>${v}%</b></div>`).join('');
+  }).join('');
 }
 function reportView(p) {
   const a = reportFor(p);
@@ -986,7 +994,9 @@ function reportView(p) {
     <div class="rnums">${nums.map(([k, v]) => `<div><b>${f(v)}</b><span>${k}</span></div>`).join('')}</div>
     <div class="rgrid">
       <section class="rbox"><h4>Compared with the other 39 players</h4>${radarChart(a.pct)}
-        <div class="pbs">${pctBars(a.pct)}</div><div class="hint">% = share of comparable players in this auction he beats</div></section>
+        <div class="pbs">${pctBars(a.pct, a.pct_group)}</div>
+        <div class="hint">Each bar shows how many players in this auction he beats at that skill. 90% means he's better than 9 out of 10.
+          Batting skills are compared with batters, bowling skills with bowlers. "Dots bowled" means balls he bowls that the batter can't score off.</div></section>
       <section class="rbox"><h4>✅ Strengths</h4>${list(a.strengths, 'good')}
         <h4>⚠️ Watch out</h4>${list(a.cautions, 'warn')}
         <h4>🎯 How he helps the team</h4>${list(a.uses, 'use')}
@@ -1001,7 +1011,9 @@ function reportView(p) {
     <div class="rgrid">
       <section class="rbox"><h4>🏆 Leadership & titles</h4><p>${esc(a.leadership || '')}</p>
         ${a.titles?.length ? `<ul class="titles">${a.titles.slice(0, 6).map(t => `<li>${esc(t)}</li>`).join('')}</ul>
-          ${a.titles.length > 6 ? `<div class="hint">and ${a.titles.length - 6} more title${a.titles.length - 6 > 1 ? 's' : ''}</div>` : ''}` : ''}</section>
+          ${a.titles.length > 6 ? `<div class="hint">and ${a.titles.length - 6} more title${a.titles.length - 6 > 1 ? 's' : ''}</div>` : ''}` : ''}
+        ${a.awards?.length ? `<h4>🏅 Tournament awards</h4><ul class="titles awards">${a.awards.slice(0, 8).map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+          ${a.awards.length > 8 ? `<div class="hint">and ${a.awards.length - 8} more</div>` : ''}` : ''}</section>
       <section class="rbox"><h4>🧤 Fielding</h4><p>${esc(a.fielding)}</p></section>
     </div>
     <div class="hint">Source: CricHeroes career and match data. Generated automatically, so check anything that looks off.</div>
