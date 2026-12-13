@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CSPL Auction</title>
+<link rel="stylesheet" href="assets/fonts.css">
 <style>
   :root{--bg:#0b1020;--panel:#151b31;--panel2:#1d2542;--line:#283160;--text:#e8ecf8;--muted:#8a93b2;--accent:#ffcc33;--ok:#22c55e;--bad:#ef4444}
   *{box-sizing:border-box}
@@ -205,11 +206,166 @@
   #toast.show{opacity:1}
   .keys{font-size:12px;color:var(--muted)}
   kbd{background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:inherit}
+
+  /* ================= Theme: flat charcoal + lime, condensed headings ================= */
+  :root{--bg:#0C0D10;--panel:#15171C;--panel2:#1C1F26;--panel3:#252933;--line:#2A2E38;--text:#F4F2EC;--muted:#A3A8B4;--dim:#858B99;
+        --accent:#D9F84A;--ok:#4FE0A8;--bad:#FF7A85;--warn:#F2B33D;
+        --bat:#F2B33D;--wk:#3DD6A3;--ar:#A68BFA;--bowl:#FF7A85;
+        --cd:'Barlow Condensed','Arial Narrow',Impact,sans-serif}
+  body{font-family:Inter,"Segoe UI",system-ui,sans-serif;background:var(--bg)}
+  button{background:var(--panel2);border-color:var(--line);font-weight:600}
+  button:hover:not(:disabled){filter:none;background:var(--panel3)}
+  button.primary{background:var(--accent);color:#0C0D10;font-weight:800}
+  button.primary:hover:not(:disabled){background:#C6E83A}
+  input,textarea,select{background:#0F1014;border-color:var(--line)}
+  *{scrollbar-color:#343947 transparent}
+  ::-webkit-scrollbar-thumb{background:#343947}
+
+  /* top bar */
+  header{position:sticky;top:0;z-index:30;padding:0 28px;gap:24px;background:rgba(12,13,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid #23262E}
+  .logo{display:flex;align-items:center;gap:12px;padding:10px 0;flex:1}
+  .mark{width:44px;height:44px;border-radius:10px;background:var(--accent);color:#0C0D10;font-family:var(--cd);font-weight:800;font-size:14px;letter-spacing:.5px;display:flex;align-items:center;justify-content:center}
+  header h1{flex:none;color:var(--text);font-family:var(--cd);font-weight:800;font-size:26px;letter-spacing:2px;line-height:1}
+  header h1 small{display:block;font-family:Inter,sans-serif;font-size:10px;letter-spacing:1.6px;color:var(--muted);font-weight:700;margin-top:4px}
+  nav{gap:22px}
+  nav button{border:0;border-bottom:2px solid transparent;border-radius:0;padding:21px 2px 19px;color:var(--muted);font-size:14px}
+  nav button:hover:not(:disabled){background:none;color:var(--text)}
+  nav button.active{background:none;color:var(--text);border-bottom-color:var(--accent)}
+  header > button{background:none;border-color:var(--line)}
+  main{padding:22px 28px}
+
+  /* condensed display type */
+  .tname,.bidbox .amount,.pinfo h2,.stats b,.bidbtn,.tiles b,.fname b,.fstats b,.fmore b,.idle h2,.box h3,#stamp .t,.hero h1,.vs b,.htile b{font-family:var(--cd);font-weight:800;letter-spacing:.5px}
+
+  /* team panels */
+  .team{border:1px solid var(--line);border-top:6px solid var(--c);background:var(--panel)}
+  .team.leading{border:2px solid var(--c);border-top-width:6px;box-shadow:none}
+  .tname{color:var(--text);text-transform:uppercase;font-size:28px;line-height:1}
+  .tlogo{border-radius:10px;border-width:0}
+  .stats div{background:var(--panel2);border:1px solid var(--line)}
+  .stats b{font-size:24px}
+  .ticks{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px}
+  .ticks i{height:8px;border-radius:2px;background:var(--line)}
+  .ticks i.x{background:var(--c)}
+  .squad li{border-bottom:0;border-radius:8px;align-items:center}
+  .squad li:nth-child(odd){background:rgba(255,255,255,.025)}
+  .squad .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:middle}
+  .r-bat{--rc:var(--bat)}.r-wk{--rc:var(--wk)}.r-ar{--rc:var(--ar)}.r-bowl{--rc:var(--bowl)}
+  .dot{background:var(--rc,var(--dim))}
+  .bidbtn{background:color-mix(in srgb,var(--c) 82%,#000);font-size:32px;line-height:1;text-shadow:none;border-radius:12px}
+  .bidbtn small{font-family:Inter,sans-serif;font-weight:600;margin-top:4px}
+  .bidbtn:disabled{opacity:1;font-size:24px;background:var(--panel2);border:1px solid var(--line);color:var(--muted)}
+  .bidbtn.lead:disabled{background:transparent;border:2px solid var(--c);color:var(--text);animation:none}
+
+  /* stage */
+  .pcard,.face{--tier:var(--accent)}
+  .pcard{background:var(--panel);border:1px solid var(--line);box-shadow:none}
+  .pcard.t-gold{--tier:var(--accent)}
+  .face.t-gold{--tier:var(--accent)}
+  .face{box-shadow:0 0 60px -20px var(--tier);background:var(--panel)}
+  .face.back{background:var(--panel)}
+  .pimg.ini,.fimg.ini,.bimg.ini,.avatar{background:var(--panel3);color:var(--accent)}
+  .tier{background:var(--rc,var(--accent));color:#0C0D10}
+  .role{background:var(--panel3)}
+  .role.alt{background:rgba(61,214,163,.12);color:var(--wk)}
+  .badges span{background:rgba(242,179,61,.14);color:var(--bat)}
+  .badges span:nth-child(2n){background:rgba(166,139,250,.15);color:var(--ar)}
+  .tiles div,.fmore.smore div{background:var(--panel2);border-color:var(--line)}
+  .bidbox{background:var(--panel);border:2px solid var(--c)}
+  .bidbox .amount{color:var(--text);font-size:64px}
+  .bidbox .lbl{font-weight:700;letter-spacing:1.6px;font-size:11px}
+  .timer{background:var(--panel2);border-color:var(--line)}
+  #timerbar{background:var(--accent)}
+  #timerbar.warn{background:var(--warn)}
+  #timerbar.hot{background:var(--bad)}
+  #timertxt{color:#0C0D10;mix-blend-mode:normal;font-family:var(--cd);font-size:18px;letter-spacing:1px}
+  .controls .sold{background:var(--accent);color:#0C0D10}
+  .idle{background:var(--panel);border:1px solid var(--line)}
+  .box{background:var(--panel);border-color:var(--line);border-radius:16px}
+  .pill.sold{background:rgba(79,224,168,.14);color:var(--ok)}
+  .pill.unsold{background:rgba(255,122,133,.12);color:var(--bad)}
+  .pill.pending{background:var(--panel3);color:var(--muted)}
+  .filters button.active{background:var(--accent);color:#0C0D10}
+  .plink:hover{color:var(--accent)}
+  #toast{background:var(--panel2);border-color:var(--accent);color:var(--text)}
+  #modal{background:rgba(8,9,12,.86)}
+  .bhead{color:var(--accent);border-color:var(--accent);font-family:var(--cd);font-size:20px}
+  .fname b{color:var(--accent)}
+
+  /* scouting report */
+  .mtoggle{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px}
+  .mtoggle button{border:0;background:none;color:var(--muted);padding:8px 16px}
+  .mtoggle button.on{background:var(--accent);color:#0C0D10}
+  .report{width:min(1000px,86vw);max-height:78vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:14px}
+  .rhead{display:flex;gap:18px;align-items:center}
+  .rimg{width:110px;height:110px;border-radius:16px;object-fit:cover;object-position:center top;flex-shrink:0}
+  .rimg.ini{display:flex;align-items:center;justify-content:center;background:var(--panel3);color:var(--accent);font-family:var(--cd);font-size:44px;font-weight:800}
+  .rhead .lbl{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+  .rhead h2{margin:2px 0 6px;font-family:var(--cd);font-size:44px;font-weight:800;line-height:1;text-transform:uppercase}
+  .rsum{margin:8px 0 0;color:#D6D9E0;line-height:1.5}
+  .rnums{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px}
+  .rnums div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+  .rnums b{display:block;font-family:var(--cd);font-size:28px;font-weight:800;line-height:1}
+  .rnums span{font-size:10px;font-weight:700;letter-spacing:1.2px;color:var(--muted);text-transform:uppercase}
+  .rgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .rbox{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .rbox h4{margin:0 0 8px;font-family:var(--cd);font-size:18px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+  .rbox h4:not(:first-child){margin-top:14px}
+  .rbox p{margin:6px 0 0;line-height:1.55;color:#D6D9E0;font-size:14px}
+  .rbox ul{margin:0;padding-left:18px;line-height:1.5;font-size:14px}
+  .rbox ul.good li::marker{color:var(--ok)} .rbox ul.warn li::marker{color:var(--warn)} .rbox ul.use li::marker{color:var(--accent)}
+  .radar{width:100%;max-width:340px;display:block;margin:0 auto}
+  .radar .rg{fill:none;stroke:var(--line)} .radar .ax{stroke:var(--line)}
+  .radar .ar{fill:rgba(217,248,74,.22);stroke:var(--accent);stroke-width:2}
+  .radar .dt{fill:var(--accent)}
+  .radar text{fill:var(--text);font-size:11px;font-weight:600} .radar text.na{fill:var(--dim)} .radar .v{fill:var(--muted);font-weight:500}
+  .pbs{display:grid;gap:5px;margin-top:6px}
+  .pb{display:grid;grid-template-columns:100px 1fr 40px;align-items:center;gap:8px;font-size:12px}
+  .pb span{color:var(--muted)} .pb b{text-align:right}
+  .pb div{height:8px;background:var(--panel3);border-radius:4px;overflow:hidden}
+  .pb i{display:block;height:100%;background:var(--muted);border-radius:4px} .pb i.hi{background:var(--ok)} .pb i.lo{background:var(--bad)}
+  .hint{font-size:11px;color:var(--dim);margin-top:6px}
+  .formc{width:100%;display:block}
+  .formc rect{fill:var(--muted)} .formc rect.big{fill:var(--accent)} .formc .ax{stroke:var(--line)}
+  .formc .wk{fill:var(--bowl)}
+  .formc text{text-anchor:middle;fill:var(--text);font-size:13px;font-weight:700}
+  .formc .sm{font-size:10px;font-weight:500;fill:var(--muted)} .formc .dim{fill:var(--dim)}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:4px}
+  .legend.col{flex-direction:column;gap:6px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .lg-bar{background:var(--muted)} .lg-big{background:var(--accent)} .lg-wk{background:var(--bowl);border-radius:50%!important}
+  .splitw{display:flex;gap:18px;align-items:center}
+  .donut{width:110px;height:110px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .donut > div{width:74px;height:74px;border-radius:50%;background:var(--panel2);display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .donut b{font-family:var(--cd);font-size:24px;line-height:1} .donut span{font-size:8px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;text-align:center;line-height:1.2;max-width:60px}
+
+  /* landing hero (before the auction starts) */
+  .hero{position:relative;width:100%;border-radius:20px;overflow:hidden;border:1px solid var(--line);padding:34px 24px;text-align:center;
+        background:linear-gradient(180deg,rgba(12,13,16,.45) 0%,rgba(12,13,16,.72) 45%,rgba(12,13,16,.95) 100%),
+                   url('assets/ground.jpg') center 30%/cover no-repeat,#15171C}
+  .hero h1{text-shadow:0 4px 24px rgba(0,0,0,.55)}
+  .hero .lbl,.hero .sub{text-shadow:0 1px 8px rgba(0,0,0,.6)}
+  .hero .sub{color:#D6D9E0}
+  .hero .lbl{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+  .hero h1{margin:6px 0 8px;font-size:clamp(44px,6vw,84px);line-height:.95;text-transform:uppercase}
+  .hero .sub{color:var(--muted)}
+  .faces{display:flex;justify-content:center;margin:18px 0 4px}
+  .faces > *{width:40px;height:40px;margin:0 -5px;border:2px solid var(--bg);font-size:14px}
+  .vs{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;width:100%;margin-top:18px}
+  .vs > div{background:var(--panel2);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:12px;text-align:center}
+  .vs b{display:block;font-size:24px;text-transform:uppercase}
+  .vs span{font-size:12px;color:var(--muted)}
+  .vs em{font-style:normal;font-family:var(--cd);font-weight:800;font-size:30px;color:var(--accent)}
+  .htiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;margin-top:12px}
+  .htile{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-align:left}
+  .htile span{display:block;font-size:10px;font-weight:700;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase}
+  .htile b{font-size:26px}
+  .htile small{display:block;color:var(--muted);font-size:11px}
 </style>
 </head>
 <body>
 <header>
-  <h1 id="title">CSPL Auction</h1>
+  <div class="logo"><div class="mark">CSPL</div><h1><span id="title">CSPL Auction</span><small>Player auction</small></h1></div>
   <nav id="nav"></nav>
   <button onclick="toggleFullscreen()" title="Fullscreen (F)">⛶</button>
 </header>
@@ -219,37 +375,41 @@
 <div id="toast"></div>
 
 <script src="data/stats.js"></script>
+<script src="data/analysis.js"></script>
 <script>
 const KEY = 'cspl-auction-v1';
-// CSPL roster: [name, role, note]. KF = Karthik's friend.
+// CSPL roster: [name, role, note, base price]. KF = Karthik's friend.
+// Everyone starts at the same base price.
 const ROSTER = [
-  ['Vinay', 'Batter', ''], ['Vijay', 'Batter', ''], ['Sai Krishna', 'Batter', ''],
-  ['Raghavendar', 'Batter', ''], ['Dr Ramesh', 'Batter', ''], ['Murali', 'Batter', ''],
-  ['Uday G', 'Batter', ''], ['Shiva', 'Batter', ''],
-  ['Vasist', 'Wicket-keeper', ''], ['Karthik', 'Wicket-keeper', ''], ['Raghu anna', 'Wicket-keeper', ''],
-  ['Vamshi', 'All-rounder', ''], ['Gowtham', 'All-rounder', ''], ['Dharma Teja', 'All-rounder', ''],
-  ['Somnath', 'All-rounder', ''], ['Praveen', 'All-rounder', ''], ['Bharadwaj', 'All-rounder', ''],
-  ['Sai Kiran', 'All-rounder', ''],
-  ['Madhu', 'Bowler', ''], ['Krishna', 'Bowler', ''], ['Anil', 'Bowler', ''], ['Vyas', 'Bowler', ''],
-  ['Viswanth', 'Batter', ''], ['Khaleem (KF)', 'Batter', ' · Hitter, Medium'],
-  ['Aditya E', 'Batter', ''],
-  ['Adithya K', 'All-rounder', ''], ['Abhilash', 'All-rounder', ''], ['Raja', 'All-rounder', ''],
-  ['Srikanth anna', 'All-rounder', ''], ['Raghu (KF)', 'All-rounder', ''],
-  ['Tarun', 'Bowler', ''], ['Manikanta', 'Bowler', ''], ['Prajith', 'Bowler', ''],
-  ['Prasanna', 'Bowler', ''], ['Chinna Sai', 'Bowler', ''],
-  ['Klaasen/Rishi (KF)', 'Bowler', ' · Fast, New ball'], ['Abhiram (KF)', 'Bowler', ' · Fast, New ball'],
-  ['Nikhil (KF)', 'Bowler', ' · Spinner'], ['Swaroop', 'Bowler', ''],
-  ['Adi', 'Batter', '']
+  ['Vinay', 'Batter', '', 100000], ['Vijay', 'Batter', '', 100000], ['Sai Krishna', 'Batter', '', 100000],
+  ['Raghavendar', 'Batter', '', 100000], ['Dr Ramesh', 'Batter', '', 100000], ['Murali', 'Batter', '', 100000],
+  ['Uday G', 'Wicket-keeper', '', 100000], ['Shiva', 'Batter', '', 100000],
+  ['Vasist', 'Wicket-keeper', '', 100000], ['Karthik', 'Wicket-keeper', '', 100000], ['Raghu anna', 'Wicket-keeper', '', 100000],
+  ['Vamshi', 'All-rounder', '', 100000], ['Gowtham', 'All-rounder', '', 100000], ['Dharma Teja', 'All-rounder', '', 100000],
+  ['Somnath', 'All-rounder', '', 100000], ['Praveen', 'All-rounder', '', 100000], ['Bharadwaj', 'All-rounder', '', 100000],
+
+  ['Madhu', 'Bowler', '', 100000], ['Krishna', 'Bowler', '', 100000], ['Anil', 'Bowler', '', 100000], ['Vyas', 'Bowler', '', 100000],
+  ['Viswanth', 'Batter', '', 100000], ['Khaleem (KF)', 'All-rounder', ' · Hitter, Medium', 100000],
+  ['Aditya E', 'Batter', '', 100000],
+  ['Sai Kiran', 'Batter', '', 100000], ['Abhilash', 'All-rounder', '', 100000], ['Raja', 'All-rounder', '', 100000],
+  ['Srikanth anna', 'All-rounder', '', 100000], ['Raghu (KF)', 'All-rounder', '', 100000],
+  ['Tarun', 'Batter', '', 100000], ['Manikanta', 'Bowler', '', 100000], ['Prajith', 'Bowler', '', 100000],
+  ['Prasanna', 'Bowler', '', 100000], ['Chinna Sai', 'Bowler', '', 100000],
+  ['Klaasen/Rishi (KF)', 'All-rounder', ' · Fast, New ball', 100000], ['Abhiram (KF)', 'All-rounder', ' · Fast, New ball', 100000],
+  ['Nikhil (KF)', 'Bowler', ' · Spinner', 100000], ['Swaroop', 'Bowler', '', 100000],
+  ['Hrishikesh', 'Bowler', '', 100000],
+  ['Adi', 'All-rounder', '', 100000]
 ];
 
 // Corrections applied to saved data on load (old name -> new fields)
 const FIXES = {
   'Teja': { name: 'Dharma Teja' },
-  '40th Player': { name: 'Adi', role: 'Batter', note: '' }
+  '40th Player': { name: 'Adi', role: 'Batter', note: '' },
+  'Khaleem (KF)': { role: 'All-rounder' }
 };
 
 // Bump this when ROSTER changes so saved copies refresh (only before the auction starts)
-const ROSTER_VERSION = 3;
+const ROSTER_VERSION = 8;
 
 // Player stats, keyed by lowercase auction name. Comes from data/stats.js
 // (built from CricHeroes by tools/build_stats.py). MANUAL adds or overrides fields by hand.
@@ -279,7 +439,7 @@ const ALL_KEYS = STAT_FIELDS.map(f => f[0]);
 const MORE_KEYS = ALL_KEYS.filter(k => !HEADLINE.includes(k));
 
 function defaultState() {
-  const players = ROSTER.map(([name, role, note], i) => newPlayer(i + 1, name, role, 100000, '', note));
+  const players = ROSTER.map(([name, role, note, base], i) => newPlayer(i + 1, name, role, base ?? 100000, '', note));
   return {
     settings: {
       title: 'CSPL Auction', currency: '₹', purse: 10000000, basePrice: 100000, maxSquad: 20,
@@ -299,7 +459,7 @@ function newPlayer(id, name, role, base, photo, note) {
 }
 
 let S = load();
-let view = S.started ? 'auction' : 'setup';
+let view = 'auction'; // the start screen (hero) is the home page
 let filter = 'all';
 
 function load() {
@@ -313,7 +473,8 @@ function load() {
       // name corrections, safe to apply at any point (even mid-auction)
       d.players.forEach(p => { if (FIXES[p.name]) Object.assign(p, FIXES[p.name]); });
       // load the latest roster into an older save, but only if the auction hasn't started
-      if (!d.started && d.rosterVersion !== ROSTER_VERSION) {
+      const untouched = !d.players.some(p => p.status !== 'pending');
+      if ((!d.started || untouched) && d.rosterVersion !== ROSTER_VERSION) {
         d.players = def.players; d.queue = []; d.currentId = null; d.bids = [];
         d.rosterVersion = ROSTER_VERSION;
       }
@@ -371,7 +532,10 @@ const left = t => S.settings.purse - spent(t);
 function maxBid(t) {
   const slots = S.settings.maxSquad - squad(t).length;
   if (slots <= 0) return 0;
-  const reserve = S.settings.reserve ? (slots - 1) * S.settings.basePrice : 0;
+  // keep enough to fill the other slots at the cheapest base price still on offer
+  const bases = S.players.filter(p => p.status !== 'sold' && p.id !== S.currentId).map(p => p.base);
+  const cheapest = bases.length ? Math.min(...bases) : S.settings.basePrice;
+  const reserve = S.settings.reserve ? (slots - 1) * cheapest : 0;
   return Math.max(0, left(t) - reserve);
 }
 function bidBlock(t, amt) {
@@ -602,6 +766,7 @@ const tierOf = p => p.role === 'TBD' ? 'other' : 'gold';
 // The part of the note after "·", e.g. "Fast, New ball". Safe to show publicly.
 const speciality = p => String(p.note || '').split('·').slice(1).join('·').trim();
 const roleLabel = p => `${ROLE_ICON[p.role] ? ROLE_ICON[p.role] + ' ' : ''}${p.role}`;
+const roleClass = p => ({ 'Batter': 'r-bat', 'Wicket-keeper': 'r-wk', 'All-rounder': 'r-ar', 'Bowler': 'r-bowl' }[p.role] || '');
 
 /* Player card. mode 'stage' = big horizontal card on the auction screen, 'tile' = gallery card */
 function playerCard(p, mode, meta = '') {
@@ -612,7 +777,7 @@ function playerCard(p, mode, meta = '') {
     : p.status === 'unsold' ? '<div class="soldtag" style="background:#7f1d1d">UNSOLD</div>' : '';
   return `<div class="pcard ${mode} t-${tier}" ${mode === 'stage' ? `onclick="openCard(${p.id})" title="Click to open the player card"` : ''}>
     <div class="pphoto">${photo(p, 'pimg')}
-      <span class="tier">${esc(roleLabel(p))}</span>
+      <span class="tier ${roleClass(p)}">${esc(roleLabel(p))}</span>
       ${mode === 'tile' ? soldTag : ''}
     </div>
     <div class="pinfo">
@@ -649,7 +814,8 @@ function teamPanel(t) {
       <div><span>Players</span><b>${sq.length}/${S.settings.maxSquad}</b></div>
       <div><span>Max bid</span><b>${fmt(maxBid(t))}</b></div>
     </div>
-    <ol class="squad">${sq.map((x, i) => `<li class="plink" onclick="openCard(${x.id})"><span>${i + 1}. ${esc(x.name)}<i>${esc(x.role)}</i></span><b>${fmt(x.price)}</b></li>`).join('') || '<li class="muted">No players yet</li>'}</ol>
+    <div class="ticks" style="--n:${S.settings.maxSquad}" title="${sq.length} of ${S.settings.maxSquad} players">${Array.from({ length: S.settings.maxSquad }, (_, i) => `<i class="${i < sq.length ? 'x' : ''}"></i>`).join('')}</div>
+    <ol class="squad">${sq.map((x, i) => `<li class="plink" onclick="openCard(${x.id})"><span><i class="dot ${roleClass(x)}" title="${esc(x.role)}"></i>${esc(x.name)}<i>${esc(x.role)}</i></span><b>${fmt(x.price)}</b></li>`).join('') || '<li class="muted">No players yet</li>'}</ol>
     <button class="bidbtn ${leading ? 'lead' : ''}" ${!p || why ? 'disabled' : ''} onclick="bid(${t})">${label}<small>Key: ${t ? '<kbd>L</kbd> or <kbd>2</kbd>' : '<kbd>A</kbd> or <kbd>1</kbd>'}</small></button>
   </aside>`;
 }
@@ -678,15 +844,27 @@ function statLine(p) {
   const s = statsFor(p);
   return s ? STAT_FIELDS.filter(([k]) => sv(p, k) !== '—').map(([k, , short]) => `${esc(sv(p, k))} ${esc(short)}`).join(' · ') : '';
 }
+const teamChip = t => { const T = S.teams[t];
+  return `<div style="--c:${esc(T.color)}"><b>${esc(T.name)}</b><span>Purse ${fmt(S.settings.purse)} · ${S.settings.maxSquad} players</span></div>`; };
 function idle() {
   const pending = count('pending'), uns = count('unsold');
   const last = S.lastSale ? byId(S.lastSale.id) : null;
   const lastLine = last ? `<div class="muted">Last: <b>${esc(last.name)}</b> ${last.status === 'sold' ? 'sold to ' + esc(S.teams[last.team].name) + ' for ' + fmt(last.price) : 'went unsold'} · <a href="#" onclick="undo();return false" style="color:var(--accent)">undo</a></div>` : '';
   if (!S.started) {
-    return `<div class="idle"><h2>Ready to start</h2>
-      <div class="muted">${S.players.length} players · ${fmt(S.settings.purse)} purse per team · squad of ${S.settings.maxSquad}</div>
-      <button class="primary big" onclick="startAuction()">Start Auction</button>
-      <div class="keys">Check the Setup tab first to enter team names and players.</div></div>`;
+    const s = S.settings;
+    return `<div class="hero">
+      <div class="lbl">Player auction</div>
+      <h1>${esc(s.title)}</h1>
+      <div class="sub">${S.players.length} players under the hammer · ${S.teams.length} teams</div>
+      <div class="faces">${S.players.slice(0, 12).map(p => avatar(p, 40)).join('')}</div>
+      <div class="vs">${teamChip(0)}<em>VS</em>${teamChip(1)}</div>
+      <div class="htiles">
+        <div class="htile"><span>Purse</span><b>${fmt(s.purse)}</b><small>per team</small></div>
+        <div class="htile"><span>Squad size</span><b>${s.maxSquad}</b><small>players per team</small></div>
+        <div class="htile"><span>Timer</span><b>${s.timerSec ? s.timerSec + 's' : 'Off'}</b><small>per bid</small></div>
+      </div>
+      <button class="primary big" style="margin-top:18px;width:100%" onclick="startAuction()">START AUCTION</button>
+      <div class="keys" style="margin-top:8px">Check the Setup tab first to enter team names and players.</div></div>`;
   }
   if (bothFull() || (!pending && (!uns || S.finished))) return summary(lastLine);
   if (pending) {
@@ -724,8 +902,86 @@ function cardClick(id) { openCard(id); }
 /* ---------- player card popup (front: photo, back: details) ---------- */
 let modalId = null;
 const ROLE_ICON = { 'Batter': '🏏', 'Bowler': '🎯', 'All-rounder': '⚡', 'Wicket-keeper': '🧤' };
-function openCard(id) { modalId = id; renderModal(); }
+let modalMode = 'card'; // 'card' (flip card) or 'report' (scouting report)
+function openCard(id, mode) { modalId = id; if (mode) modalMode = mode; renderModal(); }
 function closeCard() { modalId = null; renderModal(); }
+function setMode(m) { modalMode = m; renderModal(); }
+const reportFor = p => (window.CRIC_ANALYSIS || {})[String(p.name).trim().toLowerCase()];
+
+/* ---------- scouting report charts (plain SVG, no libraries) ---------- */
+function radarChart(pct) {
+  const keys = Object.keys(pct || {}); if (!keys.length) return '';
+  const N = keys.length, R = 92, cx = 160, cy = 132;
+  const pt = (i, r) => { const a = -Math.PI / 2 + i * 2 * Math.PI / N; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
+  const rings = [25, 50, 75, 100].map(v => `<polygon points="${keys.map((_, i) => pt(i, R * v / 100).join(',')).join(' ')}" class="rg"/>`).join('');
+  const axes = keys.map((_, i) => `<line x1="${cx}" y1="${cy}" x2="${pt(i, R)[0]}" y2="${pt(i, R)[1]}" class="ax"/>`).join('');
+  const poly = keys.map((k, i) => pt(i, R * (pct[k] ?? 0) / 100).join(',')).join(' ');
+  const dots = keys.map((k, i) => pct[k] == null ? '' : `<circle cx="${pt(i, R * pct[k] / 100)[0]}" cy="${pt(i, R * pct[k] / 100)[1]}" r="3.5" class="dt"/>`).join('');
+  const labels = keys.map((k, i) => {
+    const [x, y] = pt(i, R + 22), anchor = Math.abs(x - cx) < 8 ? 'middle' : x > cx ? 'start' : 'end';
+    return `<text x="${x}" y="${y}" text-anchor="${anchor}" class="${pct[k] == null ? 'na' : ''}">${esc(k)}<tspan x="${x}" dy="13" class="v">${pct[k] == null ? 'n/a' : pct[k] + '%'}</tspan></text>`;
+  }).join('');
+  return `<svg viewBox="0 0 320 270" class="radar">${rings}${axes}<polygon points="${poly}" class="ar"/>${dots}${labels}</svg>`;
+}
+function formChart(series) {
+  if (!series?.length) return '<div class="muted">No recent matches.</div>';
+  const n = series.length, W = 640, slot = W / n, base = 128;
+  const maxR = Math.max(30, ...series.map(s => s.runs || 0));
+  const bars = series.map((s, i) => {
+    const x = i * slot + slot * 0.2, w = slot * 0.6;
+    const h = s.runs ? Math.max(3, s.runs / maxR * 100) : 0;
+    const runLbl = s.runs == null ? 'DNB' : s.runs + (s.out === false ? '*' : '');
+    const wk = s.wkts ? Array.from({ length: Math.min(s.wkts, 5) }, (_, j) => `<circle cx="${x + w / 2 + (j - (Math.min(s.wkts, 5) - 1) / 2) * 11}" cy="${base + 16}" r="4.2" class="wk"/>`).join('') : '';
+    const bowled = s.bballs ? `<text x="${x + w / 2}" y="${base + 33}" class="sm">${Math.floor(s.bballs / 6)}${s.bballs % 6 ? '.' + s.bballs % 6 : ''}-${s.conceded}</text>` : '';
+    const d = s.date ? s.date.slice(8, 10) + '/' + s.date.slice(5, 7) : '';
+    return `<rect x="${x}" y="${base - h}" width="${w}" height="${h}" rx="4" class="${s.runs >= 30 ? 'big' : ''}"/>
+      <text x="${x + w / 2}" y="${base - h - 6}" class="rl">${runLbl}</text>${wk}${bowled}
+      <text x="${x + w / 2}" y="${base + 50}" class="sm dim">${d}</text>`;
+  }).join('');
+  return `<svg viewBox="0 0 ${W} 186" class="formc"><line x1="0" y1="${base}" x2="${W}" y2="${base}" class="ax"/>${bars}</svg>
+    <div class="legend"><span><i class="lg-bar"></i>Runs (* not out)</span><span><i class="lg-big"></i>30+</span><span><i class="lg-wk"></i>Wicket</span><span>4-28 = overs-runs bowled</span></div>`;
+}
+function splitDonut(sp) {
+  if (!sp) return '';
+  const tot = sp.fours + sp.sixes + sp.other || 1, a = sp.fours / tot * 100, b = a + sp.sixes / tot * 100;
+  return `<div class="donut" style="background:conic-gradient(var(--bat) 0 ${a}%,var(--bowl) ${a}% ${b}%,var(--panel3) ${b}% 100%)"><div><b>${Math.round((sp.fours + sp.sixes) / tot * 100)}%</b><span>in boundaries</span></div></div>
+    <div class="legend col"><span><i style="background:var(--bat)"></i>Fours: ${sp.fours.toLocaleString('en-IN')} runs</span><span><i style="background:var(--bowl)"></i>Sixes: ${sp.sixes.toLocaleString('en-IN')} runs</span><span><i style="background:var(--panel3)"></i>Running: ${sp.other.toLocaleString('en-IN')} runs</span></div>`;
+}
+function pctBars(pct) {
+  return Object.entries(pct || {}).filter(([, v]) => v != null).map(([k, v]) =>
+    `<div class="pb"><span>${esc(k)}</span><div><i style="width:${v}%" class="${v >= 75 ? 'hi' : v < 35 ? 'lo' : ''}"></i></div><b>${v}%</b></div>`).join('');
+}
+function reportView(p) {
+  const a = reportFor(p);
+  if (!a) return `<div class="report"><div class="muted">No scouting report for ${esc(p.name)} yet. Run tools\\build_analysis.py.</div></div>`;
+  const N = a.numbers || {}, f = v => (v || 0).toLocaleString('en-IN');
+  const nums = [['Matches', N.matches], ['Runs', N.runs], ['Wickets', N.wickets], ['50s', N.fifties], ['30s', N.thirties],
+    ['3-wkt hauls', N.hauls3], ['Catches', N.catches], ['Run-outs', N.run_outs]]
+    .concat(N.stumpings ? [['Stumpings', N.stumpings]] : []).concat(N.captained >= 10 ? [['Captained', N.captained]] : []);
+  const list = (items, cls) => items?.length ? `<ul class="${cls}">${items.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<div class="muted">None stand out.</div>';
+  return `<div class="report">
+    <div class="rhead">${photo(p, 'rimg')}
+      <div><div class="lbl">Scouting report</div><h2>${esc(p.name)}</h2>
+        <div class="row" style="gap:6px"><span class="tier ${roleClass(p)}" style="position:static">${esc(roleLabel(p))}</span>${statsFor(p)?.style ? `<span class="muted">${esc(statsFor(p).style)}</span>` : ''}</div>
+        <p class="rsum">${esc(a.summary)}</p></div></div>
+    <div class="rnums">${nums.map(([k, v]) => `<div><b>${f(v)}</b><span>${k}</span></div>`).join('')}</div>
+    <div class="rgrid">
+      <section class="rbox"><h4>Compared with the other 39 players</h4>${radarChart(a.pct)}
+        <div class="pbs">${pctBars(a.pct)}</div><div class="hint">% = share of comparable players in this auction he beats</div></section>
+      <section class="rbox"><h4>✅ Strengths</h4>${list(a.strengths, 'good')}
+        <h4>⚠️ Watch out</h4>${list(a.cautions, 'warn')}
+        <h4>🎯 How he helps the team</h4>${list(a.uses, 'use')}
+        ${a.split ? `<h4>Where his runs come from</h4><div class="splitw">${splitDonut(a.split)}</div>` : ''}</section>
+    </div>
+    <section class="rbox"><h4>Last ${a.recent?.length || 0} matches</h4>${formChart(a.recent)}<p>${esc(a.form)}</p></section>
+    <div class="rgrid">
+      <section class="rbox"><h4>🏏 Batting</h4><p>${esc(a.batting)}</p></section>
+      <section class="rbox"><h4>🎯 Bowling</h4><p>${esc(a.bowling)}</p></section>
+    </div>
+    <section class="rbox"><h4>🧤 Fielding & leadership</h4><p>${esc(a.fielding)}</p></section>
+    <div class="hint">Source: CricHeroes career and match data. Generated automatically, so check anything that looks off.</div>
+  </div>`;
+}
 function flipCard() { $('#modal .flip')?.classList.toggle('flipped'); }
 function stepCard(d) {
   const i = S.players.findIndex(p => p.id === modalId);
@@ -754,14 +1010,20 @@ function renderModal() {
     ['Status', team ? `Sold to ${team.name} for ${fmt(p.price)}` : p.id === S.currentId ? 'On the block now' : p.status === 'unsold' ? 'Unsold' : 'Yet to be auctioned']
   ].filter(Boolean);
   el.className = 'show';
-  el.innerHTML = `<div class="mwrap">
+  const toggle = `<div class="mtoggle"><button class="${modalMode === 'card' ? 'on' : ''}" onclick="setMode('card')">Player card</button><button class="${modalMode === 'report' ? 'on' : ''}" onclick="setMode('report')">Scouting report <kbd>R</kbd></button></div>`;
+  if (modalMode === 'report') {
+    el.innerHTML = `${toggle}<div class="mwrap"><button class="mnav" onclick="stepCard(-1)" title="Previous (←)">‹</button>${reportView(p)}<button class="mnav" onclick="stepCard(1)" title="Next (→)">›</button></div>
+      <div class="mactions">${canAuction ? '<button class="primary" onclick="auctionFromCard()">Auction now</button>' : ''}<button onclick="closeCard()">Close <kbd>Esc</kbd></button></div>`;
+    return;
+  }
+  el.innerHTML = `${toggle}<div class="mwrap">
     <button class="mnav" onclick="stepCard(-1)" title="Previous (←)">‹</button>
     <div class="flip" onclick="flipCard()" title="Click to flip">
       <div class="inner">
         <div class="face front t-${tier}" style="${team ? `--tier:${esc(team.color)}` : ''}">
           ${photo(p, 'fimg')}
           <div class="fshade"></div>
-          <div class="ftop"><span class="tier">${esc(p.role)}</span><span class="ficon" title="${esc(p.role)}">${ROLE_ICON[p.role] || '★'}</span></div>
+          <div class="ftop"><span class="tier ${roleClass(p)}">${esc(p.role)}</span><span class="ficon" title="${esc(p.role)}">${ROLE_ICON[p.role] || '★'}</span></div>
           ${team ? `<div class="fteam" style="background:${esc(team.color)}">${esc(team.name)} · ${fmt(p.price)}</div>` : ''}
           <div class="fbottom">
             <div class="fname">${first ? `<span>${esc(first)}</span>` : ''}<b>${esc(last)}</b></div>
@@ -977,7 +1239,8 @@ document.addEventListener('keydown', e => {
     if (k === 'escape') closeCard();
     else if (k === 'arrowleft') stepCard(-1);
     else if (k === 'arrowright') stepCard(1);
-    else if (k === ' ' || k === 'enter') { e.preventDefault(); flipCard(); }
+    else if (k === 'r') setMode(modalMode === 'report' ? 'card' : 'report');
+    else if (k === ' ' || k === 'enter') { e.preventDefault(); if (modalMode === 'card') flipCard(); }
     return;
   }
   if (k === 'f') { toggleFullscreen(); return; }

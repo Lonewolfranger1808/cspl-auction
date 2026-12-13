@@ -475,28 +475,28 @@ window.CRIC_STATS = {
    "url": "https://cricheroes.com/player-profile/19028837/vishwanth/statistics"
   }
  },
- "adithya k": {
+ "hrishikesh": {
   "style": "RHB · Right-arm medium",
   "badges": [
-   "Hard Hitter",
-   "Aspirant"
+   "Classicist",
+   "Wildcard"
   ],
   "stats": {
-   "Matches": 69,
-   "Runs": 1188,
-   "Wickets": 57,
-   "Highest": 101,
-   "Average": "28.98",
-   "StrikeRate": "128.99",
-   "Fours": 146,
-   "Sixes": 23,
-   "Best": "4/28",
-   "Economy": "8.49"
+   "Matches": 93,
+   "Runs": 231,
+   "Wickets": 97,
+   "Highest": 50,
+   "Average": "9.24",
+   "StrikeRate": "65.44",
+   "Fours": 25,
+   "Sixes": 0,
+   "Best": "6/49",
+   "Economy": "7.71"
   },
   "cricheroes": {
-   "id": 17905107,
-   "name": "Aditya Krishna",
-   "url": "https://cricheroes.com/player-profile/17905107/aditya-krishna/statistics"
+   "id": 14172567,
+   "name": "Hrushikesh",
+   "url": "https://cricheroes.com/player-profile/14172567/hrushikesh/statistics"
   }
  },
  "abhilash": {
