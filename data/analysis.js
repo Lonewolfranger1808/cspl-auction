@@ -143,8 +143,8 @@ window.CRIC_ANALYSIS = {
    "Strike rate 142.4: 5th fastest of the 40 batters in this auction",
    "Batting average 34.9: the highest of the 40 batters in this auction",
    "Power: a six every 18 balls, 4th best six-hitter in this auction",
-   "Builds pressure: 54% dot balls, the best of the 32 bowlers",
-   "Safe hands: 0.69 catches per match"
+   "Safe hands: 0.69 catches per match",
+   "Run-maker: 5,374 career runs, 2nd highest of all 40 players"
   ],
   "cautions": [
    "Expensive with the ball (economy 9.6)",
@@ -152,7 +152,6 @@ window.CRIC_ANALYSIS = {
   ],
   "uses": [
    "Can bat in the top order and both build an innings and score quickly",
-   "Attacking option when the team needs wickets, even if he goes for some runs",
    "Leadership experience: captained 23 matches"
   ],
   "batting": "5,374 runs in 185 innings at an average of 34.9 and a strike rate of 142.43, highest score 118. 39 thirties and 38 fifties (including 2 hundreds), so he passes 30 in 42% of innings. 64% of his runs come in boundaries (554 fours, 207 sixes), a six every 18 balls.",
@@ -3962,14 +3961,13 @@ window.CRIC_ANALYSIS = {
  "tarun": {
   "summary": "Tarun is a batter with 58 matches on CricHeroes. Best at: power: a six every 24 balls, 5th best six-hitter in this auction.",
   "strengths": [
-   "Power: a six every 24 balls, 5th best six-hitter in this auction",
-   "Economy 6.93: 6th most economical of the 32 bowlers in this auction"
+   "Power: a six every 24 balls, 5th best six-hitter in this auction"
   ],
   "cautions": [
    "Out for a duck in 12% of innings (6 ducks)"
   ],
   "uses": [
-   "Can bowl tight overs to keep the run rate down"
+   "Squad depth: no standout numbers, but adds an option"
   ],
   "batting": "496 runs in 50 innings at an average of 13.05 and a strike rate of 96.69, highest score 62*. 3 thirties and 1 fifties, so he passes 30 in 8% of innings. 62% of his runs come in boundaries (45 fours, 21 sixes), a six every 24 balls.",
   "bowling": "3 wickets from 17 overs (Right-arm medium): economy 6.93, a wicket every 34.3 balls, average 39.7, best 1/13. 47% of his deliveries are dot balls. He gives away 0.47 wides or no-balls per over.",

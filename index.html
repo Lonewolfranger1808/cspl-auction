@@ -297,6 +297,22 @@
   .mtoggle button{border:0;background:none;color:var(--muted);padding:8px 16px}
   .mtoggle button.on{background:var(--accent);color:#0C0D10}
   .report{width:min(1000px,86vw);max-height:78vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:14px}
+  /* full-page scouting report */
+  #modal.full{justify-content:flex-start;gap:0;background:var(--bg);backdrop-filter:none}
+  #modal.full .rbar{position:sticky;top:0;z-index:2;width:100%;display:flex;align-items:center;gap:10px;padding:12px 28px;background:rgba(12,13,16,.96);border-bottom:1px solid #23262E}
+  #modal.full .mnav.sm{width:40px;height:40px;font-size:26px}
+  #modal.full .rscroll{flex:1;width:100%;overflow:auto;padding:24px 28px 40px}
+  #modal.full .report{width:100%;max-width:1400px;max-height:none;overflow:visible;margin:0 auto;border:0;background:none;padding:0;gap:18px}
+  #modal.full .rimg{width:150px;height:150px}
+  #modal.full .rhead h2{font-size:64px}
+  #modal.full .rsum{font-size:17px;max-width:1000px}
+  #modal.full .rnums b{font-size:36px}
+  #modal.full .rbox{padding:18px 22px}
+  #modal.full .rbox h4{font-size:22px}
+  #modal.full .rbox p,#modal.full .rbox ul{font-size:16px}
+  #modal.full .radar{max-width:440px}
+  #modal.full .pb{font-size:14px;grid-template-columns:120px 1fr 44px}
+  @media (max-width:900px){ .rgrid{grid-template-columns:1fr} #modal.full .rhead h2{font-size:40px} #modal.full .rbar,#modal.full .rscroll{padding-left:12px;padding-right:12px} }
   .rhead{display:flex;gap:18px;align-items:center}
   .rimg{width:110px;height:110px;border-radius:16px;object-fit:cover;object-position:center top;flex-shrink:0}
   .rimg.ini{display:flex;align-items:center;justify-content:center;background:var(--panel3);color:var(--accent);font-family:var(--cd);font-size:44px;font-weight:800}
@@ -1011,9 +1027,15 @@ function renderModal() {
   ].filter(Boolean);
   el.className = 'show';
   const toggle = `<div class="mtoggle"><button class="${modalMode === 'card' ? 'on' : ''}" onclick="setMode('card')">Player card</button><button class="${modalMode === 'report' ? 'on' : ''}" onclick="setMode('report')">Scouting report <kbd>R</kbd></button></div>`;
-  if (modalMode === 'report') {
-    el.innerHTML = `${toggle}<div class="mwrap"><button class="mnav" onclick="stepCard(-1)" title="Previous (←)">‹</button>${reportView(p)}<button class="mnav" onclick="stepCard(1)" title="Next (→)">›</button></div>
-      <div class="mactions">${canAuction ? '<button class="primary" onclick="auctionFromCard()">Auction now</button>' : ''}<button onclick="closeCard()">Close <kbd>Esc</kbd></button></div>`;
+  if (modalMode === 'report') { // full-page view
+    el.className = 'show full';
+    el.innerHTML = `<div class="rbar">
+        <button class="mnav sm" onclick="stepCard(-1)" title="Previous (←)">‹</button>${toggle}<button class="mnav sm" onclick="stepCard(1)" title="Next (→)">›</button>
+        <span style="flex:1"></span>
+        ${canAuction ? '<button class="primary" onclick="auctionFromCard()">Auction now</button>' : ''}<button onclick="closeCard()">Close <kbd>Esc</kbd></button>
+      </div>
+      <div class="rscroll">${reportView(p)}</div>`;
+    el.querySelector('.rscroll').scrollTop = 0;
     return;
   }
   el.innerHTML = `${toggle}<div class="mwrap">
