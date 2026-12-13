@@ -330,6 +330,9 @@
   .rbox p{margin:6px 0 0;line-height:1.55;color:#D6D9E0;font-size:14px}
   .rbox ul{margin:0;padding-left:18px;line-height:1.5;font-size:14px}
   .rbox ul.good li::marker{color:var(--ok)} .rbox ul.warn li::marker{color:var(--warn)} .rbox ul.use li::marker{color:var(--accent)}
+  .rbox ul.titles{list-style:none;padding:0;margin-top:10px;display:grid;gap:6px}
+  .rbox ul.titles li{background:rgba(217,248,74,.08);border:1px solid rgba(217,248,74,.25);border-radius:10px;padding:7px 10px}
+  .rbox ul.titles li::before{content:"🏆 "}
   .radar{width:100%;max-width:340px;display:block;margin:0 auto}
   .radar .rg{fill:none;stroke:var(--line)} .radar .ax{stroke:var(--line)}
   .radar .ar{fill:rgba(217,248,74,.22);stroke:var(--accent);stroke-width:2}
@@ -994,7 +997,12 @@ function reportView(p) {
       <section class="rbox"><h4>🏏 Batting</h4><p>${esc(a.batting)}</p></section>
       <section class="rbox"><h4>🎯 Bowling</h4><p>${esc(a.bowling)}</p></section>
     </div>
-    <section class="rbox"><h4>🧤 Fielding & leadership</h4><p>${esc(a.fielding)}</p></section>
+    <div class="rgrid">
+      <section class="rbox"><h4>🏆 Leadership & titles</h4><p>${esc(a.leadership || '')}</p>
+        ${a.titles?.length ? `<ul class="titles">${a.titles.slice(0, 6).map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+          ${a.titles.length > 6 ? `<div class="hint">and ${a.titles.length - 6} more title${a.titles.length - 6 > 1 ? 's' : ''}</div>` : ''}` : ''}</section>
+      <section class="rbox"><h4>🧤 Fielding</h4><p>${esc(a.fielding)}</p></section>
+    </div>
     <div class="hint">Source: CricHeroes career and match data. Generated automatically, so check anything that looks off.</div>
   </div>`;
 }
