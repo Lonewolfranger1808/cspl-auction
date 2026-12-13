@@ -291,8 +291,11 @@ window.CRIC_ANALYSIS = {
   }
  },
  "sai krishna": {
-  "summary": "Sai Krishna is a batter with 178 matches on CricHeroes.",
-  "strengths": [],
+  "summary": "Sai Krishna is a batter with 178 matches on CricHeroes. Best at: best skill: strike rate, better than 77% of comparable players in this auction.",
+  "strengths": [
+   "Best skill: strike rate, better than 77% of comparable players in this auction",
+   "Can go big: top score of 100*, with 8 fifties"
+  ],
   "cautions": [
    "Not a six-hitter: one six every 92 balls"
   ],
@@ -846,8 +849,10 @@ window.CRIC_ANALYSIS = {
   }
  },
  "uday g": {
-  "summary": "Uday G is a wicket-keeper batter with 81 matches on CricHeroes.",
-  "strengths": [],
+  "summary": "Uday G is a wicket-keeper batter with 81 matches on CricHeroes. Best at: can go big: top score of 50.",
+  "strengths": [
+   "Can go big: top score of 50"
+  ],
   "cautions": [
    "Scores slowly for a batter (strike rate 90.7)",
    "Recent batting is slower than usual (strike rate 43 against 91 career)",
@@ -984,8 +989,11 @@ window.CRIC_ANALYSIS = {
   }
  },
  "shiva": {
-  "summary": "Shiva is a batter with 44 matches on CricHeroes.",
-  "strengths": [],
+  "summary": "Shiva is a batter with 44 matches on CricHeroes. Best at: can go big: top score of 50*.",
+  "strengths": [
+   "Can go big: top score of 50*",
+   "Recent highlight: 36 in his last 10 matches"
+  ],
   "cautions": [
    "Scores slowly for a batter (strike rate 84)",
    "Rarely goes big: passes 30 in only 7% of innings",
@@ -1431,7 +1439,8 @@ window.CRIC_ANALYSIS = {
  "raghu anna": {
   "summary": "Raghu anna is a wicket-keeper batter with 144 matches on CricHeroes. Best at: batting average 26.8: 8th highest of the 40 batters in this auction.",
   "strengths": [
-   "Batting average 26.8: 8th highest of the 40 batters in this auction"
+   "Batting average 26.8: 8th highest of the 40 batters in this auction",
+   "Can go big: top score of 63*, with 10 fifties"
   ],
   "cautions": [
    "Not a six-hitter: one six every 551 balls"
@@ -1568,7 +1577,8 @@ window.CRIC_ANALYSIS = {
  "vamshi": {
   "summary": "Vamshi is a genuine all-rounder with 153 matches on CricHeroes. Best at: does both: 1,484 runs and 125 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 1,484 runs and 125 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets"
+   "Does both: 1,484 runs and 125 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
+   "Can go big: top score of 80*, with 3 fifties"
   ],
   "cautions": [
    "Not a six-hitter: one six every 350 balls"
@@ -2975,9 +2985,10 @@ window.CRIC_ANALYSIS = {
   }
  },
  "viswanth": {
-  "summary": "Viswanth is a batter with 77 matches on CricHeroes. Best at: bowling well lately: economy 4.54 in recent matches.",
+  "summary": "Viswanth is a batter with 77 matches on CricHeroes. Best at: chips in with useful scores: 4 innings of 30+.",
   "strengths": [
-   "Bowling well lately: economy 4.54 in recent matches"
+   "Chips in with useful scores: 4 innings of 30+",
+   "Hard to dismiss: not out in 22% of his innings"
   ],
   "cautions": [
    "Scores slowly for a batter (strike rate 86)",
@@ -3262,8 +3273,11 @@ window.CRIC_ANALYSIS = {
   }
  },
  "aditya e": {
-  "summary": "Aditya E is a batter with 91 matches on CricHeroes.",
-  "strengths": [],
+  "summary": "Aditya E is a batter with 91 matches on CricHeroes. Best at: best skill: catching, better than 51% of comparable players in this auction.",
+  "strengths": [
+   "Best skill: catching, better than 51% of comparable players in this auction",
+   "Can go big: top score of 83*, with 3 fifties"
+  ],
   "cautions": [
    "Out for a duck in 15% of innings (10 ducks)",
    "Rarely goes big: passes 30 in only 8% of innings",
@@ -4137,7 +4151,8 @@ window.CRIC_ANALYSIS = {
  "tarun": {
   "summary": "Tarun is a batter with 58 matches on CricHeroes. Best at: power: a six every 24 balls, 5th best six-hitter in this auction.",
   "strengths": [
-   "Power: a six every 24 balls, 5th best six-hitter in this auction"
+   "Power: a six every 24 balls, 5th best six-hitter in this auction",
+   "Can go big: top score of 62*"
   ],
   "cautions": [
    "Out for a duck in 12% of innings (6 ducks)",
@@ -4274,8 +4289,11 @@ window.CRIC_ANALYSIS = {
   }
  },
  "manikanta": {
-  "summary": "Manikanta is a bowler with 42 matches on CricHeroes.",
-  "strengths": [],
+  "summary": "Manikanta is a bowler with 42 matches on CricHeroes. Best at: best skill: catching, better than 69% of comparable players in this auction.",
+  "strengths": [
+   "Best skill: catching, better than 69% of comparable players in this auction",
+   "Can win a match with the ball: best figures of 5/31 and 4 three-wicket hauls"
+  ],
   "cautions": [
    "Weakest area: dot balls, where he beats only 19% of comparable players in this auction"
   ],
@@ -4688,8 +4706,11 @@ window.CRIC_ANALYSIS = {
   }
  },
  "chinna sai": {
-  "summary": "Chinna Sai is a bowler with 56 matches on CricHeroes.",
-  "strengths": [],
+  "summary": "Chinna Sai is a bowler with 56 matches on CricHeroes. Best at: best skill: dot-ball bowling, better than 52% of comparable players in this auction.",
+  "strengths": [
+   "Best skill: dot-ball bowling, better than 52% of comparable players in this auction",
+   "Can win a match with the ball: best figures of 4/19 and 5 three-wicket hauls"
+  ],
   "cautions": [
    "Weakest area: catching, where he beats only 23% of comparable players in this auction"
   ],
@@ -5397,7 +5418,8 @@ window.CRIC_ANALYSIS = {
  "hrishikesh": {
   "summary": "Hrishikesh is a bowler with 93 matches on CricHeroes. Best at: wicket-taker: 1.04 wickets per match, 8th best of the 32 bowlers.",
   "strengths": [
-   "Wicket-taker: 1.04 wickets per match, 8th best of the 32 bowlers"
+   "Wicket-taker: 1.04 wickets per match, 8th best of the 32 bowlers",
+   "Can win a match with the ball: best figures of 6/49 and 4 three-wicket hauls"
   ],
   "cautions": [
    "Weakest area: catching, where he beats only 15% of comparable players in this auction"
