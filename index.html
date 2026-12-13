@@ -992,7 +992,8 @@ function reportView(p) {
         <h4>🎯 How he helps the team</h4>${list(a.uses, 'use')}
         ${a.split ? `<h4>Where his runs come from</h4><div class="splitw">${splitDonut(a.split)}</div>` : ''}</section>
     </div>
-    <section class="rbox"><h4>Last ${a.recent?.length || 0} matches</h4>${formChart(a.recent)}<p>${esc(a.form)}</p></section>
+    <section class="rbox"><h4>Last ${a.recent?.length || 0} matches</h4>${formChart(a.recent)}<p>${esc(a.form)}</p>
+      ${a.deep ? `<h4>🔍 Deeper look (last 40 matches)</h4><p>${esc(a.deep)}</p>` : ''}</section>
     <div class="rgrid">
       <section class="rbox"><h4>🏏 Batting</h4><p>${esc(a.batting)}</p></section>
       <section class="rbox"><h4>🎯 Bowling</h4><p>${esc(a.bowling)}</p></section>
