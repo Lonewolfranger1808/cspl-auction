@@ -31,14 +31,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (28 dismissals): 12 caught, 13 bowled, 1 lbw, 1 stumped, 1 run out. 5 of 27 dismissals to spin, 22 to pace.",
   "pct": {
    "Batting avg": 92,
-   "Strike rate": 67,
+   "Batting SR": 67,
    "Six-hitting": 56,
    "30+ scores": 85,
    "Catching": 85
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -190,14 +190,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (31 dismissals): 20 caught, 9 bowled, 2 stumped. 9 of 31 dismissals to spin, 22 to pace.",
   "pct": {
    "Batting avg": 100,
-   "Strike rate": 90,
+   "Batting SR": 90,
    "Six-hitting": 92,
    "30+ scores": 100,
    "Catching": 97
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -337,14 +337,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (31 dismissals): 17 caught, 10 bowled, 4 run out. 3 of 27 dismissals to spin, 24 to pace.",
   "pct": {
    "Batting avg": 56,
-   "Strike rate": 77,
+   "Batting SR": 77,
    "Six-hitting": 36,
    "30+ scores": 62,
    "Catching": 26
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -487,14 +487,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (17 dismissals): 5 caught, 6 bowled, 5 stumped, 1 run out. 3 of 16 dismissals to spin, 13 to pace.",
   "pct": {
    "Batting avg": 54,
-   "Strike rate": 21,
+   "Batting SR": 21,
    "Six-hitting": 8,
    "30+ scores": 49,
    "Catching": 18
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -636,14 +636,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (31 dismissals): 17 caught, 10 bowled, 4 run out. 5 of 27 dismissals to spin, 22 to pace.",
   "pct": {
    "Batting avg": 85,
-   "Strike rate": 87,
+   "Batting SR": 87,
    "Six-hitting": 64,
    "30+ scores": 87,
    "Catching": 31
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -786,14 +786,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (33 dismissals): 14 caught, 14 bowled, 5 run out. 4 of 28 dismissals to spin, 24 to pace.",
   "pct": {
    "Batting avg": 41,
-   "Strike rate": 64,
+   "Batting SR": 64,
    "Six-hitting": 83,
    "30+ scores": 46,
    "Catching": 10
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -935,14 +935,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (21 dismissals): 10 caught, 8 bowled, 2 run out. 1 of 18 dismissals to spin, 17 to pace.",
   "pct": {
    "Batting avg": 23,
-   "Strike rate": 26,
+   "Batting SR": 26,
    "Six-hitting": 33,
    "30+ scores": 41,
    "Catching": 3
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -1084,14 +1084,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (23 dismissals): 10 caught, 9 bowled, 1 stumped, 3 run out. 3 of 20 dismissals to spin, 17 to pace.",
   "pct": {
    "Batting avg": 26,
-   "Strike rate": 15,
+   "Batting SR": 15,
    "Six-hitting": 22,
    "30+ scores": 18,
    "Catching": 21
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -1238,14 +1238,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (30 dismissals): 16 caught, 5 bowled, 4 lbw, 3 stumped, 2 run out. 9 of 28 dismissals to spin, 19 to pace.",
   "pct": {
    "Batting avg": 44,
-   "Strike rate": 23,
+   "Batting SR": 23,
    "Six-hitting": 28,
    "30+ scores": 56,
    "Catching": 79
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -1416,14 +1416,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (33 dismissals): 20 caught, 10 bowled, 1 lbw, 1 stumped, 1 run out. 5 of 32 dismissals to spin, 27 to pace.",
   "pct": {
    "Batting avg": 95,
-   "Strike rate": 92,
+   "Batting SR": 92,
    "Six-hitting": 86,
    "30+ scores": 97,
    "Catching": 100
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -1563,14 +1563,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (22 dismissals): 10 caught, 8 bowled, 4 run out. 1 of 18 dismissals to spin, 17 to pace.",
   "pct": {
    "Batting avg": 82,
-   "Strike rate": 41,
+   "Batting SR": 41,
    "Six-hitting": 3,
    "30+ scores": 74,
    "Catching": 74
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -1712,22 +1712,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (21 dismissals): 8 caught, 8 bowled, 1 stumped, 4 run out. 6 of 17 dismissals to spin, 11 to pace. Last 29 bowling spells: 0.7 boundaries conceded per over, 12 sixes, wicketless in 52% of spells.",
   "pct": {
    "Batting avg": 51,
-   "Strike rate": 54,
+   "Batting SR": 54,
    "Six-hitting": 6,
    "30+ scores": 54,
-   "Economy": 35,
+   "Bowling economy": 35,
    "Wickets/match": 48,
-   "Dots bowled": 29,
+   "Dot balls bowled": 29,
    "Catching": 82
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -1870,22 +1870,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (26 dismissals): 16 caught, 6 bowled, 2 lbw, 2 run out. 5 of 24 dismissals to spin, 19 to pace. Last 35 bowling spells: 0.7 boundaries conceded per over, 15 sixes, wicketless in 43% of spells.",
   "pct": {
    "Batting avg": 67,
-   "Strike rate": 72,
+   "Batting SR": 72,
    "Six-hitting": 69,
    "30+ scores": 69,
-   "Economy": 87,
+   "Bowling economy": 87,
    "Wickets/match": 65,
-   "Dots bowled": 58,
+   "Dot balls bowled": 58,
    "Catching": 54
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -2038,22 +2038,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (28 dismissals): 14 caught, 8 bowled, 2 lbw, 1 stumped, 3 run out. 7 of 25 dismissals to spin, 18 to pace. Last 36 bowling spells: 1.0 boundaries conceded per over, 22 sixes, wicketless in 47% of spells.",
   "pct": {
    "Batting avg": 72,
-   "Strike rate": 59,
+   "Batting SR": 59,
    "Six-hitting": 50,
    "30+ scores": 77,
-   "Economy": 16,
+   "Bowling economy": 16,
    "Wickets/match": 71,
-   "Dots bowled": 23,
+   "Dot balls bowled": 23,
    "Catching": 41
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -2194,22 +2194,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (27 dismissals): 22 caught, 2 bowled, 3 run out. 2 of 24 dismissals to spin, 22 to pace. Last 34 bowling spells: 0.7 boundaries conceded per over, 22 sixes, wicketless in 47% of spells.",
   "pct": {
    "Batting avg": 62,
-   "Strike rate": 74,
+   "Batting SR": 74,
    "Six-hitting": 75,
    "30+ scores": 72,
-   "Economy": 58,
+   "Bowling economy": 58,
    "Wickets/match": 32,
-   "Dots bowled": 3,
+   "Dot balls bowled": 3,
    "Catching": 46
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -2352,22 +2352,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (21 dismissals): 9 caught, 7 bowled, 1 stumped, 4 run out. 2 of 17 dismissals to spin, 15 to pace. Last 15 bowling spells: 0.8 boundaries conceded per over, 14 sixes, wicketless in 47% of spells.",
   "pct": {
    "Batting avg": 49,
-   "Strike rate": 38,
+   "Batting SR": 38,
    "Six-hitting": 11,
    "30+ scores": 59,
-   "Economy": 19,
+   "Bowling economy": 19,
    "Wickets/match": 26,
-   "Dots bowled": 26,
+   "Dot balls bowled": 26,
    "Catching": 38
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -2511,22 +2511,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (14 dismissals): 6 caught, 4 bowled, 4 run out. 1 of 10 dismissals to spin, 9 to pace. Last 39 bowling spells: 0.8 boundaries conceded per over, 27 sixes, wicketless in 38% of spells.",
   "pct": {
    "Batting avg": 64,
-   "Strike rate": 36,
+   "Batting SR": 36,
    "Six-hitting": 0,
    "30+ scores": 33,
-   "Economy": 55,
+   "Bowling economy": 55,
    "Wickets/match": 81,
-   "Dots bowled": 48,
+   "Dot balls bowled": 48,
    "Catching": 67
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -2669,15 +2669,15 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "Last 40 bowling spells: 0.8 boundaries conceded per over, 32 sixes, wicketless in 18% of spells.",
   "pct": {
-   "Economy": 77,
+   "Bowling economy": 77,
    "Wickets/match": 100,
-   "Dots bowled": 65,
+   "Dot balls bowled": 65,
    "Catching": 59
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -2820,15 +2820,15 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 39 bowling spells: 0.7 boundaries conceded per over, 22 sixes, wicketless in 31% of spells.",
   "pct": {
-   "Economy": 52,
+   "Bowling economy": 52,
    "Wickets/match": 84,
-   "Dots bowled": 10,
+   "Dot balls bowled": 10,
    "Catching": 28
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -2968,15 +2968,15 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 39 bowling spells: 1.0 boundaries conceded per over, 27 sixes, wicketless in 33% of spells.",
   "pct": {
-   "Economy": 29,
+   "Bowling economy": 29,
    "Wickets/match": 94,
-   "Dots bowled": 6,
+   "Dot balls bowled": 6,
    "Catching": 0
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -3125,15 +3125,15 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "Last 40 bowling spells: 0.7 boundaries conceded per over, 16 sixes, wicketless in 32% of spells.",
   "pct": {
-   "Economy": 94,
+   "Bowling economy": 94,
    "Wickets/match": 90,
-   "Dots bowled": 84,
+   "Dot balls bowled": 84,
    "Catching": 33
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -3273,14 +3273,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (26 dismissals): 11 caught, 9 bowled, 2 stumped, 4 run out. 4 of 22 dismissals to spin, 18 to pace.",
   "pct": {
    "Batting avg": 18,
-   "Strike rate": 18,
+   "Batting SR": 18,
    "Six-hitting": 31,
    "30+ scores": 28,
    "Catching": 8
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -3427,22 +3427,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (25 dismissals): 13 caught, 9 bowled, 3 run out. 4 of 22 dismissals to spin, 18 to pace. Last 26 bowling spells: 0.9 boundaries conceded per over, 10 sixes, wicketless in 42% of spells.",
   "pct": {
    "Batting avg": 97,
-   "Strike rate": 97,
+   "Batting SR": 97,
    "Six-hitting": 97,
    "30+ scores": 95,
-   "Economy": 74,
+   "Bowling economy": 74,
    "Wickets/match": 35,
-   "Dots bowled": 77,
+   "Dot balls bowled": 77,
    "Catching": 44
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -3583,14 +3583,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (15 dismissals): 7 caught, 7 bowled, 1 run out. 1 of 14 dismissals to spin, 13 to pace.",
   "pct": {
    "Batting avg": 33,
-   "Strike rate": 49,
+   "Batting SR": 49,
    "Six-hitting": 39,
    "30+ scores": 23,
    "Catching": 51
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -3740,14 +3740,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (37 dismissals): 25 caught, 11 bowled, 1 run out. 4 of 36 dismissals to spin, 32 to pace.",
   "pct": {
    "Batting avg": 90,
-   "Strike rate": 100,
+   "Batting SR": 100,
    "Six-hitting": 94,
    "30+ scores": 90,
    "Catching": 77
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -3892,22 +3892,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (23 dismissals): 13 caught, 6 bowled, 1 lbw, 2 stumped, 1 run out. 4 of 22 dismissals to spin, 18 to pace. Last 32 bowling spells: 1.1 boundaries conceded per over, 14 sixes, wicketless in 59% of spells.",
   "pct": {
    "Batting avg": 74,
-   "Strike rate": 46,
+   "Batting SR": 46,
    "Six-hitting": 58,
    "30+ scores": 64,
-   "Economy": 10,
+   "Bowling economy": 10,
    "Wickets/match": 19,
-   "Dots bowled": 35,
+   "Dot balls bowled": 35,
    "Catching": 64
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -4060,22 +4060,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (28 dismissals): 18 caught, 7 bowled, 2 stumped, 1 run out. 6 of 27 dismissals to spin, 21 to pace. Last 36 bowling spells: 0.8 boundaries conceded per over, 27 sixes, wicketless in 22% of spells.",
   "pct": {
    "Batting avg": 69,
-   "Strike rate": 79,
+   "Batting SR": 79,
    "Six-hitting": 78,
    "30+ scores": 79,
-   "Economy": 100,
+   "Bowling economy": 100,
    "Wickets/match": 74,
-   "Dots bowled": 94,
+   "Dot balls bowled": 94,
    "Catching": 92
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -4226,22 +4226,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (27 dismissals): 11 caught, 8 bowled, 4 lbw, 4 run out. 4 of 23 dismissals to spin, 19 to pace. Last 34 bowling spells: 0.7 boundaries conceded per over, 17 sixes, wicketless in 35% of spells.",
   "pct": {
    "Batting avg": 87,
-   "Strike rate": 82,
+   "Batting SR": 82,
    "Six-hitting": 53,
    "30+ scores": 92,
-   "Economy": 97,
+   "Bowling economy": 97,
    "Wickets/match": 58,
-   "Dots bowled": 61,
+   "Dot balls bowled": 61,
    "Catching": 90
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -4394,22 +4394,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (25 dismissals): 14 caught, 9 bowled, 2 run out. 3 of 23 dismissals to spin, 20 to pace. Last 23 bowling spells: 1.1 boundaries conceded per over, 13 sixes, wicketless in 43% of spells.",
   "pct": {
    "Batting avg": 59,
-   "Strike rate": 95,
+   "Batting SR": 95,
    "Six-hitting": 100,
    "30+ scores": 64,
-   "Economy": 13,
+   "Bowling economy": 13,
    "Wickets/match": 39,
-   "Dots bowled": 45,
+   "Dot balls bowled": 45,
    "Catching": 95
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -4550,14 +4550,14 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (25 dismissals): 10 caught, 9 bowled, 1 stumped, 5 run out. 3 of 20 dismissals to spin, 17 to pace.",
   "pct": {
    "Batting avg": 21,
-   "Strike rate": 33,
+   "Batting SR": 33,
    "Six-hitting": 89,
    "30+ scores": 31,
    "Catching": 13
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
    "Catching": "field"
@@ -4695,15 +4695,15 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 35 bowling spells: 0.8 boundaries conceded per over, 29 sixes, wicketless in 43% of spells.",
   "pct": {
-   "Economy": 39,
+   "Bowling economy": 39,
    "Wickets/match": 61,
-   "Dots bowled": 19,
+   "Dot balls bowled": 19,
    "Catching": 69
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -4841,15 +4841,15 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 37 bowling spells: 0.9 boundaries conceded per over, 24 sixes, wicketless in 38% of spells.",
   "pct": {
-   "Economy": 81,
+   "Bowling economy": 81,
    "Wickets/match": 42,
-   "Dots bowled": 97,
+   "Dot balls bowled": 97,
    "Catching": 72
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -4991,15 +4991,15 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "Last 32 bowling spells: 1.0 boundaries conceded per over, 24 sixes, wicketless in 41% of spells.",
   "pct": {
-   "Economy": 23,
+   "Bowling economy": 23,
    "Wickets/match": 55,
-   "Dots bowled": 42,
+   "Dot balls bowled": 42,
    "Catching": 62
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -5136,15 +5136,15 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 36 bowling spells: 0.9 boundaries conceded per over, 16 sixes, wicketless in 56% of spells.",
   "pct": {
-   "Economy": 48,
+   "Bowling economy": 48,
    "Wickets/match": 45,
-   "Dots bowled": 52,
+   "Dot balls bowled": 52,
    "Catching": 23
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -5291,22 +5291,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (18 dismissals): 10 caught, 6 bowled, 2 run out. 5 of 16 dismissals to spin, 11 to pace. Last 39 bowling spells: 0.8 boundaries conceded per over, 23 sixes, wicketless in 44% of spells.",
   "pct": {
    "Batting avg": 77,
-   "Strike rate": 62,
+   "Batting SR": 62,
    "Six-hitting": 72,
    "30+ scores": 44,
-   "Economy": 71,
+   "Bowling economy": 71,
    "Wickets/match": 87,
-   "Dots bowled": 90,
+   "Dot balls bowled": 90,
    "Catching": 87
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -5455,22 +5455,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (24 dismissals): 7 caught, 14 bowled, 3 run out. 1 of 21 dismissals to spin, 20 to pace. Last 38 bowling spells: 0.9 boundaries conceded per over, 21 sixes, wicketless in 34% of spells.",
   "pct": {
    "Batting avg": 46,
-   "Strike rate": 56,
+   "Batting SR": 56,
    "Six-hitting": 44,
    "30+ scores": 51,
-   "Economy": 45,
+   "Bowling economy": 45,
    "Wickets/match": 52,
-   "Dots bowled": 100,
+   "Dot balls bowled": 100,
    "Catching": 49
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -5610,15 +5610,15 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 38 bowling spells: 0.8 boundaries conceded per over, 24 sixes, wicketless in 45% of spells.",
   "pct": {
-   "Economy": 90,
+   "Bowling economy": 90,
    "Wickets/match": 97,
-   "Dots bowled": 87,
+   "Dot balls bowled": 87,
    "Catching": 36
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -5758,15 +5758,15 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "Last 37 bowling spells: 0.7 boundaries conceded per over, 10 sixes, wicketless in 35% of spells.",
   "pct": {
-   "Economy": 68,
+   "Bowling economy": 68,
    "Wickets/match": 68,
-   "Dots bowled": 74,
+   "Dot balls bowled": 74,
    "Catching": 5
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -5903,15 +5903,15 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 37 bowling spells: 0.8 boundaries conceded per over, 29 sixes, wicketless in 41% of spells.",
   "pct": {
-   "Economy": 61,
+   "Bowling economy": 61,
    "Wickets/match": 77,
-   "Dots bowled": 55,
+   "Dot balls bowled": 55,
    "Catching": 15
   },
   "pct_group": {
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {
@@ -6058,22 +6058,22 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (34 dismissals): 25 caught, 1 bowled, 5 lbw, 3 run out. 6 of 31 dismissals to spin, 25 to pace. Last 24 bowling spells: 0.8 boundaries conceded per over, 14 sixes, wicketless in 50% of spells.",
   "pct": {
    "Batting avg": 79,
-   "Strike rate": 85,
+   "Batting SR": 85,
    "Six-hitting": 81,
    "30+ scores": 82,
-   "Economy": 42,
+   "Bowling economy": 42,
    "Wickets/match": 23,
-   "Dots bowled": 32,
+   "Dot balls bowled": 32,
    "Catching": 56
   },
   "pct_group": {
    "Batting avg": "bat",
-   "Strike rate": "bat",
+   "Batting SR": "bat",
    "Six-hitting": "bat",
    "30+ scores": "bat",
-   "Economy": "bowl",
+   "Bowling economy": "bowl",
    "Wickets/match": "bowl",
-   "Dots bowled": "bowl",
+   "Dot balls bowled": "bowl",
    "Catching": "field"
   },
   "split": {

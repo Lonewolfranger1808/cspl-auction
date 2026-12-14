@@ -310,7 +310,7 @@
   #modal.full .rbox{padding:18px 22px}
   #modal.full .rbox h4{font-size:22px}
   #modal.full .rbox p,#modal.full .rbox ul{font-size:16px}
-  #modal.full .radar{max-width:440px}
+  #modal.full .radar{max-width:560px}
   #modal.full .pb{font-size:14px;grid-template-columns:120px 1fr 44px}
   @media (max-width:900px){ .rgrid{grid-template-columns:1fr} #modal.full .rhead h2{font-size:40px} #modal.full .rbar,#modal.full .rscroll{padding-left:12px;padding-right:12px} }
   .rhead{display:flex;gap:18px;align-items:center}
@@ -336,7 +336,7 @@
   .rbox ul.awards li::before{content:"🏅 "}
   .rbox ul.awards li{background:rgba(242,179,61,.08);border-color:rgba(242,179,61,.3)}
   .pbg{font-size:11px;font-weight:700;letter-spacing:1.2px;color:var(--muted);text-transform:uppercase;margin-top:8px}
-  .radar{width:100%;max-width:340px;display:block;margin:0 auto}
+  .radar{width:100%;max-width:460px;display:block;margin:0 auto}
   .radar .rg{fill:none;stroke:var(--line)} .radar .ax{stroke:var(--line)}
   .radar .ar{fill:rgba(217,248,74,.22);stroke:var(--accent);stroke-width:2}
   .radar .dt{fill:var(--accent)}
@@ -936,7 +936,7 @@ const reportFor = p => (window.CRIC_ANALYSIS || {})[String(p.name).trim().toLowe
 /* ---------- scouting report charts (plain SVG, no libraries) ---------- */
 function radarChart(pct) {
   const keys = Object.keys(pct || {}); if (!keys.length) return '';
-  const N = keys.length, R = 92, cx = 160, cy = 132;
+  const N = keys.length, R = 92, cx = 230, cy = 140;
   const pt = (i, r) => { const a = -Math.PI / 2 + i * 2 * Math.PI / N; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
   const rings = [25, 50, 75, 100].map(v => `<polygon points="${keys.map((_, i) => pt(i, R * v / 100).join(',')).join(' ')}" class="rg"/>`).join('');
   const axes = keys.map((_, i) => `<line x1="${cx}" y1="${cy}" x2="${pt(i, R)[0]}" y2="${pt(i, R)[1]}" class="ax"/>`).join('');
@@ -946,7 +946,7 @@ function radarChart(pct) {
     const [x, y] = pt(i, R + 22), anchor = Math.abs(x - cx) < 8 ? 'middle' : x > cx ? 'start' : 'end';
     return `<text x="${x}" y="${y}" text-anchor="${anchor}" class="${pct[k] == null ? 'na' : ''}">${esc(k)}<tspan x="${x}" dy="13" class="v">${pct[k] == null ? 'n/a' : pct[k] + '%'}</tspan></text>`;
   }).join('');
-  return `<svg viewBox="0 0 320 270" class="radar">${rings}${axes}<polygon points="${poly}" class="ar"/>${dots}${labels}</svg>`;
+  return `<svg viewBox="0 0 460 290" class="radar">${rings}${axes}<polygon points="${poly}" class="ar"/>${dots}${labels}</svg>`;
 }
 function formChart(series) {
   if (!series?.length) return '<div class="muted">No recent matches.</div>';
@@ -1018,7 +1018,7 @@ function reportView(p) {
       <section class="rbox"><h4>Compared with the other 39 players</h4>${radarChart(a.pct)}
         <div class="pbs">${pctBars(a.pct, a.pct_group)}</div>
         <div class="hint">Each bar shows how many players in this auction he beats at that skill. 90% means he's better than 9 out of 10.
-          Batting skills are compared with batters, bowling skills with bowlers. "Dots bowled" means balls he bowls that the batter can't score off.</div></section>
+          Batting skills are compared with batters, bowling skills with bowlers. "Dot balls bowled" = deliveries he bowls that the batter can't score off (higher is better for a bowler).</div></section>
       <section class="rbox"><h4>✅ Strengths</h4>${list(a.strengths, 'good')}
         <h4>⚠️ Watch out</h4>${list(a.cautions, 'warn')}
         <h4>🎯 How he helps the team</h4>${list(a.uses, 'use')}
