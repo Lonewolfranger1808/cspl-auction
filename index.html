@@ -355,6 +355,9 @@
   .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:4px}
   .legend.col{flex-direction:column;gap:6px}
   .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .formc rect.eco-good{fill:var(--ok)} .formc rect.eco-mid{fill:var(--warn)} .formc rect.eco-bad{fill:var(--bad)}
+  .formc .rl.dim{fill:var(--dim);font-weight:500}
+  .lg-eg{background:var(--ok)} .lg-em{background:var(--warn)} .lg-eb{background:var(--bad)}
   .lg-bar{background:var(--muted)} .lg-big{background:var(--accent)} .lg-wk{background:var(--bowl);border-radius:50%!important}
   .splitw{display:flex;gap:18px;align-items:center}
   .donut{width:110px;height:110px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
@@ -963,6 +966,25 @@ function formChart(series) {
   return `<svg viewBox="0 0 ${W} 186" class="formc"><line x1="0" y1="${base}" x2="${W}" y2="${base}" class="ax"/>${bars}</svg>
     <div class="legend"><span><i class="lg-bar"></i>Runs (* not out)</span><span><i class="lg-big"></i>30+</span><span><i class="lg-wk"></i>Wicket</span><span>4-28 = overs-runs bowled</span></div>`;
 }
+function bowlChart(series) {
+  const sp = (series || []);
+  if (!sp.some(s => s.bballs)) return '<div class="muted">Didn\'t bowl in these matches.</div>';
+  const n = sp.length, W = 640, slot = W / n, base = 128;
+  const maxW = Math.max(3, ...sp.map(s => s.wkts || 0));
+  const bars = sp.map((s, i) => {
+    const x = i * slot + slot * 0.2, w = slot * 0.6, d = s.date ? s.date.slice(8, 10) + '/' + s.date.slice(5, 7) : '';
+    if (!s.bballs) return `<text x="${x + w / 2}" y="${base - 6}" class="rl dim">DNB</text><text x="${x + w / 2}" y="${base + 50}" class="sm dim">${d}</text>`;
+    const econ = s.conceded / s.bballs * 6, h = s.wkts ? Math.max(6, s.wkts / maxW * 100) : 3;
+    const ov = Math.floor(s.bballs / 6) + (s.bballs % 6 ? '.' + s.bballs % 6 : '');
+    return `<rect x="${x}" y="${base - h}" width="${w}" height="${h}" rx="4" class="${econ <= 7.5 ? 'eco-good' : econ > 10 ? 'eco-bad' : 'eco-mid'}"/>
+      <text x="${x + w / 2}" y="${base - h - 6}" class="rl">${s.wkts}/${s.conceded}</text>
+      <text x="${x + w / 2}" y="${base + 18}" class="sm">${ov} ov</text>
+      <text x="${x + w / 2}" y="${base + 33}" class="sm">econ ${econ.toFixed(1)}</text>
+      <text x="${x + w / 2}" y="${base + 50}" class="sm dim">${d}</text>`;
+  }).join('');
+  return `<svg viewBox="0 0 ${W} 186" class="formc"><line x1="0" y1="${base}" x2="${W}" y2="${base}" class="ax"/>${bars}</svg>
+    <div class="legend"><span>Bar height = wickets · label = wickets/runs</span><span><i class="lg-eg"></i>Economy 7.5 or less</span><span><i class="lg-em"></i>7.5–10</span><span><i class="lg-eb"></i>Above 10</span></div>`;
+}
 function splitDonut(sp) {
   if (!sp) return '';
   const tot = sp.fours + sp.sixes + sp.other || 1, a = sp.fours / tot * 100, b = a + sp.sixes / tot * 100;
@@ -1002,7 +1024,11 @@ function reportView(p) {
         <h4>🎯 How he helps the team</h4>${list(a.uses, 'use')}
         ${a.split ? `<h4>Where his runs come from</h4><div class="splitw">${splitDonut(a.split)}</div>` : ''}</section>
     </div>
-    <section class="rbox"><h4>Last ${a.recent?.length || 0} matches</h4>${formChart(a.recent)}<p>${esc(a.form)}</p>
+    <section class="rbox">
+      ${p.role !== 'Bowler' ? `<h4>🏏 Batting · last ${a.recent?.length || 0} matches</h4>${formChart(a.recent)}` : ''}
+      ${p.role === 'Bowler' || p.role === 'All-rounder' || (a.recent || []).filter(s => s.bballs).length >= 3
+        ? `<h4>🎯 Bowling · last ${a.recent?.length || 0} matches</h4>${bowlChart(a.recent)}` : ''}
+      <p>${esc(a.form)}</p>
       ${a.deep ? `<h4>🔍 Deeper look (last 40 matches)</h4><p>${esc(a.deep)}</p>` : ''}</section>
     <div class="rgrid">
       <section class="rbox"><h4>🏏 Batting</h4><p>${esc(a.batting)}</p></section>
