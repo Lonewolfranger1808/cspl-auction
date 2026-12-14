@@ -154,7 +154,7 @@ window.CRIC_ANALYSIS = {
   "summary": "Vijay is a batter with 200 matches on CricHeroes. Best at: strike rate 142.4: 5th fastest of the 40 batters in this auction.",
   "strengths": [
    "Strike rate 142.4: 5th fastest of the 40 batters in this auction",
-   "Award winner: Most 6s In Tournament at Dhi School of Excellence presents CSPL Season 2 (2026)",
+   "Award winner: Best Batter of the tournament at CS Championship (2025), plus 1 more tournament award",
    "Batting average 34.9: the highest of the 40 batters in this auction",
    "Power: a six every 18 balls, 4th best six-hitter in this auction",
    "Safe hands: 0.69 catches per match",
@@ -172,6 +172,7 @@ window.CRIC_ANALYSIS = {
   "fielding": "139 catches, 2 stumpings and 16 run-outs in 200 matches.",
   "form": "Last 10 matches (2026-11-07 to 2026-12-12): 260 runs in 9 innings (strike rate 123.8, best 67), usually batting at 5 (middle order).",
   "awards": [
+   "Best Batter of the tournament · CS Championship (2025)",
    "Most 6s In Tournament · Dhi School of Excellence presents CSPL Season 2 (2026)"
   ],
   "leadership": "Captained 23 matches, winning 68.2% of them. Teams he has led: CS Vikings (12 matches, won 5, 2023–2026), Cool Finishers (9 matches, won 8, 2024–2025), Thunder Bolts (1 match, won 1, 2024), SUPER SMASHERS (1 match, won 1, 2024). Played 5 tournament finals and won 4.",
