@@ -438,7 +438,7 @@
   .crow em{font-style:normal;font-family:var(--cd);font-weight:800;color:var(--accent);font-size:16px;grid-column:3}
   .crow small{display:none}
   @media (max-width:640px){.hcaps{grid-template-columns:1fr}}
-  .hleads{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .hleads{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   .hlb{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
   .hlb h4{margin:0 0 4px;font-family:var(--cd);font-size:20px;text-transform:uppercase}
   .lead{display:grid;grid-template-columns:18px 40px 1fr auto;gap:10px;align-items:center;cursor:pointer;padding:6px;border-radius:10px}
@@ -1154,7 +1154,9 @@ function reportView(p) {
       ${a.deep ? `<h4>🔍 Deeper look (last 40 matches)</h4><p>${esc(a.deep)}</p>` : ''}</section>
     <div class="rgrid">
       <section class="rbox"><h4>🏏 Batting</h4><p>${esc(a.batting)}</p></section>
-      <section class="rbox"><h4>🎯 Bowling</h4><p>${esc(a.bowling)}</p></section>
+      <section class="rbox"><h4>🎯 Bowling</h4><p>${esc(a.bowling)}</p>
+        ${a.hattricks?.length ? `<h4>🎩 Hat-tricks</h4><ul class="titles caps">${a.hattricks.map(t => `<li>🎩 ${esc(t)}</li>`).join('')}</ul>` : ''}
+        ${a.best_spells?.length ? `<h4>🔥 Best spells</h4><ul class="titles caps">${a.best_spells.map(t => `<li>🎯 ${esc(t)}</li>`).join('')}</ul>` : ''}</section>
     </div>
     <div class="rgrid">
       <section class="rbox"><h4>🏆 Leadership & titles</h4>
@@ -1299,6 +1301,9 @@ function viewHome() {
     const p = byCric(x.id);
     return `<div class="crow ${p ? 'plink' : ''}" ${p ? `onclick="openCard(${p.id},'report')"` : ''}><span class="rk">${i + 1}</span>${p ? avatar(p, 30) : `<div class="avatar ini" style="width:30px;height:30px;font-size:11px;margin:0">${esc(initials(x.name))}</div>`}
       <b>${esc(p ? p.name : x.name)}</b><em>${val(x)}</em><small>${sub(x)}</small></div>`; }).join('')}</div>` : '';
+  const bestFig = () => S.players.map(p => { const b = String(statsFor(p)?.stats?.Best || ''); const [w, r] = b.split('/').map(Number); return { p, b, w: w || 0, r: isNaN(r) ? 999 : r }; })
+    .filter(x => x.w).sort((a, b) => b.w - a.w || a.r - b.r).slice(0, 3)
+    .map((x, i) => `<div class="lead" onclick="openCard(${x.p.id},'report')"><span class="rk">${i + 1}</span>${avatar(x.p, 40)}<div><b>${esc(x.p.name)}</b><small>${esc(x.p.role)}</small></div><em>${esc(x.b)}</em></div>`).join('');
   const teamCard = (T0, i) => {
     const r = (H.teams || {})[T0.name] || {};
     return `<div class="hteam" style="--c:${esc(T0.color)}">
@@ -1310,6 +1315,8 @@ function viewHome() {
         ${capList('🟠 Orange cap · most runs', r.orange, x => `${f(x.value)} runs`, x => `${x.inns} inns`)}
         ${capList('🟣 Purple cap · most wickets', r.purple, x => `${f(x.value)} wkts`, x => x.econ ? `econ ${x.econ}` : '')}
         ${capList('🏏 Most fours', r.fours, x => `${f(x.value)} fours`, () => '')}
+        ${capList('🎯 Best figures in an innings', r.best, x => x.value, () => '')}
+        ${capList('🧱 Most maiden overs', r.maidens, x => `${f(x.value)} maidens`, () => '')}
         ${capList('💥 Most sixes', r.sixes, x => `${f(x.value)} sixes`, () => '')}
       </div>
       <div class="hint">Counts only matches played for ${esc(T0.name)}.</div>
@@ -1340,6 +1347,7 @@ function viewHome() {
       <div class="hleads">
         <div class="hlb"><h4>🏏 Most runs</h4>${leaders('Runs')}</div>
         <div class="hlb"><h4>🎯 Most wickets</h4>${leaders('Wickets')}</div>
+        <div class="hlb"><h4>🎯 Best figures</h4>${bestFig()}</div>
         <div class="hlb"><h4>🏏 Most fours</h4>${leaders('Fours')}</div>
         <div class="hlb"><h4>💥 Most sixes</h4>${leaders('Sixes')}</div>
         <div class="hlb"><h4>📅 Most matches</h4>${leaders('Matches')}</div>
