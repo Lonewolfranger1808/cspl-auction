@@ -431,6 +431,38 @@
   .hauction h2{margin:6px 0;font-family:var(--cd);font-weight:800;font-size:34px;text-transform:uppercase}
   .hauction p{margin:0;color:var(--muted)} .hauction .lbl{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
   @media (max-width:1000px){.hhero{grid-template-columns:1fr;padding:30px 22px}.hstats,.hleads{grid-template-columns:1fr 1fr}.hteams{grid-template-columns:1fr}.hauction{flex-direction:column;align-items:flex-start}}
+  @media (max-width:640px){
+    html,body{overflow-x:hidden}
+    header{flex-wrap:wrap;gap:0 10px;padding:0 12px}
+    header .logo{flex:1;padding:8px 0}
+    header > button{padding:6px 10px}
+    nav{order:3;width:100%;overflow-x:auto;gap:18px;scrollbar-width:none}
+    nav::-webkit-scrollbar{display:none}
+    nav button{padding:10px 2px 9px;white-space:nowrap}
+    main{padding:14px 12px}
+    .home{gap:22px}
+    .home,.home > *,.hhero > *,.hsec,.hteams > *,.hleads > *,.hstats > *{min-width:0;max-width:100%}
+    .hcta{flex-direction:column}
+    .hcta .big{width:100%}
+    .hhero{padding:22px 16px;border-radius:18px;gap:18px}
+    .hhero h1{font-size:34px}
+    .hhero p{font-size:15px}
+    .hcta .big{flex:1;font-size:15px;padding:12px 14px}
+    .hhero-r{gap:8px}
+    .hhero-r em{font-size:24px}
+    .hvs{min-width:0;flex:1;padding:12px 8px}
+    .hvs b{font-size:16px;text-align:center}
+    .hvlogo{width:60px;height:60px}
+    .hstats,.hleads{grid-template-columns:1fr}
+    .hstats div{padding:12px 14px}
+    .hstats b{font-size:30px}
+    .hhead h2{font-size:26px}
+    .tscroll{grid-auto-columns:82vw}
+    .hteam-nums{grid-template-columns:repeat(2,1fr)}
+    .hteam-top h3{font-size:24px}
+    .hauction{padding:20px 18px}
+    .hauction h2{font-size:26px}
+  }
 
   /* landing hero (before the auction starts) */
   .hero{position:relative;width:100%;border-radius:20px;overflow:hidden;border:1px solid var(--line);padding:34px 24px;text-align:center;
