@@ -1292,7 +1292,7 @@ function viewHome() {
   const H = window.CSPL_HOME || { tracker: [], teams: {}, totals: {} };
   const T = H.totals || {}, f = v => (v || 0).toLocaleString('en-IN');
   const titles = Object.values(H.teams || {}).reduce((a, t) => a + (t.titles?.length || 0), 0);
-  const leaders = (key, label, n = 3) => S.players.map(p => ({ p, v: Number(statsFor(p)?.stats?.[key]) || 0 }))
+  const leaders = (key, label, n = 5) => S.players.map(p => ({ p, v: Number(statsFor(p)?.stats?.[key]) || 0 }))
     .sort((a, b) => b.v - a.v).slice(0, n)
     .map((x, i) => `<div class="lead" onclick="openCard(${x.p.id},'report')"><span class="rk">${i + 1}</span>${avatar(x.p, 40)}<div><b>${esc(x.p.name)}</b><small>${esc(x.p.role)}</small></div><em>${f(x.v)}</em></div>`).join('');
   const byCric = id => { const nm = Object.entries(window.CRIC_STATS || {}).find(([, v]) => v.cricheroes?.id === id)?.[0];
@@ -1302,7 +1302,7 @@ function viewHome() {
     return `<div class="crow ${p ? 'plink' : ''}" ${p ? `onclick="openCard(${p.id},'report')"` : ''}><span class="rk">${i + 1}</span>${p ? avatar(p, 30) : `<div class="avatar ini" style="width:30px;height:30px;font-size:11px;margin:0">${esc(initials(x.name))}</div>`}
       <b>${esc(p ? p.name : x.name)}</b><em>${val(x)}</em><small>${sub(x)}</small></div>`; }).join('')}</div>` : '';
   const bestFig = () => S.players.map(p => { const b = String(statsFor(p)?.stats?.Best || ''); const [w, r] = b.split('/').map(Number); return { p, b, w: w || 0, r: isNaN(r) ? 999 : r }; })
-    .filter(x => x.w).sort((a, b) => b.w - a.w || a.r - b.r).slice(0, 3)
+    .filter(x => x.w).sort((a, b) => b.w - a.w || a.r - b.r).slice(0, 5)
     .map((x, i) => `<div class="lead" onclick="openCard(${x.p.id},'report')"><span class="rk">${i + 1}</span>${avatar(x.p, 40)}<div><b>${esc(x.p.name)}</b><small>${esc(x.p.role)}</small></div><em>${esc(x.b)}</em></div>`).join('');
   const teamCard = (T0, i) => {
     const r = (H.teams || {})[T0.name] || {};
