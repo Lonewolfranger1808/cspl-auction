@@ -364,6 +364,74 @@
   .donut > div{width:74px;height:74px;border-radius:50%;background:var(--panel2);display:flex;flex-direction:column;align-items:center;justify-content:center}
   .donut b{font-family:var(--cd);font-size:24px;line-height:1} .donut span{font-size:8px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;text-align:center;line-height:1.2;max-width:60px}
 
+  /* home page */
+  .home{max-width:1400px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+  .hhero{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center;padding:48px 40px;border-radius:24px;overflow:hidden;border:1px solid var(--line);
+         background:linear-gradient(90deg,rgba(12,13,16,.94) 0%,rgba(12,13,16,.78) 50%,rgba(12,13,16,.45) 100%),url('assets/ground.jpg') center 35%/cover no-repeat,#15171C}
+  .hpills{display:flex;gap:8px;flex-wrap:wrap}
+  .hp{border:1px solid var(--line);background:rgba(28,31,38,.7);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;color:var(--muted)}
+  .hp.gold{background:var(--accent);color:#0C0D10;border-color:var(--accent)}
+  .hhero h1{font-family:var(--cd);font-weight:800;font-size:clamp(40px,5vw,76px);line-height:.98;margin:18px 0 14px;text-transform:uppercase}
+  .hhero h1 span{color:var(--accent)}
+  .hhero p{color:#D6D9E0;font-size:17px;line-height:1.55;max-width:620px;margin:0}
+  .hcta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+  .hhero-r{display:flex;align-items:center;justify-content:center;gap:18px}
+  .hhero-r em{font-family:var(--cd);font-style:normal;font-weight:800;font-size:40px;color:var(--accent)}
+  .hvs{display:flex;flex-direction:column;align-items:center;gap:10px;background:rgba(21,23,28,.85);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:18px;padding:18px 22px;min-width:170px}
+  .hvs b{font-family:var(--cd);font-size:24px;text-transform:uppercase}
+  .hvlogo{width:96px;height:96px;border-radius:16px;object-fit:cover}
+  .hstats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .hstats div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;align-items:center;gap:14px}
+  .hstats b{font-family:var(--cd);font-weight:800;font-size:38px;color:var(--accent);line-height:1}
+  .hstats span{color:var(--muted);font-size:13px;line-height:1.3}
+  .hsec{display:flex;flex-direction:column;gap:14px}
+  .hhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;border-left:4px solid var(--accent);padding-left:14px}
+  .hhead h2{margin:0;font-family:var(--cd);font-weight:800;font-size:34px;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+  .hhead p{margin:2px 0 0;color:var(--muted);font-size:14px}
+  .live{font-family:Inter,sans-serif;font-size:10px;font-weight:800;letter-spacing:1px;background:var(--bad);color:#fff;border-radius:6px;padding:3px 7px;display:inline-flex;align-items:center;gap:5px}
+  .live::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse2 1.2s infinite}
+  @keyframes pulse2{50%{opacity:.3}}
+  .filters.tf button{padding:7px 12px;font-size:13px}
+  .tscroll{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(290px,1fr);gap:14px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+  .tcard{scroll-snap-align:start;cursor:pointer;display:flex;flex-direction:column;gap:8px}
+  .tday{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:6px}
+  .tday i{width:9px;height:9px;border-radius:50%;border:2px solid var(--accent)}
+  .tbody{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;transition:transform .15s,border-color .15s}
+  .tcard:hover .tbody{transform:translateY(-3px);border-color:var(--accent)}
+  .tcard.won .tbody{border-top:3px solid var(--ok)} .tcard.lost .tbody{border-top:3px solid var(--bad)}
+  .twho{display:flex;gap:10px;align-items:center}
+  .twho b{display:block;font-size:14px} .twho span{font-size:11px;color:var(--muted);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .twho .tier{font-size:9px;padding:2px 6px;font-style:normal}
+  .tbody h4{margin:0;font-size:15px;line-height:1.4;font-weight:700}
+  .tchips{display:flex;flex-wrap:wrap;gap:5px}
+  .tchips span{font-size:11px;font-weight:700;border:1px solid var(--line);background:var(--panel2);border-radius:6px;padding:3px 7px}
+  .ttour{font-size:11px;color:var(--dim);margin-top:auto}
+  .hteams{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .hteam{background:var(--panel);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+  .hteam-top{display:flex;gap:14px;align-items:center}
+  .hteam-top h3{margin:2px 0;font-family:var(--cd);font-weight:800;font-size:30px;text-transform:uppercase}
+  .hteam-top small{color:var(--muted)} .hteam .lbl{font-size:10px;font-weight:700;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase}
+  .hlogo{width:70px;height:70px;border-radius:14px;object-fit:cover}
+  .hteam-nums{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .hteam-nums div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px}
+  .hteam-nums b{display:block;font-family:var(--cd);font-weight:800;font-size:28px;line-height:1}
+  .hteam-nums span{font-size:10px;font-weight:700;letter-spacing:1px;color:var(--muted);text-transform:uppercase}
+  .htitles{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .htitles li{background:rgba(217,248,74,.07);border:1px solid rgba(217,248,74,.22);border-radius:10px;padding:7px 10px;font-size:13px;display:flex;justify-content:space-between;gap:8px}
+  .htitles li span{color:var(--muted)}
+  .hleads{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .hlb{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
+  .hlb h4{margin:0 0 4px;font-family:var(--cd);font-size:20px;text-transform:uppercase}
+  .lead{display:grid;grid-template-columns:18px 40px 1fr auto;gap:10px;align-items:center;cursor:pointer;padding:6px;border-radius:10px}
+  .lead:hover{background:var(--panel2)}
+  .lead .rk{font-family:var(--cd);font-weight:800;color:var(--muted)}
+  .lead b{display:block;font-size:14px} .lead small{color:var(--muted);font-size:11px}
+  .lead em{font-style:normal;font-family:var(--cd);font-weight:800;font-size:22px;color:var(--accent)}
+  .hauction{flex-direction:row;justify-content:space-between;align-items:center;gap:20px;background:radial-gradient(120% 140% at 0% 0%,rgba(217,248,74,.14),transparent 60%),var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px 32px}
+  .hauction h2{margin:6px 0;font-family:var(--cd);font-weight:800;font-size:34px;text-transform:uppercase}
+  .hauction p{margin:0;color:var(--muted)} .hauction .lbl{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+  @media (max-width:1000px){.hhero{grid-template-columns:1fr;padding:30px 22px}.hstats,.hleads{grid-template-columns:1fr 1fr}.hteams{grid-template-columns:1fr}.hauction{flex-direction:column;align-items:flex-start}}
+
   /* landing hero (before the auction starts) */
   .hero{position:relative;width:100%;border-radius:20px;overflow:hidden;border:1px solid var(--line);padding:34px 24px;text-align:center;
         background:linear-gradient(180deg,rgba(12,13,16,.45) 0%,rgba(12,13,16,.72) 45%,rgba(12,13,16,.95) 100%),
@@ -390,7 +458,7 @@
 </head>
 <body>
 <header>
-  <div class="logo"><div class="mark">CSPL</div><h1><span id="title">CSPL Auction</span><small>Player auction</small></h1></div>
+  <div class="logo"><div class="mark">CSPL</div><h1><span id="title">CSPL Auction</span><small>CS Premier League</small></h1></div>
   <nav id="nav"></nav>
   <button onclick="toggleFullscreen()" title="Fullscreen (F)">⛶</button>
 </header>
@@ -401,6 +469,7 @@
 
 <script src="data/stats.js"></script>
 <script src="data/analysis.js"></script>
+<script src="data/home.js"></script>
 <script>
 const KEY = 'cspl-auction-v1';
 // CSPL roster: [name, role, note, base price]. KF = Karthik's friend.
@@ -484,7 +553,7 @@ function newPlayer(id, name, role, base, photo, note) {
 }
 
 let S = load();
-let view = 'auction'; // the start screen (hero) is the home page
+let view = 'home'; // home page first; the auction is one section of the site
 let filter = 'all';
 
 function load() {
@@ -734,10 +803,10 @@ function release(id) {
 function render() {
   document.title = S.settings.title;
   $('#title').textContent = S.settings.title;
-  const tabs = [['auction', 'Auction'], ['cards', 'Cards'], ['teams', 'Teams'], ['players', 'Players'], ['setup', 'Setup']];
+  const tabs = [['home', 'Home'], ['auction', 'Auction'], ['cards', 'Players'], ['teams', 'Teams'], ['players', 'List'], ['setup', 'Setup']];
   $('#nav').innerHTML = tabs.map(([k, l]) => `<button class="${view === k ? 'active' : ''}" onclick="view='${k}';render()">${l}</button>`).join('');
   const app = $('#app');
-  const views = { auction: viewAuction, cards: viewCards, teams: viewTeams, players: viewPlayers, setup: viewSetup };
+  const views = { home: viewHome, auction: viewAuction, cards: viewCards, teams: viewTeams, players: viewPlayers, setup: viewSetup };
   app.innerHTML = (views[view] || viewSetup)();
   tick();
 }
@@ -1114,6 +1183,85 @@ function renderModal() {
     <button onclick="flipCard()">Flip <kbd>Space</kbd></button>
     ${canAuction ? '<button class="primary" onclick="auctionFromCard()">Auction now</button>' : ''}
     <button onclick="closeCard()">Close <kbd>Esc</kbd></button>
+  </div>`;
+}
+/* ---------- home page ---------- */
+let trackFilter = 'all';
+function dayLabel(d, ago) {
+  if (ago <= 0) return 'Today';
+  if (ago === 1) return 'Yesterday';
+  const dt = new Date(d + 'T00:00:00');
+  return dt.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' });
+}
+function homeTracker(H) {
+  const items = (H.tracker || []).filter(t => trackFilter === 'all' || (trackFilter === 'big' && t.impact >= 40) || (trackFilter === 'won' && t.outcome === 'won') || t.role === trackFilter);
+  const card = t => {
+    const p = S.players.find(x => x.name === t.name);
+    return `<article class="tcard ${t.outcome}" ${p ? `onclick="openCard(${p.id},'report')"` : ''}>
+      <div class="tday"><i></i>${esc(dayLabel(t.date, t.days_ago))}</div>
+      <div class="tbody">
+        <div class="twho">${p ? avatar(p, 44) : `<div class="avatar ini" style="width:44px;height:44px;font-size:16px;margin:0">${esc(initials(t.name))}</div>`}
+          <div><b>${esc(t.name)}</b><span><em class="${roleClass({ role: t.role })} tier" style="position:static">${esc(t.role)}</em> ${esc(t.team)}</span></div></div>
+        <h4>${esc(t.headline)}</h4>
+        <div class="tchips">${t.chips.map(c => `<span>${esc(c)}</span>`).join('')}</div>
+        <div class="ttour">${esc(t.tournament || 'Match')}${t.round ? ' · ' + esc(t.round) : ''}</div>
+      </div></article>`;
+  };
+  return `<section class="hsec">
+    <div class="hhead"><div><h2>Player Tracker <span class="live">LIVE</span></h2><p>What our ${S.players.length} players have been up to, from their latest CricHeroes matches</p></div>
+      <div class="filters tf"><button class="${trackFilter === 'all' ? 'active' : ''}" onclick="trackFilter='all';render()">All</button>
+        ${[['big', '🔥 Big performances'], ['won', '✅ Wins'], ['Batter', '🏏 Batters'], ['Wicket-keeper', '🧤 Keepers'], ['All-rounder', '⚡ All-rounders'], ['Bowler', '🎯 Bowlers']].map(([k, l]) => `<button class="${trackFilter === k ? 'active' : ''}" onclick="trackFilter='${k}';render()">${l}</button>`).join('')}</div></div>
+    ${items.length ? `<div class="tscroll">${items.map(card).join('')}</div>` : '<div class="muted">No matches for this filter.</div>'}
+    <div class="hint">Updated ${esc(H.generated || '')}. Click a card for the full scouting report.</div>
+  </section>`;
+}
+function viewHome() {
+  const H = window.CSPL_HOME || { tracker: [], teams: {}, totals: {} };
+  const T = H.totals || {}, f = v => (v || 0).toLocaleString('en-IN');
+  const titles = Object.values(H.teams || {}).reduce((a, t) => a + (t.titles?.length || 0), 0);
+  const leaders = (key, label, n = 3) => S.players.map(p => ({ p, v: Number(statsFor(p)?.stats?.[key]) || 0 }))
+    .sort((a, b) => b.v - a.v).slice(0, n)
+    .map((x, i) => `<div class="lead" onclick="openCard(${x.p.id},'report')"><span class="rk">${i + 1}</span>${avatar(x.p, 40)}<div><b>${esc(x.p.name)}</b><small>${esc(x.p.role)}</small></div><em>${f(x.v)}</em></div>`).join('');
+  const teamCard = (T0, i) => {
+    const r = (H.teams || {})[T0.name] || {};
+    return `<div class="hteam" style="--c:${esc(T0.color)}">
+      <div class="hteam-top">${logo(T0, 'hlogo')}<div><span class="lbl">Team ${i + 1}</span><h3>${esc(T0.name)}</h3><small>${r.since ? 'On CricHeroes since ' + r.since : ''}</small></div></div>
+      <div class="hteam-nums"><div><b>${f(r.matches)}</b><span>Matches</span></div><div><b>${f(r.won)}</b><span>Won</span></div>
+        <div><b>${r.win_pct != null ? r.win_pct + '%' : '—'}</b><span>Win rate</span></div><div><b>${f(r.titles?.length)}</b><span>Titles</span></div></div>
+      ${r.titles?.length ? `<ul class="htitles">${r.titles.slice(0, 4).map(x => `<li>🏆 ${esc(x.tournament)} <span>${esc(x.year)}</span></li>`).join('')}</ul>` : ''}
+    </div>`;
+  };
+  return `<div class="home">
+    <section class="hhero">
+      <div class="hhero-l">
+        <div class="hpills"><span class="hp gold">🏏 CSPL Season 3</span><span class="hp">${S.teams.length} teams</span><span class="hp">${S.players.length} players</span></div>
+        <h1>One ground. One family.<br><span>Two teams. One trophy.</span></h1>
+        <p>The home of the CS Premier League: our players, their latest matches, scouting reports and the Season 3 auction, all in one place.</p>
+        <div class="hcta"><button class="primary big" onclick="view='auction';render()">Go to the auction →</button>
+          <button class="big" onclick="view='cards';render()">Meet the players</button></div>
+      </div>
+      <div class="hhero-r">${S.teams.map((T0, i) => `<div class="hvs" style="--c:${esc(T0.color)}">${logo(T0, 'hvlogo')}<b>${esc(T0.name)}</b></div>`).join('<em>VS</em>')}</div>
+    </section>
+    <section class="hstats">
+      <div><b>${f(T.matches)}</b><span>Matches played by our players</span></div>
+      <div><b>${f(T.runs)}</b><span>Runs scored</span></div>
+      <div><b>${f(T.wickets)}</b><span>Wickets taken</span></div>
+      <div><b>${f(titles)}</b><span>Titles won by our two teams</span></div>
+    </section>
+    ${homeTracker(H)}
+    <section class="hsec"><div class="hhead"><div><h2>The Teams</h2><p>Records from every match on CricHeroes</p></div></div>
+      <div class="hteams">${S.teams.map(teamCard).join('')}</div></section>
+    <section class="hsec"><div class="hhead"><div><h2>Leaderboard</h2><p>Career numbers across all their CricHeroes matches</p></div>
+      <button onclick="view='cards';render()">All players →</button></div>
+      <div class="hleads">
+        <div class="hlb"><h4>🏏 Most runs</h4>${leaders('Runs')}</div>
+        <div class="hlb"><h4>🎯 Most wickets</h4>${leaders('Wickets')}</div>
+        <div class="hlb"><h4>💥 Most sixes</h4>${leaders('Sixes')}</div>
+        <div class="hlb"><h4>📅 Most matches</h4>${leaders('Matches')}</div>
+      </div></section>
+    <section class="hsec hauction"><div><span class="lbl">Season 3 auction</span><h2>${fmt(S.settings.purse)} each. ${S.settings.maxSquad} players. One shot.</h2>
+      <p>Bid live, read every player's scouting report, and build your squad.</p></div>
+      <button class="primary big" onclick="view='auction';render()">Open the auction →</button></section>
   </div>`;
 }
 function viewCards() {
