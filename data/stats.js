@@ -945,5 +945,101 @@ window.CRIC_STATS = {
    "name": "ADI",
    "url": "https://cricheroes.com/player-profile/3597515/adi/statistics"
   }
+ },
+ "tarun reddy": {
+  "style": "RHB · Right-arm medium",
+  "badges": [
+   "Accumulator",
+   "Wildcard"
+  ],
+  "stats": {
+   "Matches": 89,
+   "Runs": 560,
+   "Wickets": 81,
+   "Highest": 53,
+   "Average": "11.67",
+   "StrikeRate": "95.73",
+   "Fours": 49,
+   "Sixes": 4,
+   "Best": "4/10",
+   "Economy": "8.13"
+  },
+  "cricheroes": {
+   "id": 8662726,
+   "name": "Tarun reddy",
+   "url": "https://cricheroes.com/player-profile/8662726/tarun-reddy/statistics"
+  }
+ },
+ "shashank": {
+  "style": "RHB · Right-arm medium",
+  "badges": [
+   "Steady Batter",
+   "Aspirant"
+  ],
+  "stats": {
+   "Matches": 20,
+   "Runs": 56,
+   "Wickets": 19,
+   "Highest": "13*",
+   "Average": "5.60",
+   "StrikeRate": "70.89",
+   "Fours": 2,
+   "Sixes": 0,
+   "Best": "3/26",
+   "Economy": "8.83"
+  },
+  "cricheroes": {
+   "id": 16388870,
+   "name": "Shashannk Deshpande",
+   "url": "https://cricheroes.com/player-profile/16388870/shashannk-deshpande/statistics"
+  }
+ },
+ "shankar": {
+  "style": "RHB · Right-arm fast",
+  "badges": [
+   "Classicist",
+   "Aspirant"
+  ],
+  "stats": {
+   "Matches": 190,
+   "Runs": 2227,
+   "Wickets": 54,
+   "Highest": "61*",
+   "Average": "19.71",
+   "StrikeRate": "99.55",
+   "Fours": 218,
+   "Sixes": 12,
+   "Best": "4/29",
+   "Economy": "8.79"
+  },
+  "cricheroes": {
+   "id": 6956065,
+   "name": "Shankar Baba Chary",
+   "url": "https://cricheroes.com/player-profile/6956065/shankar-baba-chary/statistics"
+  }
+ },
+ "vikram k": {
+  "style": "RHB · Right-arm medium",
+  "badges": [
+   "Classicist",
+   "Wildcard"
+  ],
+  "stats": {
+   "Matches": 78,
+   "Runs": 274,
+   "Wickets": 69,
+   "Highest": 24,
+   "Average": "8.30",
+   "StrikeRate": "90.13",
+   "Fours": 31,
+   "Sixes": 1,
+   "Best": "4/5",
+   "Economy": "9.00"
+  },
+  "cricheroes": {
+   "id": 16877674,
+   "name": "Vikram K",
+   "url": "https://cricheroes.com/player-profile/16877674/vikram-k/statistics"
+  }
  }
 };

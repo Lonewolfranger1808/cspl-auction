@@ -4,7 +4,7 @@ window.CRIC_ANALYSIS = {
   "summary": "Vinay is a batter with 151 matches on CricHeroes. Stands out for: big-match winner: won 2 finals (as captain: CSPL season - 1 2023; as a player: WHITE BALL FRIENDLY TOURNAMENT - S3 2026).",
   "strengths": [
    "Big-match winner: won 2 finals (as captain: CSPL season - 1 2023; as a player: WHITE BALL FRIENDLY TOURNAMENT - S3 2026)",
-   "Batting average 29.3: 4th highest of the 40 batters in this auction",
+   "Batting average 29.3: 4th highest of the 44 batters in this auction",
    "Experienced captain: led 43 matches with a 49% win rate"
   ],
   "cautions": [
@@ -28,11 +28,11 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (28 dismissals): 12 caught, 13 bowled, 1 lbw, 1 stumped, 1 run out. 5 of 27 dismissals to spin, 22 to pace.",
   "pct": {
-   "Batting avg": 92,
-   "Batting SR": 67,
-   "Six-hitting": 56,
-   "30+ scores": 85,
-   "Catching": 85
+   "Batting avg": 93,
+   "Batting SR": 70,
+   "Six-hitting": 59,
+   "30+ scores": 86,
+   "Catching": 86
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -152,14 +152,14 @@ window.CRIC_ANALYSIS = {
   }
  },
  "vijay": {
-  "summary": "Vijay is a batter with 200 matches on CricHeroes. Stands out for: strike rate 142.4: 5th fastest of the 40 batters in this auction.",
+  "summary": "Vijay is a batter with 200 matches on CricHeroes. Stands out for: strike rate 142.4: 5th fastest of the 44 batters in this auction.",
   "strengths": [
-   "Strike rate 142.4: 5th fastest of the 40 batters in this auction",
+   "Strike rate 142.4: 5th fastest of the 44 batters in this auction",
    "Award winner: Best Batter of the tournament at CS Championship (2025), plus 1 more tournament award",
-   "Batting average 34.9: the highest of the 40 batters in this auction",
+   "Batting average 34.9: the highest of the 44 batters in this auction",
    "Power: a six every 18 balls, 4th best six-hitter in this auction",
    "Safe hands: 0.69 catches per match",
-   "Run-maker: 5,374 career runs, 2nd highest of all 40 players"
+   "Run-maker: 5,374 career runs, 2nd highest of all 44 players"
   ],
   "cautions": [
    "Small weak spot: bowled in 29% of recent dismissals; 28% of batters here get bowled less often"
@@ -188,10 +188,10 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (31 dismissals): 20 caught, 9 bowled, 2 stumped. 9 of 31 dismissals to spin, 22 to pace.",
   "pct": {
    "Batting avg": 100,
-   "Batting SR": 90,
+   "Batting SR": 91,
    "Six-hitting": 92,
    "30+ scores": 100,
-   "Catching": 97
+   "Catching": 98
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -313,7 +313,7 @@ window.CRIC_ANALYSIS = {
  "sai krishna": {
   "summary": "Sai Krishna is a batter with 178 matches on CricHeroes. Stands out for: can go big: top score of 100*, with 8 fifties.",
   "strengths": [
-   "Best skill: strike rate, better than 77% of comparable players in this auction",
+   "Best skill: strike rate, better than 79% of comparable players in this auction",
    "Can go big: top score of 100*, with 8 fifties"
   ],
   "cautions": [
@@ -322,8 +322,8 @@ window.CRIC_ANALYSIS = {
   "uses": [
    "In recent form with the bat: 71 off 50 balls on 03/10",
    "Can push the scoring rate along (strike rate 117.4)",
-   "Good at finishing an innings: not out 33 times",
-   "Can play a match-winning knock: 8 fifties, best 100*"
+   "Can bat through a long innings (average 20.6)",
+   "Good at finishing an innings: not out 33 times"
   ],
   "batting": "2,580 runs in 158 innings at an average of 20.64 and a strike rate of 117.38, highest score 100*. 22 thirties and 8 fifties (including 1 hundred), so he passes 30 in 19% of innings. 53% of his runs come in boundaries (303 fours, 24 sixes), a six every 92 balls.",
   "bowling": "Occasional bowler: 15 wickets from 51 overs at economy 9.67.",
@@ -334,11 +334,11 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (31 dismissals): 17 caught, 10 bowled, 4 run out. 3 of 27 dismissals to spin, 24 to pace.",
   "pct": {
-   "Batting avg": 56,
-   "Batting SR": 77,
-   "Six-hitting": 36,
-   "30+ scores": 62,
-   "Catching": 26
+   "Batting avg": 60,
+   "Batting SR": 79,
+   "Six-hitting": 41,
+   "30+ scores": 65,
+   "Catching": 30
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -484,11 +484,11 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (17 dismissals): 5 caught, 6 bowled, 5 stumped, 1 run out. 3 of 16 dismissals to spin, 13 to pace.",
   "pct": {
-   "Batting avg": 54,
+   "Batting avg": 58,
    "Batting SR": 21,
-   "Six-hitting": 8,
-   "30+ scores": 49,
-   "Catching": 18
+   "Six-hitting": 13,
+   "30+ scores": 53,
+   "Catching": 23
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -608,10 +608,10 @@ window.CRIC_ANALYSIS = {
   }
  },
  "dr ramesh": {
-  "summary": "Dr Ramesh is a batter with 119 matches on CricHeroes. Stands out for: strike rate 130.9: 6th fastest of the 40 batters in this auction.",
+  "summary": "Dr Ramesh is a batter with 119 matches on CricHeroes. Stands out for: strike rate 130.9: 6th fastest of the 44 batters in this auction.",
   "strengths": [
-   "Strike rate 130.9: 6th fastest of the 40 batters in this auction",
-   "Batting average 28: 7th highest of the 40 batters in this auction",
+   "Strike rate 130.9: 6th fastest of the 44 batters in this auction",
+   "Batting average 28: 7th highest of the 44 batters in this auction",
    "Consistent: passes 30 in 32% of innings, 6th best in this auction",
    "Experienced captain: led 25 matches with a 38% win rate"
   ],
@@ -633,11 +633,11 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (31 dismissals): 17 caught, 10 bowled, 4 run out. 5 of 27 dismissals to spin, 22 to pace.",
   "pct": {
-   "Batting avg": 85,
-   "Batting SR": 87,
-   "Six-hitting": 64,
-   "30+ scores": 87,
-   "Catching": 31
+   "Batting avg": 86,
+   "Batting SR": 88,
+   "Six-hitting": 67,
+   "30+ scores": 88,
+   "Catching": 35
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -783,11 +783,11 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (33 dismissals): 14 caught, 14 bowled, 5 run out. 4 of 28 dismissals to spin, 24 to pace.",
   "pct": {
-   "Batting avg": 41,
-   "Batting SR": 64,
-   "Six-hitting": 83,
-   "30+ scores": 46,
-   "Catching": 10
+   "Batting avg": 44,
+   "Batting SR": 67,
+   "Six-hitting": 85,
+   "30+ scores": 49,
+   "Catching": 16
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -932,11 +932,11 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (21 dismissals): 10 caught, 8 bowled, 2 run out. 1 of 18 dismissals to spin, 17 to pace.",
   "pct": {
-   "Batting avg": 23,
-   "Batting SR": 26,
-   "Six-hitting": 33,
-   "30+ scores": 41,
-   "Catching": 3
+   "Batting avg": 28,
+   "Batting SR": 28,
+   "Six-hitting": 38,
+   "30+ scores": 44,
+   "Catching": 5
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -1081,11 +1081,11 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (23 dismissals): 10 caught, 9 bowled, 1 stumped, 3 run out. 3 of 20 dismissals to spin, 17 to pace.",
   "pct": {
-   "Batting avg": 26,
-   "Batting SR": 15,
-   "Six-hitting": 22,
-   "30+ scores": 18,
-   "Catching": 21
+   "Batting avg": 30,
+   "Batting SR": 16,
+   "Six-hitting": 28,
+   "30+ scores": 23,
+   "Catching": 26
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -1235,11 +1235,11 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (30 dismissals): 16 caught, 5 bowled, 4 lbw, 3 stumped, 2 run out. 9 of 28 dismissals to spin, 19 to pace.",
   "pct": {
-   "Batting avg": 44,
+   "Batting avg": 47,
    "Batting SR": 23,
-   "Six-hitting": 28,
-   "30+ scores": 56,
-   "Catching": 79
+   "Six-hitting": 33,
+   "30+ scores": 60,
+   "Catching": 81
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -1362,10 +1362,10 @@ window.CRIC_ANALYSIS = {
   "summary": "Karthik is a wicket-keeper batter with 631 matches on CricHeroes. Stands out for: big-match winner: won 19 finals (as captain: MPL 2024; as a player: WHITE BALL FRIENDLY TOURNAMENT - S3 2026 and 17 more).",
   "strengths": [
    "Big-match winner: won 19 finals (as captain: MPL 2024; as a player: WHITE BALL FRIENDLY TOURNAMENT - S3 2026 and 17 more)",
-   "Does both: 16,153 runs and 350 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
+   "Does both: 16,153 runs and 350 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
    "Award winner: Orange Cap (Most Runs) at MBP Premier League Season - 28 (2026), plus 5 more tournament awards",
-   "Strike rate 142.7: 4th fastest of the 40 batters in this auction",
-   "Batting average 34.1: 3rd highest of the 40 batters in this auction",
+   "Strike rate 142.7: 4th fastest of the 44 batters in this auction",
+   "Batting average 34.1: 3rd highest of the 44 batters in this auction",
    "Power: a six every 25 balls, 6th best six-hitter in this auction"
   ],
   "cautions": [
@@ -1414,9 +1414,9 @@ window.CRIC_ANALYSIS = {
   "deep": "How he got out in his last 40 matches (33 dismissals): 20 caught, 10 bowled, 1 lbw, 1 stumped, 1 run out. 5 of 32 dismissals to spin, 27 to pace.",
   "pct": {
    "Batting avg": 95,
-   "Batting SR": 92,
-   "Six-hitting": 86,
-   "30+ scores": 97,
+   "Batting SR": 93,
+   "Six-hitting": 87,
+   "30+ scores": 98,
    "Catching": 100
   },
   "pct_group": {
@@ -1537,9 +1537,9 @@ window.CRIC_ANALYSIS = {
   }
  },
  "raghu anna": {
-  "summary": "Raghu anna is a wicket-keeper batter with 144 matches on CricHeroes. Stands out for: batting average 26.8: 8th highest of the 40 batters in this auction.",
+  "summary": "Raghu anna is a wicket-keeper batter with 144 matches on CricHeroes. Stands out for: batting average 26.8: 8th highest of the 44 batters in this auction.",
   "strengths": [
-   "Batting average 26.8: 8th highest of the 40 batters in this auction",
+   "Batting average 26.8: 8th highest of the 44 batters in this auction",
    "Can go big: top score of 63*, with 10 fifties"
   ],
   "cautions": [
@@ -1560,10 +1560,10 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (22 dismissals): 10 caught, 8 bowled, 4 run out. 1 of 18 dismissals to spin, 17 to pace.",
   "pct": {
-   "Batting avg": 82,
-   "Batting SR": 41,
+   "Batting avg": 84,
+   "Batting SR": 44,
    "Six-hitting": 3,
-   "30+ scores": 74,
+   "30+ scores": 77,
    "Catching": 74
   },
   "pct_group": {
@@ -1684,9 +1684,9 @@ window.CRIC_ANALYSIS = {
   }
  },
  "vamshi": {
-  "summary": "Vamshi is a genuine all-rounder with 153 matches on CricHeroes. Stands out for: does both: 1,484 runs and 125 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Vamshi is a genuine all-rounder with 153 matches on CricHeroes. Stands out for: does both: 1,484 runs and 125 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 1,484 runs and 125 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
+   "Does both: 1,484 runs and 125 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
    "In form: recent strike rate 122, well above his career 106",
    "With the ball: recent form, took 2/20 on 12/12"
   ],
@@ -1709,14 +1709,14 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (21 dismissals): 8 caught, 8 bowled, 1 stumped, 4 run out. 6 of 17 dismissals to spin, 11 to pace. Last 29 bowling spells: 0.7 boundaries conceded per over, 12 sixes, wicketless in 52% of spells.",
   "pct": {
-   "Batting avg": 51,
-   "Batting SR": 54,
-   "Six-hitting": 6,
-   "30+ scores": 54,
-   "Bowling economy": 35,
-   "Wickets/match": 48,
+   "Batting avg": 56,
+   "Batting SR": 58,
+   "Six-hitting": 5,
+   "30+ scores": 58,
+   "Bowling economy": 40,
+   "Wickets/match": 46,
    "Dot balls bowled": 29,
-   "Catching": 82
+   "Catching": 84
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -1839,13 +1839,13 @@ window.CRIC_ANALYSIS = {
   }
  },
  "gowtham": {
-  "summary": "Gowtham is a genuine all-rounder with 158 matches on CricHeroes. Stands out for: does both: 2,220 runs and 155 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Gowtham is a genuine all-rounder with 158 matches on CricHeroes. Stands out for: does both: 2,220 runs and 155 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 2,220 runs and 155 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
-   "Economy 6.91: 5th most economical of the 32 bowlers in this auction",
-   "Cheap wickets: bowling average 21.8, 8th best of the 32 bowlers",
+   "Does both: 2,220 runs and 155 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
+   "Economy 6.91: 5th most economical of the 36 bowlers in this auction",
+   "Cheap wickets: bowling average 21.8, 8th best of the 36 bowlers",
    "Match-winning spells: 3+ wickets in 11% of his bowling innings (16 times)",
-   "Wicket record: 155 career wickets, 6th highest of all 40 players",
+   "Wicket record: 155 career wickets, 6th highest of all 44 players",
    "Taking wickets lately: 7 wickets in his last 8 bowling innings"
   ],
   "cautions": [
@@ -1867,14 +1867,14 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (26 dismissals): 16 caught, 6 bowled, 2 lbw, 2 run out. 5 of 24 dismissals to spin, 19 to pace. Last 35 bowling spells: 0.7 boundaries conceded per over, 15 sixes, wicketless in 43% of spells.",
   "pct": {
-   "Batting avg": 67,
-   "Batting SR": 72,
-   "Six-hitting": 69,
-   "30+ scores": 69,
-   "Bowling economy": 87,
-   "Wickets/match": 65,
-   "Dot balls bowled": 58,
-   "Catching": 54
+   "Batting avg": 70,
+   "Batting SR": 74,
+   "Six-hitting": 72,
+   "30+ scores": 72,
+   "Bowling economy": 89,
+   "Wickets/match": 69,
+   "Dot balls bowled": 60,
+   "Catching": 56
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -1997,14 +1997,14 @@ window.CRIC_ANALYSIS = {
   }
  },
  "dharma teja": {
-  "summary": "Dharma Teja is a genuine all-rounder with 223 matches on CricHeroes. Stands out for: does both: 3,890 runs and 227 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Dharma Teja is a genuine all-rounder with 223 matches on CricHeroes. Stands out for: big-match winner: won 6 finals (as captain: WHITE BALL FRIENDLY TOURNAMENT - S3 2026; as a player: JHARKHAND DYNAMITE CRICKET LEAGUE-SEASON 5 2026 and 4 more).",
   "strengths": [
-   "Does both: 3,890 runs and 227 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
-   "Strikes often: a wicket every 15.1 balls, 2nd best bowling strike rate of the 32 bowlers",
-   "Cheap wickets: bowling average 21.5, 7th best of the 32 bowlers",
-   "Match-winning spells: 3+ wickets in 12% of his bowling innings (24 times)",
-   "Run-maker: 3,890 career runs, 5th highest of all 40 players",
-   "Wicket record: 227 career wickets, 3rd highest of all 40 players"
+   "Big-match winner: won 6 finals (as captain: WHITE BALL FRIENDLY TOURNAMENT - S3 2026; as a player: JHARKHAND DYNAMITE CRICKET LEAGUE-SEASON 5 2026 and 4 more)",
+   "Does both: 3,890 runs and 227 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
+   "Award winner: Stylish Player of the tournament at Horizontal Services Premier League (2026)",
+   "Strikes often: a wicket every 15.1 balls, 2nd best bowling strike rate of the 36 bowlers",
+   "Cheap wickets: bowling average 21.5, 7th best of the 36 bowlers",
+   "Match-winning spells: 3+ wickets in 12% of his bowling innings (24 times)"
   ],
   "cautions": [
    "Goes for sixes: 22 sixes in his last 36 spells (one every 26 balls)",
@@ -2021,19 +2021,28 @@ window.CRIC_ANALYSIS = {
   "bowling": "227 wickets from 570 overs (Right-arm medium): economy 8.56, a wicket every 15.1 balls, average 21.5, best 5/14. 39% of his deliveries are dot balls, and he has 24 three-wicket hauls and 1 five-wicket haul. He gives away 1.03 wides or no-balls per over.",
   "fielding": "53 catches and 36 run-outs in 223 matches.",
   "form": "Last 10 matches (2026-10-18 to 2026-11-28): 93 runs in 9 innings (strike rate 109.4, best 28), usually batting at 7 (lower order / finisher); 8 wickets from 18.3 overs at economy 8.59.",
-  "awards": [],
-  "leadership": "Captained 33 matches, winning 64.5% of them.",
-  "titles": [],
+  "awards": [
+   "Stylish Player of the tournament · Horizontal Services Premier League (2026)"
+  ],
+  "leadership": "Captained 33 matches, winning 64.5% of them. Teams he has led: Infor_indians (7 matches, won 5, 2024–2025), Vanara Vangaurds (6 matches, won 5, 2026), CS (6 matches, won 3, 2023), CS K (5 matches, won 3, 2022–2023), plus 5 other teams (9 matches). Played 8 tournament finals and won 6; captain in 1 of them and won 1.",
+  "titles": [
+   "2026: WHITE BALL FRIENDLY TOURNAMENT - S3 (Platinum Final) with Vanara Vangaurds · as captain · unbeaten season",
+   "2026: JHARKHAND DYNAMITE CRICKET LEAGUE-SEASON 5 (Gold Final) with Pride XI · as a player",
+   "2026: RPL SEASON -126 SATURDAY (Final) with Infor Spartans Hyderabad · as a player",
+   "2025: New Madies Premier League Season - 24 (Silver Final) with Infor Spartans Hyderabad · as a player",
+   "2025: Infor Horizontal All Stars cup (Final) with Tech Titans · as a player",
+   "2023: CSPL season - 1 (Final) with CS Vikings · as a player"
+  ],
   "deep": "How he got out in his last 40 matches (28 dismissals): 14 caught, 8 bowled, 2 lbw, 1 stumped, 3 run out. 7 of 25 dismissals to spin, 18 to pace. Last 36 bowling spells: 1.0 boundaries conceded per over, 22 sixes, wicketless in 47% of spells.",
   "pct": {
-   "Batting avg": 72,
-   "Batting SR": 59,
-   "Six-hitting": 50,
-   "30+ scores": 77,
-   "Bowling economy": 16,
-   "Wickets/match": 71,
+   "Batting avg": 74,
+   "Batting SR": 63,
+   "Six-hitting": 54,
+   "30+ scores": 79,
+   "Bowling economy": 23,
+   "Wickets/match": 74,
    "Dot balls bowled": 23,
-   "Catching": 41
+   "Catching": 44
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -2156,9 +2165,9 @@ window.CRIC_ANALYSIS = {
   }
  },
  "somnath": {
-  "summary": "Somnath is a genuine all-rounder with 147 matches on CricHeroes. Stands out for: does both: 2,192 runs and 93 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Somnath is a genuine all-rounder with 147 matches on CricHeroes. Stands out for: does both: 2,192 runs and 93 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 2,192 runs and 93 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
+   "Does both: 2,192 runs and 93 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
    "Bowling well lately: economy 6.25 in recent matches",
    "Big-match winner: won 1 final (as a player: WHITE BALL FRIENDLY TOURNAMENT - S3 2026)"
   ],
@@ -2182,14 +2191,14 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (27 dismissals): 22 caught, 2 bowled, 3 run out. 2 of 24 dismissals to spin, 22 to pace. Last 34 bowling spells: 0.7 boundaries conceded per over, 22 sixes, wicketless in 47% of spells.",
   "pct": {
-   "Batting avg": 62,
-   "Batting SR": 74,
-   "Six-hitting": 75,
-   "30+ scores": 72,
-   "Bowling economy": 58,
-   "Wickets/match": 32,
+   "Batting avg": 65,
+   "Batting SR": 77,
+   "Six-hitting": 77,
+   "30+ scores": 74,
+   "Bowling economy": 63,
+   "Wickets/match": 31,
    "Dot balls bowled": 3,
-   "Catching": 46
+   "Catching": 49
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -2340,14 +2349,14 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (21 dismissals): 9 caught, 7 bowled, 1 stumped, 4 run out. 2 of 17 dismissals to spin, 15 to pace. Last 15 bowling spells: 0.8 boundaries conceded per over, 14 sixes, wicketless in 47% of spells.",
   "pct": {
-   "Batting avg": 49,
-   "Batting SR": 38,
-   "Six-hitting": 11,
-   "30+ scores": 59,
-   "Bowling economy": 19,
+   "Batting avg": 53,
+   "Batting SR": 42,
+   "Six-hitting": 15,
+   "30+ scores": 63,
+   "Bowling economy": 26,
    "Wickets/match": 26,
    "Dot balls bowled": 26,
-   "Catching": 38
+   "Catching": 42
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -2470,12 +2479,12 @@ window.CRIC_ANALYSIS = {
   }
  },
  "bharadwaj": {
-  "summary": "Bharadwaj is a genuine all-rounder with 182 matches on CricHeroes. Stands out for: does both: 1,080 runs and 193 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Bharadwaj is a genuine all-rounder with 182 matches on CricHeroes. Stands out for: does both: 1,080 runs and 193 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 1,080 runs and 193 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
-   "Wicket-taker: 1.06 wickets per match, 7th best of the 32 bowlers",
+   "Does both: 1,080 runs and 193 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
+   "Wicket-taker: 1.06 wickets per match, 7th best of the 36 bowlers",
    "Match-winning spells: 3+ wickets in 13% of his bowling innings (24 times)",
-   "Wicket record: 193 career wickets, 4th highest of all 40 players",
+   "Wicket record: 193 career wickets, 4th highest of all 44 players",
    "Taking wickets lately: 13 wickets in his last 10 bowling innings",
    "Experienced captain: led 20 matches with a 40% win rate"
   ],
@@ -2499,13 +2508,13 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (14 dismissals): 6 caught, 4 bowled, 4 run out. 1 of 10 dismissals to spin, 9 to pace. Last 39 bowling spells: 0.8 boundaries conceded per over, 27 sixes, wicketless in 38% of spells.",
   "pct": {
-   "Batting avg": 64,
-   "Batting SR": 36,
+   "Batting avg": 67,
+   "Batting SR": 40,
    "Six-hitting": 0,
-   "30+ scores": 33,
-   "Bowling economy": 55,
-   "Wickets/match": 81,
-   "Dot balls bowled": 48,
+   "30+ scores": 37,
+   "Bowling economy": 60,
+   "Wickets/match": 83,
+   "Dot balls bowled": 51,
    "Catching": 67
   },
   "pct_group": {
@@ -2629,10 +2638,10 @@ window.CRIC_ANALYSIS = {
   }
  },
  "madhu": {
-  "summary": "Madhu is a bowler with 63 matches on CricHeroes. Stands out for: economy 7.34: 8th most economical of the 32 bowlers in this auction.",
+  "summary": "Madhu is a bowler with 63 matches on CricHeroes. Stands out for: economy 7.34: 8th most economical of the 36 bowlers in this auction.",
   "strengths": [
-   "Economy 7.34: 8th most economical of the 32 bowlers in this auction",
-   "Wicket-taker: 1.3 wickets per match, the best of the 32 bowlers",
+   "Economy 7.34: 8th most economical of the 36 bowlers in this auction",
+   "Wicket-taker: 1.3 wickets per match, the best of the 36 bowlers",
    "Match-winning spells: 3+ wickets in 13% of his bowling innings (8 times)",
    "In form: recent strike rate 133, well above his career 105",
    "Taking wickets lately: 12 wickets in his last 10 bowling innings",
@@ -2658,10 +2667,10 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "Last 40 bowling spells: 0.8 boundaries conceded per over, 32 sixes, wicketless in 18% of spells.",
   "pct": {
-   "Bowling economy": 77,
+   "Bowling economy": 80,
    "Wickets/match": 100,
-   "Dot balls bowled": 65,
-   "Catching": 59
+   "Dot balls bowled": 66,
+   "Catching": 60
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -2780,11 +2789,10 @@ window.CRIC_ANALYSIS = {
   }
  },
  "krishna": {
-  "summary": "Krishna is a bowler with 91 matches on CricHeroes. Stands out for: wicket-taker: 1.18 wickets per match, 6th best of the 32 bowlers.",
+  "summary": "Krishna is a bowler with 91 matches on CricHeroes. Stands out for: wicket-taker: 1.18 wickets per match, 6th best of the 36 bowlers.",
   "strengths": [
-   "Wicket-taker: 1.18 wickets per match, 6th best of the 32 bowlers",
+   "Wicket-taker: 1.18 wickets per match, 6th best of the 36 bowlers",
    "Award winner: Purple Cap (Most Wickets) at Dhi School of Excellence presents CSPL Season 2 (2026)",
-   "Strikes often: a wicket every 17.3 balls, 8th best bowling strike rate of the 32 bowlers",
    "Match-winning spells: 3+ wickets in 18% of his bowling innings (16 times)",
    "Taking wickets lately: 20 wickets in his last 10 bowling innings"
   ],
@@ -2808,10 +2816,10 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 39 bowling spells: 0.7 boundaries conceded per over, 22 sixes, wicketless in 31% of spells.",
   "pct": {
-   "Bowling economy": 52,
-   "Wickets/match": 84,
-   "Dot balls bowled": 10,
-   "Catching": 28
+   "Bowling economy": 57,
+   "Wickets/match": 86,
+   "Dot balls bowled": 9,
+   "Catching": 33
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -2930,10 +2938,10 @@ window.CRIC_ANALYSIS = {
   }
  },
  "anil": {
-  "summary": "Anil is a bowler with 123 matches on CricHeroes. Stands out for: wicket-taker: 1.24 wickets per match, 3rd best of the 32 bowlers.",
+  "summary": "Anil is a bowler with 123 matches on CricHeroes. Stands out for: wicket-taker: 1.24 wickets per match, 3rd best of the 36 bowlers.",
   "strengths": [
-   "Wicket-taker: 1.24 wickets per match, 3rd best of the 32 bowlers",
-   "Strikes often: a wicket every 17 balls, 7th best bowling strike rate of the 32 bowlers",
+   "Wicket-taker: 1.24 wickets per match, 3rd best of the 36 bowlers",
+   "Strikes often: a wicket every 17 balls, 8th best bowling strike rate of the 36 bowlers",
    "Match-winning spells: 3+ wickets in 14% of his bowling innings (17 times)",
    "Taking wickets lately: 8 wickets in his last 9 bowling innings",
    "Experienced captain: led 13 matches with a 69% win rate"
@@ -2956,10 +2964,10 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 39 bowling spells: 1.0 boundaries conceded per over, 27 sixes, wicketless in 33% of spells.",
   "pct": {
-   "Bowling economy": 29,
+   "Bowling economy": 34,
    "Wickets/match": 94,
    "Dot balls bowled": 6,
-   "Catching": 0
+   "Catching": 2
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -3078,14 +3086,14 @@ window.CRIC_ANALYSIS = {
   }
  },
  "vyas": {
-  "summary": "Vyas is a bowler with 150 matches on CricHeroes. Stands out for: economy 6.78: 3rd most economical of the 32 bowlers in this auction.",
+  "summary": "Vyas is a bowler with 150 matches on CricHeroes. Stands out for: economy 6.78: 3rd most economical of the 36 bowlers in this auction.",
   "strengths": [
-   "Economy 6.78: 3rd most economical of the 32 bowlers in this auction",
+   "Economy 6.78: 3rd most economical of the 36 bowlers in this auction",
    "Award winner: Best Fielder of the tournament at CS Championship (2025), plus 1 more tournament award",
-   "Wicket-taker: 1.23 wickets per match, 4th best of the 32 bowlers",
-   "Cheap wickets: bowling average 21.2, 6th best of the 32 bowlers",
+   "Wicket-taker: 1.23 wickets per match, 4th best of the 36 bowlers",
+   "Cheap wickets: bowling average 21.2, 6th best of the 36 bowlers",
    "Match-winning spells: 3+ wickets in 14% of his bowling innings (20 times)",
-   "Builds pressure: 48% of his deliveries are dot balls, 6th best of the 32 bowlers"
+   "Builds pressure: 48% of his deliveries are dot balls, 6th best of the 36 bowlers"
   ],
   "cautions": [
    "Small weak spot: off days: 10% of his spells go above 10 an over; 16% of bowlers here have fewer"
@@ -3114,9 +3122,9 @@ window.CRIC_ANALYSIS = {
   "deep": "Last 40 bowling spells: 0.7 boundaries conceded per over, 16 sixes, wicketless in 32% of spells.",
   "pct": {
    "Bowling economy": 94,
-   "Wickets/match": 90,
-   "Dot balls bowled": 84,
-   "Catching": 33
+   "Wickets/match": 91,
+   "Dot balls bowled": 86,
+   "Catching": 37
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -3260,11 +3268,11 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (26 dismissals): 11 caught, 9 bowled, 2 stumped, 4 run out. 4 of 22 dismissals to spin, 18 to pace.",
   "pct": {
-   "Batting avg": 18,
-   "Batting SR": 18,
-   "Six-hitting": 31,
-   "30+ scores": 28,
-   "Catching": 8
+   "Batting avg": 21,
+   "Batting SR": 19,
+   "Six-hitting": 36,
+   "30+ scores": 33,
+   "Catching": 14
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -3384,12 +3392,12 @@ window.CRIC_ANALYSIS = {
   }
  },
  "khaleem (kf)": {
-  "summary": "Khaleem (KF) is a genuine all-rounder with 121 matches on CricHeroes. Stands out for: does both: 3,296 runs and 78 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Khaleem (KF) is a genuine all-rounder with 121 matches on CricHeroes. Stands out for: does both: 3,296 runs and 78 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 3,296 runs and 78 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
-   "Strike rate 154.3: 2nd fastest of the 40 batters in this auction",
+   "Does both: 3,296 runs and 78 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
+   "Strike rate 154.3: 2nd fastest of the 44 batters in this auction",
    "With the ball: recent form, took 2/22 on 31/10",
-   "Batting average 34.7: 2nd highest of the 40 batters in this auction",
+   "Batting average 34.7: 2nd highest of the 44 batters in this auction",
    "Power: a six every 14 balls, 2nd best six-hitter in this auction",
    "Consistent: passes 30 in 37% of innings, 3rd best in this auction"
   ],
@@ -3414,14 +3422,14 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (25 dismissals): 13 caught, 9 bowled, 3 run out. 4 of 22 dismissals to spin, 18 to pace. Last 26 bowling spells: 0.9 boundaries conceded per over, 10 sixes, wicketless in 42% of spells.",
   "pct": {
-   "Batting avg": 97,
-   "Batting SR": 97,
+   "Batting avg": 98,
+   "Batting SR": 98,
    "Six-hitting": 97,
    "30+ scores": 95,
-   "Bowling economy": 74,
-   "Wickets/match": 35,
-   "Dot balls bowled": 77,
-   "Catching": 44
+   "Bowling economy": 77,
+   "Wickets/match": 34,
+   "Dot balls bowled": 80,
+   "Catching": 47
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -3546,7 +3554,7 @@ window.CRIC_ANALYSIS = {
  "aditya e": {
   "summary": "Aditya E is a batter with 91 matches on CricHeroes. Stands out for: can go big: top score of 83*, with 3 fifties.",
   "strengths": [
-   "Best skill: catching, better than 51% of comparable players in this auction",
+   "Best skill: strike rate, better than 53% of comparable players in this auction",
    "Can go big: top score of 83*, with 3 fifties"
   ],
   "cautions": [
@@ -3570,11 +3578,11 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (15 dismissals): 7 caught, 7 bowled, 1 run out. 1 of 14 dismissals to spin, 13 to pace.",
   "pct": {
-   "Batting avg": 33,
-   "Batting SR": 49,
-   "Six-hitting": 39,
-   "30+ scores": 23,
-   "Catching": 51
+   "Batting avg": 37,
+   "Batting SR": 53,
+   "Six-hitting": 44,
+   "30+ scores": 28,
+   "Catching": 53
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -3694,13 +3702,13 @@ window.CRIC_ANALYSIS = {
   }
  },
  "sai kiran": {
-  "summary": "Sai Kiran is a batter with 195 matches on CricHeroes. Stands out for: strike rate 163.3: the fastest of the 40 batters in this auction.",
+  "summary": "Sai Kiran is a batter with 195 matches on CricHeroes. Stands out for: strike rate 163.3: the fastest of the 44 batters in this auction.",
   "strengths": [
-   "Strike rate 163.3: the fastest of the 40 batters in this auction",
+   "Strike rate 163.3: the fastest of the 44 batters in this auction",
    "Award winner: Orange Cap (Most Runs) at Dhi School of Excellence presents CSPL Season 2 (2026), plus 1 more tournament award",
-   "Batting average 29.3: 5th highest of the 40 batters in this auction",
+   "Batting average 29.3: 5th highest of the 44 batters in this auction",
    "Power: a six every 16 balls, 3rd best six-hitter in this auction",
-   "Run-maker: 5,272 career runs, 3rd highest of all 40 players",
+   "Run-maker: 5,272 career runs, 3rd highest of all 44 players",
    "Consistent: passes 30 in 32% of innings, 5th best in this auction"
   ],
   "cautions": [
@@ -3727,11 +3735,11 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (37 dismissals): 25 caught, 11 bowled, 1 run out. 4 of 36 dismissals to spin, 32 to pace.",
   "pct": {
-   "Batting avg": 90,
+   "Batting avg": 91,
    "Batting SR": 100,
-   "Six-hitting": 94,
-   "30+ scores": 90,
-   "Catching": 77
+   "Six-hitting": 95,
+   "30+ scores": 91,
+   "Catching": 79
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -3879,14 +3887,14 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (23 dismissals): 13 caught, 6 bowled, 1 lbw, 2 stumped, 1 run out. 4 of 22 dismissals to spin, 18 to pace. Last 32 bowling spells: 1.1 boundaries conceded per over, 14 sixes, wicketless in 59% of spells.",
   "pct": {
-   "Batting avg": 74,
-   "Batting SR": 46,
-   "Six-hitting": 58,
-   "30+ scores": 64,
-   "Bowling economy": 10,
-   "Wickets/match": 19,
-   "Dot balls bowled": 35,
-   "Catching": 64
+   "Batting avg": 77,
+   "Batting SR": 51,
+   "Six-hitting": 62,
+   "30+ scores": 67,
+   "Bowling economy": 9,
+   "Wickets/match": 17,
+   "Dot balls bowled": 34,
+   "Catching": 65
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -4012,11 +4020,11 @@ window.CRIC_ANALYSIS = {
   "summary": "Raja is a genuine all-rounder with 220 matches on CricHeroes. Stands out for: big-match winner: won 7 finals (as captain: JHARKHAND DYNAMITE CRICKET LEAGUE-SEASON 5 2026 and 2 more; as a player: WHITE BALL FRIENDLY TOURNAMENT - S3 2026 and 3 more).",
   "strengths": [
    "Big-match winner: won 7 finals (as captain: JHARKHAND DYNAMITE CRICKET LEAGUE-SEASON 5 2026 and 2 more; as a player: WHITE BALL FRIENDLY TOURNAMENT - S3 2026 and 3 more)",
-   "Does both: 3,708 runs and 228 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
+   "Does both: 3,708 runs and 228 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
    "Award winner: Purple Cap (Most Wickets) at ZEAL 4 SPORTS WEEKDAYS CRICKET TOURNAMENT (2025), plus 1 more tournament award",
-   "Economy 6.28: the most economical of the 32 bowlers in this auction",
-   "Strikes often: a wicket every 15.8 balls, 4th best bowling strike rate of the 32 bowlers",
-   "Cheap wickets: bowling average 16.6, the best of the 32 bowlers"
+   "Economy 6.28: the most economical of the 36 bowlers in this auction",
+   "Strikes often: a wicket every 15.8 balls, 4th best bowling strike rate of the 36 bowlers",
+   "Cheap wickets: bowling average 16.6, the best of the 36 bowlers"
   ],
   "cautions": [
    "Goes for sixes: 27 sixes in his last 36 spells (one every 29 balls)"
@@ -4047,14 +4055,14 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (28 dismissals): 18 caught, 7 bowled, 2 stumped, 1 run out. 6 of 27 dismissals to spin, 21 to pace. Last 36 bowling spells: 0.8 boundaries conceded per over, 27 sixes, wicketless in 22% of spells.",
   "pct": {
-   "Batting avg": 69,
-   "Batting SR": 79,
-   "Six-hitting": 78,
-   "30+ scores": 79,
+   "Batting avg": 72,
+   "Batting SR": 81,
+   "Six-hitting": 79,
+   "30+ scores": 81,
    "Bowling economy": 100,
-   "Wickets/match": 74,
+   "Wickets/match": 77,
    "Dot balls bowled": 94,
-   "Catching": 92
+   "Catching": 93
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -4177,14 +4185,14 @@ window.CRIC_ANALYSIS = {
   }
  },
  "srikanth anna": {
-  "summary": "Srikanth anna is a genuine all-rounder with 70 matches on CricHeroes. Stands out for: does both: 1,545 runs and 62 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Srikanth anna is a genuine all-rounder with 70 matches on CricHeroes. Stands out for: does both: 1,545 runs and 62 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 1,545 runs and 62 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
+   "Does both: 1,545 runs and 62 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
    "Award winner: Purple Cap (Most Wickets) at Kings Cricket Tournament (2026), plus 2 more tournament awards",
-   "Strike rate 122: 8th fastest of the 40 batters in this auction",
-   "Batting average 28.1: 6th highest of the 40 batters in this auction",
-   "Economy 6.5: 2nd most economical of the 32 bowlers in this auction",
-   "Cheap wickets: bowling average 18.7, 3rd best of the 32 bowlers"
+   "Strike rate 122: 8th fastest of the 44 batters in this auction",
+   "Batting average 28.1: 6th highest of the 44 batters in this auction",
+   "Economy 6.5: 2nd most economical of the 36 bowlers in this auction",
+   "Cheap wickets: bowling average 18.7, 3rd best of the 36 bowlers"
   ],
   "cautions": [
    "Expensive lately: economy 8.55 in recent matches"
@@ -4213,14 +4221,14 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (27 dismissals): 11 caught, 8 bowled, 4 lbw, 4 run out. 4 of 23 dismissals to spin, 19 to pace. Last 34 bowling spells: 0.7 boundaries conceded per over, 17 sixes, wicketless in 35% of spells.",
   "pct": {
-   "Batting avg": 87,
-   "Batting SR": 82,
-   "Six-hitting": 53,
-   "30+ scores": 92,
+   "Batting avg": 88,
+   "Batting SR": 84,
+   "Six-hitting": 56,
+   "30+ scores": 93,
    "Bowling economy": 97,
-   "Wickets/match": 58,
-   "Dot balls bowled": 61,
-   "Catching": 90
+   "Wickets/match": 57,
+   "Dot balls bowled": 63,
+   "Catching": 91
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -4343,14 +4351,14 @@ window.CRIC_ANALYSIS = {
   }
  },
  "raghu (kf)": {
-  "summary": "Raghu (KF) is a genuine all-rounder with 203 matches on CricHeroes. Stands out for: does both: 2,862 runs and 138 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Raghu (KF) is a genuine all-rounder with 203 matches on CricHeroes. Stands out for: does both: 2,862 runs and 138 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 2,862 runs and 138 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
+   "Does both: 2,862 runs and 138 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
    "Award winner: Orange Cap (Most Runs) at Nellikondi Cricket Tournament-2026 (2026), plus 1 more tournament award",
-   "Strike rate 154.1: 3rd fastest of the 40 batters in this auction",
+   "Strike rate 154.1: 3rd fastest of the 44 batters in this auction",
    "Power: a six every 12 balls, the best six-hitter in this auction",
-   "Strikes often: a wicket every 12.1 balls, the best bowling strike rate of the 32 bowlers",
-   "Cheap wickets: bowling average 17.3, 2nd best of the 32 bowlers"
+   "Strikes often: a wicket every 12.1 balls, the best bowling strike rate of the 36 bowlers",
+   "Cheap wickets: bowling average 17.3, 2nd best of the 36 bowlers"
   ],
   "cautions": [
    "Easy to hit: concedes 1.1 boundaries an over, against 0.8 for bowlers in this auction",
@@ -4381,13 +4389,13 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (25 dismissals): 14 caught, 9 bowled, 2 run out. 3 of 23 dismissals to spin, 20 to pace. Last 23 bowling spells: 1.1 boundaries conceded per over, 13 sixes, wicketless in 43% of spells.",
   "pct": {
-   "Batting avg": 59,
+   "Batting avg": 63,
    "Batting SR": 95,
    "Six-hitting": 100,
-   "30+ scores": 64,
-   "Bowling economy": 13,
-   "Wickets/match": 39,
-   "Dot balls bowled": 45,
+   "30+ scores": 67,
+   "Bowling economy": 20,
+   "Wickets/match": 37,
+   "Dot balls bowled": 49,
    "Catching": 95
   },
   "pct_group": {
@@ -4537,11 +4545,11 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "How he got out in his last 40 matches (25 dismissals): 10 caught, 9 bowled, 1 stumped, 5 run out. 3 of 20 dismissals to spin, 17 to pace.",
   "pct": {
-   "Batting avg": 21,
-   "Batting SR": 33,
-   "Six-hitting": 89,
-   "30+ scores": 31,
-   "Catching": 13
+   "Batting avg": 26,
+   "Batting SR": 37,
+   "Six-hitting": 90,
+   "30+ scores": 35,
+   "Catching": 19
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -4683,10 +4691,10 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 35 bowling spells: 0.8 boundaries conceded per over, 29 sixes, wicketless in 43% of spells.",
   "pct": {
-   "Bowling economy": 39,
-   "Wickets/match": 61,
-   "Dot balls bowled": 19,
-   "Catching": 69
+   "Bowling economy": 43,
+   "Wickets/match": 60,
+   "Dot balls bowled": 20,
+   "Catching": 70
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -4805,10 +4813,10 @@ window.CRIC_ANALYSIS = {
   }
  },
  "prajith": {
-  "summary": "Prajith is a bowler with 120 matches on CricHeroes. Stands out for: economy 7.22: 7th most economical of the 32 bowlers in this auction.",
+  "summary": "Prajith is a bowler with 120 matches on CricHeroes. Stands out for: economy 7.22: 7th most economical of the 36 bowlers in this auction.",
   "strengths": [
-   "Economy 7.22: 7th most economical of the 32 bowlers in this auction",
-   "Builds pressure: 51% of his deliveries are dot balls, 2nd best of the 32 bowlers",
+   "Economy 7.22: 7th most economical of the 36 bowlers in this auction",
+   "Builds pressure: 51% of his deliveries are dot balls, 2nd best of the 36 bowlers",
    "In form: recent strike rate 124, well above his career 100"
   ],
   "cautions": [
@@ -4829,8 +4837,8 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 37 bowling spells: 0.9 boundaries conceded per over, 24 sixes, wicketless in 38% of spells.",
   "pct": {
-   "Bowling economy": 81,
-   "Wickets/match": 42,
+   "Bowling economy": 83,
+   "Wickets/match": 40,
    "Dot balls bowled": 97,
    "Catching": 72
   },
@@ -4979,10 +4987,10 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "Last 32 bowling spells: 1.0 boundaries conceded per over, 24 sixes, wicketless in 41% of spells.",
   "pct": {
-   "Bowling economy": 23,
-   "Wickets/match": 55,
-   "Dot balls bowled": 42,
-   "Catching": 62
+   "Bowling economy": 29,
+   "Wickets/match": 51,
+   "Dot balls bowled": 46,
+   "Catching": 63
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -5113,7 +5121,7 @@ window.CRIC_ANALYSIS = {
    "In recent form with the ball: took 3/36 on 24/10",
    "A partnership-breaker: has taken 3 or more wickets in an innings 5 times",
    "Builds pressure with dot balls (43% of his deliveries), which helps the bowler at the other end take wickets",
-   "Can bowl a maiden over when the batters are on top (3 in his career)"
+   "Can be trusted to keep the runs down (economy 7.92)"
   ],
   "batting": "110 runs in 19 innings at an average of 8.46 and a strike rate of 80.29, highest score 20. 0 thirties and 0 fifties, so he passes 30 in 0% of innings. 38% of his runs come in boundaries (9 fours, 1 sixes), a six every 137 balls.",
   "bowling": "43 wickets from 165 overs (Right-arm medium): economy 7.92, a wicket every 23 balls, average 30.4, best 4/19. 43% of his deliveries are dot balls, and he has 5 three-wicket hauls. He gives away 0.84 wides or no-balls per over.",
@@ -5124,10 +5132,10 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 36 bowling spells: 0.9 boundaries conceded per over, 16 sixes, wicketless in 56% of spells.",
   "pct": {
-   "Bowling economy": 48,
-   "Wickets/match": 45,
-   "Dot balls bowled": 52,
-   "Catching": 23
+   "Bowling economy": 54,
+   "Wickets/match": 43,
+   "Dot balls bowled": 54,
+   "Catching": 28
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -5246,13 +5254,13 @@ window.CRIC_ANALYSIS = {
   }
  },
  "klaasen/rishi (kf)": {
-  "summary": "Klaasen/Rishi (KF) is a genuine all-rounder with 58 matches on CricHeroes. Stands out for: wicket-taker: 1.22 wickets per match, 5th best of the 32 bowlers.",
+  "summary": "Klaasen/Rishi (KF) is a genuine all-rounder with 58 matches on CricHeroes. Stands out for: wicket-taker: 1.22 wickets per match, 5th best of the 36 bowlers.",
   "strengths": [
-   "Wicket-taker: 1.22 wickets per match, 5th best of the 32 bowlers",
-   "Strikes often: a wicket every 15.3 balls, 3rd best bowling strike rate of the 32 bowlers",
-   "Cheap wickets: bowling average 18.8, 4th best of the 32 bowlers",
+   "Wicket-taker: 1.22 wickets per match, 5th best of the 36 bowlers",
+   "Strikes often: a wicket every 15.3 balls, 3rd best bowling strike rate of the 36 bowlers",
+   "Cheap wickets: bowling average 18.8, 4th best of the 36 bowlers",
    "Match-winning spells: 3+ wickets in 18% of his bowling innings (10 times)",
-   "Builds pressure: 51% of his deliveries are dot balls, 4th best of the 32 bowlers",
+   "Builds pressure: 51% of his deliveries are dot balls, 4th best of the 36 bowlers",
    "In form: recent strike rate 153, well above his career 108"
   ],
   "cautions": [
@@ -5278,14 +5286,14 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (18 dismissals): 10 caught, 6 bowled, 2 run out. 5 of 16 dismissals to spin, 11 to pace. Last 39 bowling spells: 0.8 boundaries conceded per over, 23 sixes, wicketless in 44% of spells.",
   "pct": {
-   "Batting avg": 77,
-   "Batting SR": 62,
-   "Six-hitting": 72,
-   "30+ scores": 44,
-   "Bowling economy": 71,
-   "Wickets/match": 87,
-   "Dot balls bowled": 90,
-   "Catching": 87
+   "Batting avg": 79,
+   "Batting SR": 65,
+   "Six-hitting": 74,
+   "30+ scores": 47,
+   "Bowling economy": 74,
+   "Wickets/match": 89,
+   "Dot balls bowled": 91,
+   "Catching": 88
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -5408,10 +5416,10 @@ window.CRIC_ANALYSIS = {
   }
  },
  "abhiram (kf)": {
-  "summary": "Abhiram (KF) is a genuine all-rounder with 143 matches on CricHeroes. Stands out for: does both: 1,653 runs and 126 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Abhiram (KF) is a genuine all-rounder with 143 matches on CricHeroes. Stands out for: does both: 1,653 runs and 126 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 1,653 runs and 126 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
-   "Builds pressure: 53% of his deliveries are dot balls, the best of the 32 bowlers",
+   "Does both: 1,653 runs and 126 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
+   "Builds pressure: 53% of his deliveries are dot balls, the best of the 36 bowlers",
    "In form: recent strike rate 135, well above his career 107",
    "Taking wickets lately: 13 wickets in his last 10 bowling innings",
    "Experienced captain: led 12 matches with a 30% win rate",
@@ -5442,14 +5450,14 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (24 dismissals): 7 caught, 14 bowled, 3 run out. 1 of 21 dismissals to spin, 20 to pace. Last 38 bowling spells: 0.9 boundaries conceded per over, 21 sixes, wicketless in 34% of spells.",
   "pct": {
-   "Batting avg": 46,
-   "Batting SR": 56,
-   "Six-hitting": 44,
-   "30+ scores": 51,
-   "Bowling economy": 45,
-   "Wickets/match": 52,
+   "Batting avg": 49,
+   "Batting SR": 60,
+   "Six-hitting": 49,
+   "30+ scores": 56,
+   "Bowling economy": 51,
+   "Wickets/match": 49,
    "Dot balls bowled": 100,
-   "Catching": 49
+   "Catching": 51
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -5572,12 +5580,12 @@ window.CRIC_ANALYSIS = {
   }
  },
  "nikhil (kf)": {
-  "summary": "Nikhil (KF) is a bowler with 108 matches on CricHeroes. Stands out for: economy 6.78: 4th most economical of the 32 bowlers in this auction.",
+  "summary": "Nikhil (KF) is a bowler with 108 matches on CricHeroes. Stands out for: economy 6.78: 4th most economical of the 36 bowlers in this auction.",
   "strengths": [
-   "Economy 6.78: 4th most economical of the 32 bowlers in this auction",
-   "Wicket-taker: 1.24 wickets per match, 2nd best of the 32 bowlers",
+   "Economy 6.78: 4th most economical of the 36 bowlers in this auction",
+   "Wicket-taker: 1.24 wickets per match, 2nd best of the 36 bowlers",
    "Match-winning spells: 3+ wickets in 13% of his bowling innings (14 times)",
-   "Builds pressure: 51% of his deliveries are dot balls, 5th best of the 32 bowlers",
+   "Builds pressure: 51% of his deliveries are dot balls, 5th best of the 36 bowlers",
    "Taking wickets lately: 16 wickets in his last 10 bowling innings",
    "Bowling well lately: economy 5.28 in recent matches"
   ],
@@ -5599,10 +5607,10 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 38 bowling spells: 0.8 boundaries conceded per over, 24 sixes, wicketless in 45% of spells.",
   "pct": {
-   "Bowling economy": 90,
+   "Bowling economy": 91,
    "Wickets/match": 97,
-   "Dot balls bowled": 87,
-   "Catching": 36
+   "Dot balls bowled": 89,
+   "Catching": 40
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -5747,10 +5755,10 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "Last 37 bowling spells: 0.7 boundaries conceded per over, 10 sixes, wicketless in 35% of spells.",
   "pct": {
-   "Bowling economy": 68,
-   "Wickets/match": 68,
-   "Dot balls bowled": 74,
-   "Catching": 5
+   "Bowling economy": 71,
+   "Wickets/match": 71,
+   "Dot balls bowled": 77,
+   "Catching": 9
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -5869,9 +5877,9 @@ window.CRIC_ANALYSIS = {
   }
  },
  "hrishikesh": {
-  "summary": "Hrishikesh is a bowler with 93 matches on CricHeroes. Stands out for: wicket-taker: 1.04 wickets per match, 8th best of the 32 bowlers.",
+  "summary": "Hrishikesh is a bowler with 93 matches on CricHeroes. Stands out for: wicket-taker: 1.04 wickets per match, 8th best of the 36 bowlers.",
   "strengths": [
-   "Wicket-taker: 1.04 wickets per match, 8th best of the 32 bowlers",
+   "Wicket-taker: 1.04 wickets per match, 8th best of the 36 bowlers",
    "Taking wickets lately: 10 wickets in his last 10 bowling innings"
   ],
   "cautions": [
@@ -5892,10 +5900,10 @@ window.CRIC_ANALYSIS = {
   "titles": [],
   "deep": "Last 37 bowling spells: 0.8 boundaries conceded per over, 29 sixes, wicketless in 41% of spells.",
   "pct": {
-   "Bowling economy": 61,
-   "Wickets/match": 77,
-   "Dot balls bowled": 55,
-   "Catching": 15
+   "Bowling economy": 66,
+   "Wickets/match": 80,
+   "Dot balls bowled": 57,
+   "Catching": 21
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -6014,11 +6022,11 @@ window.CRIC_ANALYSIS = {
   }
  },
  "adi": {
-  "summary": "Adi is a genuine all-rounder with 236 matches on CricHeroes. Stands out for: does both: 4,421 runs and 102 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Adi is a genuine all-rounder with 236 matches on CricHeroes. Stands out for: does both: 4,421 runs and 102 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 4,421 runs and 102 wickets, one of only 12 of the 40 players with 1,000+ runs and 50+ wickets",
-   "Strike rate 125.1: 7th fastest of the 40 batters in this auction",
-   "Run-maker: 4,421 career runs, 4th highest of all 40 players",
+   "Does both: 4,421 runs and 102 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
+   "Strike rate 125.1: 7th fastest of the 44 batters in this auction",
+   "Run-maker: 4,421 career runs, 4th highest of all 44 players",
    "Taking wickets lately: 7 wickets in his last 8 bowling innings",
    "Bowling well lately: economy 4.87 in recent matches",
    "Experienced captain: led 15 matches with a 47% win rate"
@@ -6046,14 +6054,14 @@ window.CRIC_ANALYSIS = {
   ],
   "deep": "How he got out in his last 40 matches (34 dismissals): 25 caught, 1 bowled, 5 lbw, 3 run out. 6 of 31 dismissals to spin, 25 to pace. Last 24 bowling spells: 0.8 boundaries conceded per over, 14 sixes, wicketless in 50% of spells.",
   "pct": {
-   "Batting avg": 79,
-   "Batting SR": 85,
-   "Six-hitting": 81,
-   "30+ scores": 82,
-   "Bowling economy": 42,
+   "Batting avg": 81,
+   "Batting SR": 86,
+   "Six-hitting": 82,
+   "30+ scores": 84,
+   "Bowling economy": 46,
    "Wickets/match": 23,
-   "Dot balls bowled": 32,
-   "Catching": 56
+   "Dot balls bowled": 31,
+   "Catching": 58
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -6182,7 +6190,7 @@ window.CRIC_ANALYSIS = {
    "Bowling well lately: economy 6.89 in recent matches"
   ],
   "cautions": [
-   "Boundary balls: concedes 0.8 boundaries an over; 60% of bowlers in this auction concede fewer"
+   "Weakest area: economy, where he beats only 49% of comparable players in this auction"
   ],
   "uses": [
    "In recent form with the ball: took 3/14 on 08/11",
@@ -6197,12 +6205,12 @@ window.CRIC_ANALYSIS = {
   "awards": [],
   "leadership": "Captained 8 matches, winning 37.5% of them. Teams he has led: Nri Pgs (5 matches, won 3, 2026), NRIMC PGs (2 matches, won 0, 2026), Valerians 2016 (1 match, won 0, 2022). Played 2 tournament finals and won 0.",
   "titles": [],
-  "deep": "Last 38 bowling spells: 0.8 boundaries conceded per over, 16 sixes, wicketless in 37% of spells.",
+  "deep": "",
   "pct": {
-   "Bowling economy": 44,
-   "Wickets/match": 62,
-   "Dot balls bowled": 72,
-   "Catching": 75
+   "Bowling economy": 49,
+   "Wickets/match": 63,
+   "Dot balls bowled": 74,
+   "Catching": 77
   },
   "pct_group": {
    "Bowling economy": "bowl",
@@ -6321,13 +6329,12 @@ window.CRIC_ANALYSIS = {
   }
  },
  "shashank": {
-  "summary": "Shashank is a bowler with 20 matches on CricHeroes. Stands out for: strikes often: a wicket every 16.4 balls, 6th best bowling strike rate of the 33 bowlers.",
+  "summary": "Shashank is a bowler with 20 matches on CricHeroes. Stands out for: strikes often: a wicket every 16.4 balls, 6th best bowling strike rate of the 36 bowlers.",
   "strengths": [
-   "Strikes often: a wicket every 16.4 balls, 6th best bowling strike rate of the 33 bowlers",
+   "Strikes often: a wicket every 16.4 balls, 6th best bowling strike rate of the 36 bowlers",
    "Taking wickets lately: 10 wickets in his last 9 bowling innings"
   ],
   "cautions": [
-   "Has bad days: 35% of his spells go above 10 an over",
    "Only 20 matches on CricHeroes, so these numbers can swing",
    "Leaks runs at times (economy 8.83)"
   ],
@@ -6341,11 +6348,11 @@ window.CRIC_ANALYSIS = {
   "awards": [],
   "leadership": "No captaincy or finals on record.",
   "titles": [],
-  "deep": "Last 17 bowling spells: 1.0 boundaries conceded per over, 8 sixes, wicketless in 29% of spells.",
+  "deep": "",
   "pct": {
-   "Bowling economy": 12,
-   "Wickets/match": 62,
-   "Dot balls bowled": 12,
+   "Bowling economy": 14,
+   "Wickets/match": 66,
+   "Dot balls bowled": 11,
    "Catching": 0
   },
   "pct_group": {
@@ -6465,9 +6472,9 @@ window.CRIC_ANALYSIS = {
   }
  },
  "shankar": {
-  "summary": "Shankar is a genuine all-rounder with 190 matches on CricHeroes. Stands out for: does both: 2,227 runs and 54 wickets; only 12 of the 40 auction players have 1,000+ runs and 50+ wickets, so he'd be one of 13.",
+  "summary": "Shankar is a genuine all-rounder with 190 matches on CricHeroes. Stands out for: does both: 2,227 runs and 54 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
   "strengths": [
-   "Does both: 2,227 runs and 54 wickets; only 12 of the 40 auction players have 1,000+ runs and 50+ wickets, so he'd be one of 13",
+   "Does both: 2,227 runs and 54 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
    "Experienced captain: led 43 matches with a 58% win rate",
    "With the ball: a partnership-breaker: has taken 3 or more wickets in an innings 4 times"
   ],
@@ -6489,16 +6496,16 @@ window.CRIC_ANALYSIS = {
   "awards": [],
   "leadership": "Captained 43 matches, winning 58.1% of them. Teams he has led: Challengers-XI (24 matches, won 16, 2026), Cool Finishers (5 matches, won 4, 2023–2024), $partans (4 matches, won 1, 2024), CS Vikings (4 matches, won 2, 2023), plus 4 other teams (6 matches).",
   "titles": [],
-  "deep": "How he got out in his last 40 matches (16 dismissals): 8 caught, 4 bowled, 1 stumped, 3 run out. Last 24 bowling spells: 0.8 boundaries conceded per over, 6 sixes, wicketless in 54% of spells.",
+  "deep": "",
   "pct": {
-   "Batting avg": 48,
-   "Batting SR": 42,
-   "Six-hitting": 8,
-   "30+ scores": 48,
-   "Bowling economy": 12,
-   "Wickets/match": 22,
-   "Dot balls bowled": 41,
-   "Catching": 8
+   "Batting avg": 51,
+   "Batting SR": 47,
+   "Six-hitting": 10,
+   "30+ scores": 51,
+   "Bowling economy": 17,
+   "Wickets/match": 20,
+   "Dot balls bowled": 40,
+   "Catching": 12
   },
   "pct_group": {
    "Batting avg": "bat",
@@ -6628,10 +6635,10 @@ window.CRIC_ANALYSIS = {
    "Taking wickets lately: 6 wickets in his last 7 bowling innings"
   ],
   "cautions": [
-   "Gets bowled a lot: 9 of his last 19 dismissals (47%) were bowled, against 32% for batters in this auction",
-   "Often out cheaply: dismissed for under 10 in 50% of recent innings",
-   "Goes for sixes: 24 sixes in his last 32 spells (one every 24 balls)",
-   "Has bad days: 44% of his spells go above 10 an over"
+   "Out for a duck in 13% of innings (6 ducks)",
+   "Expensive with the ball (economy 9)",
+   "Bowls a lot of extras (1.11 wides/no-balls per over)",
+   "Rarely goes big: passes 30 in only 0% of innings"
   ],
   "uses": [
    "In recent form with the ball: took 2/33 on 26/10",
@@ -6646,16 +6653,16 @@ window.CRIC_ANALYSIS = {
   "awards": [],
   "leadership": "Captained 3 matches, winning 33.3% of them. Teams he has led: Cool Finishers (3 matches, won 1, 2023–2024).",
   "titles": [],
-  "deep": "How he got out in his last 40 matches (19 dismissals): 5 caught, 9 bowled, 2 stumped, 3 run out. Last 32 bowling spells: 1.0 boundaries conceded per over, 24 sixes, wicketless in 47% of spells.",
+  "deep": "",
   "pct": {
-   "Batting avg": 10,
-   "Batting SR": 25,
+   "Batting avg": 12,
+   "Batting SR": 26,
    "Six-hitting": 8,
    "30+ scores": 0,
-   "Bowling economy": 12,
-   "Wickets/match": 56,
-   "Dot balls bowled": 41,
-   "Catching": 5
+   "Bowling economy": 11,
+   "Wickets/match": 54,
+   "Dot balls bowled": 43,
+   "Catching": 7
   },
   "pct_group": {
    "Batting avg": "bat",
