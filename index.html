@@ -334,6 +334,8 @@
   .rbox ul.titles li{background:rgba(245,184,32,.08);border:1px solid rgba(245,184,32,.25);border-radius:10px;padding:7px 10px}
   .rbox ul.titles li::before{content:"🏆 "}
   .rbox ul.awards li::before{content:"🏅 "}
+  .rbox ul.caps li::before{content:""}
+  .rbox ul.caps{margin:0 0 10px}
   .rbox ul.awards li{background:rgba(242,179,61,.08);border-color:rgba(242,179,61,.3)}
   .pbg{font-size:11px;font-weight:700;letter-spacing:1.2px;color:var(--muted);text-transform:uppercase;margin-top:8px}
   .radar{width:100%;max-width:460px;display:block;margin:0 auto}
@@ -1149,7 +1151,9 @@ function reportView(p) {
       <section class="rbox"><h4>🎯 Bowling</h4><p>${esc(a.bowling)}</p></section>
     </div>
     <div class="rgrid">
-      <section class="rbox"><h4>🏆 Leadership & titles</h4><p>${esc(a.leadership || '')}</p>
+      <section class="rbox"><h4>🏆 Leadership & titles</h4>
+        ${a.team_ranks?.length ? `<ul class="titles caps">${a.team_ranks.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+        <p>${esc(a.leadership || '')}</p>
         ${a.titles?.length ? `<ul class="titles">${a.titles.slice(0, 6).map(t => `<li>${esc(t)}</li>`).join('')}</ul>
           ${a.titles.length > 6 ? `<div class="hint">and ${a.titles.length - 6} more title${a.titles.length - 6 > 1 ? 's' : ''}</div>` : ''}` : ''}
         ${a.awards?.length ? `<h4>🏅 Tournament awards</h4><ul class="titles awards">${a.awards.slice(0, 8).map(t => `<li>${esc(t)}</li>`).join('')}</ul>

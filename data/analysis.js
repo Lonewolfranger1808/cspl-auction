@@ -5,6 +5,7 @@ window.CRIC_ANALYSIS = {
   "strengths": [
    "Big-match winner: won 2 finals (as captain: CSPL season - 1 2023; as a player: WHITE BALL FRIENDLY TOURNAMENT - S3 2026)",
    "Batting average 29.3: 4th highest of the 44 batters in this auction",
+   "🟠 2nd highest run-scorer for CS VIKINGS (2,146 runs in 96 matches for them)",
    "Experienced captain: led 43 matches with a 49% win rate"
   ],
   "cautions": [
@@ -20,6 +21,9 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 30 wickets from 83 overs at economy 7.44.",
   "fielding": "78 catches, 3 stumpings and 9 run-outs in 151 matches.",
   "form": "Last 10 matches (2026-06-06 to 2026-11-21): 223 runs in 9 innings (strike rate 106.2, best 57), usually batting at 6 (middle order).",
+  "team_ranks": [
+   "🟠 2nd highest run-scorer for CS VIKINGS (2,146 runs in 96 matches for them)"
+  ],
   "awards": [],
   "leadership": "Captained 43 matches, winning 48.8% of them. Teams he has led: CS Vikings (32 matches, won 16, 2023–2026), CS Kings (6 matches, won 2, 2022–2023), CS (3 matches, won 1, 2023), CS K (1 match, won 1, 2023), plus 1 other team (1 matches). Played 2 tournament finals and won 2; captain in 1 of them and won 1.",
   "titles": [
@@ -152,14 +156,14 @@ window.CRIC_ANALYSIS = {
   }
  },
  "vijay": {
-  "summary": "Vijay is a batter with 200 matches on CricHeroes. Stands out for: strike rate 142.4: 5th fastest of the 44 batters in this auction.",
+  "summary": "Vijay is a batter with 200 matches on CricHeroes. Stands out for: 🟠 Orange cap holder for CS VIKINGS: their top run-scorer (2,327 runs in 79 matches for them).",
   "strengths": [
-   "Strike rate 142.4: 5th fastest of the 44 batters in this auction",
+   "🟠 Orange cap holder for CS VIKINGS: their top run-scorer (2,327 runs in 79 matches for them)",
    "Award winner: Best Batter of the tournament at CS Championship (2025), plus 1 more tournament award",
+   "🟠 Orange cap holder for Cool Finishers: their top run-scorer (1,665 runs in 53 matches for them)",
+   "Strike rate 142.4: 5th fastest of the 44 batters in this auction",
    "Batting average 34.9: the highest of the 44 batters in this auction",
-   "Power: a six every 18 balls, 4th best six-hitter in this auction",
-   "Safe hands: 0.69 catches per match",
-   "Run-maker: 5,374 career runs, 2nd highest of all 44 players"
+   "Power: a six every 18 balls, 4th best six-hitter in this auction"
   ],
   "cautions": [
    "Small weak spot: bowled in 29% of recent dismissals; 28% of batters here get bowled less often"
@@ -174,6 +178,10 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 7 wickets from 15 overs at economy 9.6.",
   "fielding": "139 catches, 2 stumpings and 16 run-outs in 200 matches.",
   "form": "Last 10 matches (2026-11-07 to 2026-12-12): 260 runs in 9 innings (strike rate 123.8, best 67), usually batting at 5 (middle order).",
+  "team_ranks": [
+   "🟠 Orange cap holder for CS VIKINGS: their top run-scorer (2,327 runs in 79 matches for them)",
+   "🟠 Orange cap holder for Cool Finishers: their top run-scorer (1,665 runs in 53 matches for them)"
+  ],
   "awards": [
    "Best Batter of the tournament · CS Championship (2025)",
    "Most 6s In Tournament · Dhi School of Excellence presents CSPL Season 2 (2026)"
@@ -329,6 +337,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 15 wickets from 51 overs at economy 9.67.",
   "fielding": "31 catches and 13 run-outs in 178 matches.",
   "form": "Last 10 matches (2026-09-05 to 2026-12-19): 251 runs in 10 innings (strike rate 128.1, best 71), usually batting at 5 (middle order); 0 wickets from 2.0 overs at economy 5.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 6 matches, winning 66.7% of them. Teams he has led: CGSS WARRIORS (2 matches, won 2, 2024), Arka Legion (1 match, won 1, 2026), Celanese Warriors (1 match, won 0, 2026), CELANESE CHEMICALS(INDIA) PVT LTD (1 match, won 0, 2024), plus 1 other team (1 matches).",
   "titles": [],
@@ -461,6 +470,8 @@ window.CRIC_ANALYSIS = {
   "summary": "Raghavendar is a batter with 227 matches on CricHeroes. Stands out for: in form: recent strike rate 110, well above his career 88.",
   "strengths": [
    "In form: recent strike rate 110, well above his career 88",
+   "🟠 4th highest run-scorer for Cool Finishers (1,163 runs in 81 matches for them)",
+   "🟠 5th highest run-scorer for CS VIKINGS (1,116 runs in 84 matches for them)",
    "Experienced captain: led 101 matches with a 43% win rate"
   ],
   "cautions": [
@@ -479,6 +490,10 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 1 wickets from 12 overs at economy 11.74.",
   "fielding": "35 catches, 1 stumpings and 16 run-outs in 227 matches.",
   "form": "Last 10 matches (2026-10-11 to 2026-12-19): 54 runs in 5 innings (strike rate 110.2, best 21), usually batting at 5 (middle order); 0 wickets from 2.0 overs at economy 7.",
+  "team_ranks": [
+   "🟠 4th highest run-scorer for Cool Finishers (1,163 runs in 81 matches for them)",
+   "🟠 5th highest run-scorer for CS VIKINGS (1,116 runs in 84 matches for them)"
+  ],
   "awards": [],
   "leadership": "Captained 101 matches, winning 43.4% of them. Teams he has led: Cool Finishers (58 matches, won 26, 2022–2026), CS Vikings (37 matches, won 14, 2023–2026), CS (3 matches, won 1, 2023), Finishers (3 matches, won 3, 2022), plus 1 other team (1 matches).",
   "titles": [],
@@ -611,6 +626,7 @@ window.CRIC_ANALYSIS = {
   "summary": "Dr Ramesh is a batter with 119 matches on CricHeroes. Stands out for: strike rate 130.9: 6th fastest of the 44 batters in this auction.",
   "strengths": [
    "Strike rate 130.9: 6th fastest of the 44 batters in this auction",
+   "🟠 5th highest run-scorer for Cool Finishers (1,134 runs in 39 matches for them)",
    "Batting average 28: 7th highest of the 44 batters in this auction",
    "Consistent: passes 30 in 32% of innings, 6th best in this auction",
    "Experienced captain: led 25 matches with a 38% win rate"
@@ -628,6 +644,9 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 16 wickets from 54 overs at economy 8.49.",
   "fielding": "26 catches and 3 run-outs in 119 matches.",
   "form": "Last 10 matches (2026-10-15 to 2026-12-19): 231 runs in 10 innings (strike rate 141.7, best 90), usually batting at 4 (top/middle order); 0 wickets from 2.0 overs at economy 5.",
+  "team_ranks": [
+   "🟠 5th highest run-scorer for Cool Finishers (1,134 runs in 39 matches for them)"
+  ],
   "awards": [],
   "leadership": "Captained 25 matches, winning 37.5% of them. Teams he has led: The Bomb Squad (22 matches, won 8, 2023–2025), Sri Sai Srinivasa Eye Hospital (1 match, won 1, 2026), Cool Finishers (1 match, won 0, 2025).",
   "titles": [],
@@ -776,6 +795,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 2 wickets from 7 overs at economy 7.29.",
   "fielding": "24 catches and 12 run-outs in 177 matches.",
   "form": "Last 10 matches (2026-09-05 to 2026-11-21): 69 runs in 10 innings (strike rate 90.8, best 17), usually batting at 8 (lower order / finisher); 0 wickets from 1.0 overs at economy 7.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 22 matches, winning 50% of them. Teams he has led: CS Vikings (16 matches, won 10, 2023–2026), CS Kings (5 matches, won 1, 2023), SUPER SMASHERS (1 match, won 0, 2024). Played 1 tournament final and won 1.",
   "titles": [
@@ -927,6 +947,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Does not bowl regularly.",
   "fielding": "6 catches and 3 run-outs in 81 matches.",
   "form": "Last 10 matches (2026-06-20 to 2026-12-05): 21 runs in 6 innings (strike rate 42.9, best 11), usually batting at 2 (opener).",
+  "team_ranks": [],
   "awards": [],
   "leadership": "No captaincy or finals on record.",
   "titles": [],
@@ -1076,6 +1097,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 1 wickets from 5 overs at economy 10.8.",
   "fielding": "7 catches and 2 run-outs in 44 matches.",
   "form": "Last 10 matches (2026-10-03 to 2026-12-19): 61 runs in 6 innings (strike rate 92.4, best 36), usually batting at 1 (opener).",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 7 matches, winning 28.6% of them. Teams he has led: Arka Legion (7 matches, won 2, 2026).",
   "titles": [],
@@ -1226,6 +1248,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 3 wickets from 8 overs at economy 8.64.",
   "fielding": "73 catches, 42 stumpings and 31 run-outs in 172 matches.",
   "form": "Last 10 matches (2026-10-17 to 2026-12-19): 124 runs in 9 innings (strike rate 127.8, best 49), usually batting at 2 (opener).",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Played 4 tournament finals and won 3.",
   "titles": [
@@ -1364,9 +1387,9 @@ window.CRIC_ANALYSIS = {
    "Big-match winner: won 19 finals (as captain: MPL 2024; as a player: WHITE BALL FRIENDLY TOURNAMENT - S3 2026 and 17 more)",
    "Does both: 16,153 runs and 350 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
    "Award winner: Orange Cap (Most Runs) at MBP Premier League Season - 28 (2026), plus 5 more tournament awards",
-   "Strike rate 142.7: 4th fastest of the 44 batters in this auction",
-   "Batting average 34.1: 3rd highest of the 44 batters in this auction",
-   "Power: a six every 25 balls, 6th best six-hitter in this auction"
+   "🟠 3rd highest run-scorer for CS VIKINGS (1,624 runs in 66 matches for them)",
+   "🟠 3rd highest run-scorer for Cool Finishers (1,171 runs in 40 matches for them)",
+   "Strike rate 142.7: 4th fastest of the 44 batters in this auction"
   ],
   "cautions": [
    "Small weak spot: bowled in 30% of recent dismissals; 38% of batters here get bowled less often"
@@ -1381,6 +1404,10 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 350 wickets from 1,131 overs at economy 7.",
   "fielding": "467 catches, 16 stumpings and 95 run-outs in 631 matches.",
   "form": "Last 10 matches (2026-11-22 to 2026-12-19): 185 runs in 8 innings (strike rate 162.3, best 48), usually batting at 6 (middle order).",
+  "team_ranks": [
+   "🟠 3rd highest run-scorer for CS VIKINGS (1,624 runs in 66 matches for them)",
+   "🟠 3rd highest run-scorer for Cool Finishers (1,171 runs in 40 matches for them)"
+  ],
   "awards": [
    "Orange Cap (Most Runs) · MBP Premier League Season - 28 (2026)",
    "Orange Cap (Most Runs) · New Madies Premier League Season - 24 (2025)",
@@ -1555,6 +1582,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 29 wickets from 78 overs at economy 8.29.",
   "fielding": "55 catches, 15 stumpings and 20 run-outs in 144 matches.",
   "form": "Last 10 matches (2026-09-19 to 2026-12-06): 149 runs in 7 innings (strike rate 94.9, best 48), usually batting at 2 (opener); 1 wickets from 3.0 overs at economy 6.67.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 6 matches, winning 66.7% of them. Teams he has led: Arka Legion (3 matches, won 2, 2026), CS Kings (2 matches, won 1, 2024), CS Vikings (1 match, won 1, 2024).",
   "titles": [],
@@ -1704,6 +1732,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "125 wickets from 432 overs (Right-arm fast): economy 8.22, a wicket every 20.8 balls, average 28.4, best 4/30. 40% of his deliveries are dot balls, and he has 7 three-wicket hauls. He gives away 0.88 wides or no-balls per over.",
   "fielding": "67 catches and 16 run-outs in 153 matches.",
   "form": "Last 10 matches (2026-12-05 to 2026-12-20): 117 runs in 8 innings (strike rate 121.9, best 39), usually batting at 4 (top/middle order); 4 wickets from 17.0 overs at economy 8.94.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 1 matches, winning 0% of them. Teams he has led: Arka Legion (1 match, won 0, 2026). Played 1 tournament final and won 0.",
   "titles": [],
@@ -1862,6 +1891,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "155 wickets from 488 overs (Right-arm Off Break): economy 6.91, a wicket every 18.9 balls, average 21.8, best 4/12. 44% of his deliveries are dot balls, and he has 16 three-wicket hauls. He gives away 0.51 wides or no-balls per over.",
   "fielding": "45 catches and 14 run-outs in 158 matches.",
   "form": "Last 10 matches (2026-10-25 to 2026-12-19): 119 runs in 6 innings (strike rate 122.7, best 63), usually batting at 3 (top/middle order); 7 wickets from 23.0 overs at economy 8.87.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 9 matches, winning 66.7% of them. Teams he has led: CS Vikings (6 matches, won 4, 2024–2026), CS Kings (2 matches, won 2, 2026), Cool Finishers (1 match, won 0, 2026). Played 1 tournament final and won 0.",
   "titles": [],
@@ -2000,11 +2030,11 @@ window.CRIC_ANALYSIS = {
   "summary": "Dharma Teja is a genuine all-rounder with 223 matches on CricHeroes. Stands out for: big-match winner: won 6 finals (as captain: WHITE BALL FRIENDLY TOURNAMENT - S3 2026; as a player: JHARKHAND DYNAMITE CRICKET LEAGUE-SEASON 5 2026 and 4 more).",
   "strengths": [
    "Big-match winner: won 6 finals (as captain: WHITE BALL FRIENDLY TOURNAMENT - S3 2026; as a player: JHARKHAND DYNAMITE CRICKET LEAGUE-SEASON 5 2026 and 4 more)",
-   "Does both: 3,890 runs and 227 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
+   "🟣 Purple cap holder for CS VIKINGS: their top wicket-taker (103 wickets in 73 matches for them)",
    "Award winner: Stylish Player of the tournament at Horizontal Services Premier League (2026)",
-   "Strikes often: a wicket every 15.1 balls, 2nd best bowling strike rate of the 36 bowlers",
-   "Cheap wickets: bowling average 21.5, 7th best of the 36 bowlers",
-   "Match-winning spells: 3+ wickets in 12% of his bowling innings (24 times)"
+   "Does both: 3,890 runs and 227 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
+   "🟠 4th highest run-scorer for CS VIKINGS (1,136 runs in 68 matches for them)",
+   "Strikes often: a wicket every 15.1 balls, 2nd best bowling strike rate of the 36 bowlers"
   ],
   "cautions": [
    "Goes for sixes: 22 sixes in his last 36 spells (one every 26 balls)",
@@ -2021,6 +2051,10 @@ window.CRIC_ANALYSIS = {
   "bowling": "227 wickets from 570 overs (Right-arm medium): economy 8.56, a wicket every 15.1 balls, average 21.5, best 5/14. 39% of his deliveries are dot balls, and he has 24 three-wicket hauls and 1 five-wicket haul. He gives away 1.03 wides or no-balls per over.",
   "fielding": "53 catches and 36 run-outs in 223 matches.",
   "form": "Last 10 matches (2026-10-18 to 2026-11-28): 93 runs in 9 innings (strike rate 109.4, best 28), usually batting at 7 (lower order / finisher); 8 wickets from 18.3 overs at economy 8.59.",
+  "team_ranks": [
+   "🟣 Purple cap holder for CS VIKINGS: their top wicket-taker (103 wickets in 73 matches for them)",
+   "🟠 4th highest run-scorer for CS VIKINGS (1,136 runs in 68 matches for them)"
+  ],
   "awards": [
    "Stylish Player of the tournament · Horizontal Services Premier League (2026)"
   ],
@@ -2184,6 +2218,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "93 wickets from 398 overs (Right-arm medium): economy 7.86, a wicket every 25.7 balls, average 33.7, best 4/42. 36% of his deliveries are dot balls, and he has 9 three-wicket hauls. He gives away 0.5 wides or no-balls per over.",
   "fielding": "37 catches, 2 stumpings and 10 run-outs in 147 matches.",
   "form": "Last 10 matches (2026-10-17 to 2026-12-19): 120 runs in 9 innings (strike rate 106.2, best 32), usually batting at 5 (middle order); 5 wickets from 20.0 overs at economy 6.25.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Played 1 tournament final and won 1.",
   "titles": [
@@ -2344,6 +2379,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "41 wickets from 124 overs (Right-arm medium): economy 8.52, a wicket every 18.1 balls, average 25.8, best 4/25. 40% of his deliveries are dot balls, and he has 5 three-wicket hauls. He gives away 1.02 wides or no-balls per over.",
   "fielding": "21 catches, 3 stumpings and 8 run-outs in 89 matches.",
   "form": "Last 10 matches (2026-10-10 to 2026-12-20): 111 runs in 6 innings (strike rate 132.1, best 58), usually batting at 7 (lower order / finisher); 4 wickets from 17.0 overs at economy 6.59.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 10 matches, winning 70% of them. Teams he has led: CS Vikings (6 matches, won 5, 2026), Cool Finishers (3 matches, won 2, 2025–2026), CS Kings (1 match, won 0, 2026). Played 1 tournament final and won 0; captain in 1 of them and won 0.",
   "titles": [],
@@ -2479,14 +2515,14 @@ window.CRIC_ANALYSIS = {
   }
  },
  "bharadwaj": {
-  "summary": "Bharadwaj is a genuine all-rounder with 182 matches on CricHeroes. Stands out for: does both: 1,080 runs and 193 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets.",
+  "summary": "Bharadwaj is a genuine all-rounder with 182 matches on CricHeroes. Stands out for: 🟣 Purple cap holder for Cool Finishers: their top wicket-taker (57 wickets in 49 matches for them).",
   "strengths": [
+   "🟣 Purple cap holder for Cool Finishers: their top wicket-taker (57 wickets in 49 matches for them)",
    "Does both: 1,080 runs and 193 wickets, one of only 13 of the 44 players with 1,000+ runs and 50+ wickets",
+   "🟣 4th highest wicket-taker for CS VIKINGS (61 wickets in 58 matches for them)",
    "Wicket-taker: 1.06 wickets per match, 7th best of the 36 bowlers",
    "Match-winning spells: 3+ wickets in 13% of his bowling innings (24 times)",
-   "Wicket record: 193 career wickets, 4th highest of all 44 players",
-   "Taking wickets lately: 13 wickets in his last 10 bowling innings",
-   "Experienced captain: led 20 matches with a 40% win rate"
+   "Wicket record: 193 career wickets, 4th highest of all 44 players"
   ],
   "cautions": [
    "Run out 4 times in his last 40 matches (29% of his dismissals): risky running",
@@ -2503,6 +2539,10 @@ window.CRIC_ANALYSIS = {
   "bowling": "193 wickets from 605 overs (Right-arm medium): economy 7.87, a wicket every 18.8 balls, average 24.7, best 4/17. 43% of his deliveries are dot balls, and he has 24 three-wicket hauls. He gives away 0.71 wides or no-balls per over.",
   "fielding": "63 catches and 10 run-outs in 182 matches.",
   "form": "Last 10 matches (2026-09-20 to 2026-12-12): 102 runs in 6 innings (strike rate 109.7, best 43), usually batting at 8 (lower order / finisher); 13 wickets from 36.1 overs at economy 7.6.",
+  "team_ranks": [
+   "🟣 Purple cap holder for Cool Finishers: their top wicket-taker (57 wickets in 49 matches for them)",
+   "🟣 4th highest wicket-taker for CS VIKINGS (61 wickets in 58 matches for them)"
+  ],
   "awards": [],
   "leadership": "Captained 20 matches, winning 40% of them. Teams he has led: Cool Finishers (11 matches, won 7, 2023–2025), CS Vikings (5 matches, won 0, 2024–2026), CS Kings (4 matches, won 1, 2024–2025). Played 3 tournament finals and won 0.",
   "titles": [],
@@ -2660,6 +2700,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "82 wickets from 248 overs (Right-arm Leg Break): economy 7.34, a wicket every 18.2 balls, average 22.2, best 4/16. 45% of his deliveries are dot balls, and he has 8 three-wicket hauls. He gives away 0.66 wides or no-balls per over.",
   "fielding": "20 catches and 5 run-outs in 63 matches.",
   "form": "Last 10 matches (2026-11-07 to 2026-12-19): 121 runs in 7 innings (strike rate 133, best 69), usually batting at 7 (lower order / finisher); 12 wickets from 39.0 overs at economy 6.67.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Played 2 tournament finals and won 1.",
   "titles": [
@@ -2793,6 +2834,7 @@ window.CRIC_ANALYSIS = {
   "strengths": [
    "Wicket-taker: 1.18 wickets per match, 6th best of the 36 bowlers",
    "Award winner: Purple Cap (Most Wickets) at Dhi School of Excellence presents CSPL Season 2 (2026)",
+   "🟣 2nd highest wicket-taker for Cool Finishers (52 wickets in 38 matches for them)",
    "Match-winning spells: 3+ wickets in 18% of his bowling innings (16 times)",
    "Taking wickets lately: 20 wickets in his last 10 bowling innings"
   ],
@@ -2809,6 +2851,9 @@ window.CRIC_ANALYSIS = {
   "bowling": "107 wickets from 308 overs (Right-arm fast): economy 7.87, a wicket every 17.3 balls, average 22.7, best 4/18. 36% of his deliveries are dot balls, and he has 16 three-wicket hauls. He gives away 0.56 wides or no-balls per over.",
   "fielding": "18 catches and 6 run-outs in 91 matches.",
   "form": "Last 10 matches (2026-09-19 to 2026-12-19): 31 runs in 5 innings (strike rate 79.5, best 15), usually batting at 6 (middle order); 20 wickets from 38.5 overs at economy 6.95.",
+  "team_ranks": [
+   "🟣 2nd highest wicket-taker for Cool Finishers (52 wickets in 38 matches for them)"
+  ],
   "awards": [
    "Purple Cap (Most Wickets) · Dhi School of Excellence presents CSPL Season 2 (2026)"
   ],
@@ -2941,10 +2986,11 @@ window.CRIC_ANALYSIS = {
   "summary": "Anil is a bowler with 123 matches on CricHeroes. Stands out for: wicket-taker: 1.24 wickets per match, 3rd best of the 36 bowlers.",
   "strengths": [
    "Wicket-taker: 1.24 wickets per match, 3rd best of the 36 bowlers",
+   "🟣 3rd highest wicket-taker for CS VIKINGS (71 wickets in 46 matches for them)",
+   "🟣 3rd highest wicket-taker for Cool Finishers (48 wickets in 42 matches for them)",
    "Strikes often: a wicket every 17 balls, 8th best bowling strike rate of the 36 bowlers",
    "Match-winning spells: 3+ wickets in 14% of his bowling innings (17 times)",
-   "Taking wickets lately: 8 wickets in his last 9 bowling innings",
-   "Experienced captain: led 13 matches with a 69% win rate"
+   "Taking wickets lately: 8 wickets in his last 9 bowling innings"
   ],
   "cautions": [
    "Expensive lately: economy 9.83 in recent matches"
@@ -2959,6 +3005,10 @@ window.CRIC_ANALYSIS = {
   "bowling": "152 wickets from 431 overs (Right-arm fast): economy 8.32, a wicket every 17 balls, average 23.6, best 4/11. 36% of his deliveries are dot balls, and he has 17 three-wicket hauls. He gives away 0.87 wides or no-balls per over.",
   "fielding": "8 catches and 4 run-outs in 123 matches.",
   "form": "Last 10 matches (2026-08-08 to 2026-11-21): 3 runs in 1 innings (strike rate 75, best 3), usually batting at 10 (lower order / finisher); 8 wickets from 30.0 overs at economy 9.83.",
+  "team_ranks": [
+   "🟣 3rd highest wicket-taker for CS VIKINGS (71 wickets in 46 matches for them)",
+   "🟣 3rd highest wicket-taker for Cool Finishers (48 wickets in 42 matches for them)"
+  ],
   "awards": [],
   "leadership": "Captained 13 matches, winning 69.2% of them. Teams he has led: CS Kings (5 matches, won 3, 2024–2025), CS Vikings (4 matches, won 3, 2023–2025), Cool Finishers (4 matches, won 3, 2023–2024).",
   "titles": [],
@@ -3090,10 +3140,10 @@ window.CRIC_ANALYSIS = {
   "strengths": [
    "Economy 6.78: 3rd most economical of the 36 bowlers in this auction",
    "Award winner: Best Fielder of the tournament at CS Championship (2025), plus 1 more tournament award",
+   "🟣 2nd highest wicket-taker for CS VIKINGS (86 wickets in 64 matches for them)",
+   "🟣 4th highest wicket-taker for Cool Finishers (47 wickets in 39 matches for them)",
    "Wicket-taker: 1.23 wickets per match, 4th best of the 36 bowlers",
-   "Cheap wickets: bowling average 21.2, 6th best of the 36 bowlers",
-   "Match-winning spells: 3+ wickets in 14% of his bowling innings (20 times)",
-   "Builds pressure: 48% of his deliveries are dot balls, 6th best of the 36 bowlers"
+   "Cheap wickets: bowling average 21.2, 6th best of the 36 bowlers"
   ],
   "cautions": [
    "Small weak spot: off days: 10% of his spells go above 10 an over; 16% of bowlers here have fewer"
@@ -3108,6 +3158,10 @@ window.CRIC_ANALYSIS = {
   "bowling": "184 wickets from 576 overs (Right-arm medium): economy 6.78, a wicket every 18.8 balls, average 21.2, best 4/5. 48% of his deliveries are dot balls, and he has 20 three-wicket hauls. He gives away 0.59 wides or no-balls per over.",
   "fielding": "33 catches and 12 run-outs in 150 matches.",
   "form": "Last 10 matches (2026-10-24 to 2026-12-06): 14 wickets from 37.4 overs at economy 6.72.",
+  "team_ranks": [
+   "🟣 2nd highest wicket-taker for CS VIKINGS (86 wickets in 64 matches for them)",
+   "🟣 4th highest wicket-taker for Cool Finishers (47 wickets in 39 matches for them)"
+  ],
   "awards": [
    "Best Fielder of the tournament · CS Championship (2025)",
    "Most Dots Bowled · Dhi School of Excellence presents CSPL Season 2 (2026)"
@@ -3263,6 +3317,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 12 wickets from 56 overs at economy 10.63.",
   "fielding": "10 catches and 4 run-outs in 77 matches.",
   "form": "Last 10 matches (2026-08-15 to 2026-12-19): 52 runs in 9 innings (strike rate 69.3, best 11), usually batting at 3 (top/middle order); 0 wickets from 7.0 overs at economy 5.14.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "No captaincy or finals on record.",
   "titles": [],
@@ -3414,6 +3469,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "78 wickets from 299 overs (Right-arm medium): economy 7.35, a wicket every 23 balls, average 28.1, best 3/17. 48% of his deliveries are dot balls, and he has 3 three-wicket hauls. He gives away 0.64 wides or no-balls per over.",
   "fielding": "30 catches, 4 stumpings and 9 run-outs in 121 matches.",
   "form": "Last 10 matches (2026-10-17 to 2026-12-19): 249 runs in 9 innings (strike rate 146.5, best 80), usually batting at 4 (top/middle order); 3 wickets from 15.0 overs at economy 9.2.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 21 matches, winning 40% of them. Teams he has led: Daddys 11 (3 matches, won 2, 2026), Sanskruti Cricket Academy (3 matches, won 2, 2022), VITS-11 (2 matches, won 0, 2025), Vignan Boys (2 matches, won 1, 2023–2024), plus 8 other teams (11 matches). Played 2 tournament finals and won 2.",
   "titles": [
@@ -3573,6 +3629,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Does not bowl regularly.",
   "fielding": "24 catches, 1 stumpings and 7 run-outs in 91 matches.",
   "form": "Last 10 matches (2026-08-23 to 2026-12-12): 107 runs in 7 innings (strike rate 104.9, best 51), usually batting at 3 (top/middle order).",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 5 matches, winning 25% of them. Teams he has led: Reliance Warriors (5 matches, won 1, 2023–2024).",
   "titles": [],
@@ -3724,6 +3781,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 20 wickets from 66 overs at economy 10.44.",
   "fielding": "81 catches, 12 stumpings and 32 run-outs in 195 matches.",
   "form": "Last 10 matches (2026-11-14 to 2026-12-20): 342 runs in 10 innings (strike rate 156.2, best 143), usually batting at 3 (top/middle order); 1 wickets from 6.0 overs at economy 4.5.",
+  "team_ranks": [],
   "awards": [
    "Orange Cap (Most Runs) · Dhi School of Excellence presents CSPL Season 2 (2026)",
    "Most 4s In Tournament · Dhi School of Excellence presents CSPL Season 2 (2026)"
@@ -3880,6 +3938,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "19 wickets from 85 overs (Right-arm medium): economy 9.09, a wicket every 26.9 balls, average 40.7, best 3/55. 41% of his deliveries are dot balls, and he has 1 three-wicket haul. He gives away 1.13 wides or no-balls per over.",
   "fielding": "23 catches and 7 run-outs in 71 matches.",
   "form": "Last 10 matches (2026-07-11 to 2026-11-14): 83 runs in 8 innings (strike rate 107.8, best 27), usually batting at 5 (middle order); 4 wickets from 21.0 overs at economy 7.81.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 1 matches, winning 100% of them. Teams he has led: Royal_Tigers XI (1 match, won 1, 2019). Played 1 tournament final and won 1.",
   "titles": [
@@ -4039,6 +4098,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "228 wickets from 602 overs (Right-arm Leg Break): economy 6.28, a wicket every 15.8 balls, average 16.6, best 6/24. 51% of his deliveries are dot balls, and he has 24 three-wicket hauls and 3 five-wicket hauls. He gives away 0.19 wides or no-balls per over.",
   "fielding": "120 catches, 1 stumpings and 26 run-outs in 220 matches.",
   "form": "Last 10 matches (2026-10-18 to 2026-12-19): 230 runs in 9 innings (strike rate 153.3, best 68), usually batting at 6 (middle order); 16 wickets from 32.0 overs at economy 6.03.",
+  "team_ranks": [],
   "awards": [
    "Purple Cap (Most Wickets) · ZEAL 4 SPORTS WEEKDAYS CRICKET TOURNAMENT (2025)",
    "Most Dots Bowled · ZEAL 4 SPORTS WEEKDAYS CRICKET TOURNAMENT (2025)"
@@ -4207,6 +4267,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "62 wickets from 178 overs (Right-arm medium): economy 6.5, a wicket every 17.3 balls, average 18.7, best 4/6. 45% of his deliveries are dot balls, and he has 6 three-wicket hauls. He gives away 0.29 wides or no-balls per over.",
   "fielding": "38 catches and 11 run-outs in 70 matches.",
   "form": "Last 10 matches (2026-06-27 to 2026-11-07): 176 runs in 8 innings (strike rate 157.1, best 67), usually batting at 5 (middle order); 8 wickets from 11.0 overs at economy 8.55.",
+  "team_ranks": [],
   "awards": [
    "Purple Cap (Most Wickets) · Kings Cricket Tournament (2026)",
    "Most 6s In Tournament · Kings Cricket Tournament (2026)",
@@ -4376,6 +4437,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "138 wickets from 278 overs (Right-arm medium): economy 8.59, a wicket every 12.1 balls, average 17.3, best 4/28. 43% of his deliveries are dot balls, and he has 15 three-wicket hauls. He gives away 0.65 wides or no-balls per over.",
   "fielding": "113 catches, 1 stumpings and 16 run-outs in 203 matches.",
   "form": "Last 10 matches (2026-08-27 to 2026-12-22): 75 runs in 6 innings (strike rate 123, best 18), usually batting at 7 (lower order / finisher); 2 wickets from 9.0 overs at economy 11.22.",
+  "team_ranks": [],
   "awards": [
    "Orange Cap (Most Runs) · Nellikondi Cricket Tournament-2026 (2026)",
    "Most 6s In Tournament · WTS 4 (2025)"
@@ -4540,6 +4602,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "Occasional bowler: 3 wickets from 17 overs at economy 6.93.",
   "fielding": "8 catches and 3 run-outs in 58 matches.",
   "form": "Last 10 matches (2026-06-27 to 2026-08-08): 107 runs in 9 innings (strike rate 94.7, best 43), usually batting at 6 (middle order); 1 wickets from 4.0 overs at economy 7.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 7 matches, winning 42.9% of them. Teams he has led: FireStorm (3 matches, won 0, 2025), Hyderabad Rockers (3 matches, won 2, 2025), Ruthless Aggression (1 match, won 1, 2024).",
   "titles": [],
@@ -4686,6 +4749,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "38 wickets from 126 overs (Right-arm medium): economy 8.17, a wicket every 19.8 balls, average 27, best 5/31. 39% of his deliveries are dot balls, and he has 4 three-wicket hauls and 1 five-wicket haul. He gives away 0.74 wides or no-balls per over.",
   "fielding": "15 catches and 6 run-outs in 42 matches.",
   "form": "Last 10 matches (2025-02-26 to 2026-11-29): 41 runs in 5 innings (strike rate 71.9, best 12), usually batting at 4 (top/middle order); 15 wickets from 37.0 overs at economy 7.76.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Played 1 tournament final and won 0.",
   "titles": [],
@@ -4832,6 +4896,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "88 wickets from 352 overs (Right-arm medium): economy 7.22, a wicket every 24 balls, average 28.8, best 5/37. 51% of his deliveries are dot balls, and he has 5 three-wicket hauls and 1 five-wicket haul. He gives away 0.83 wides or no-balls per over.",
   "fielding": "44 catches and 9 run-outs in 120 matches.",
   "form": "Last 10 matches (2025-07-04 to 2026-12-06): 63 runs in 5 innings (strike rate 123.5, best 30), usually batting at 9 (lower order / finisher); 2 wickets from 27.0 overs at economy 8.81.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "No captaincy or finals on record.",
   "titles": [],
@@ -4962,6 +5027,7 @@ window.CRIC_ANALYSIS = {
   "summary": "Prasanna is a bowler with 127 matches on CricHeroes. Stands out for: match-winning spells: 3+ wickets in 11% of his bowling innings (13 times).",
   "strengths": [
    "Match-winning spells: 3+ wickets in 11% of his bowling innings (13 times)",
+   "🟣 5th highest wicket-taker for Cool Finishers (37 wickets in 43 matches for them)",
    "Taking wickets lately: 7 wickets in his last 5 bowling innings",
    "Bowling well lately: economy 6.82 in recent matches",
    "Big-match winner: won 1 final (as a player: The Ultimate Batter Cricket League Season 11 2026)"
@@ -4980,6 +5046,9 @@ window.CRIC_ANALYSIS = {
   "bowling": "112 wickets from 373 overs (Right-arm fast): economy 8.51, a wicket every 20 balls, average 28.4, best 3/9. 42% of his deliveries are dot balls, and he has 13 three-wicket hauls. He gives away 0.99 wides or no-balls per over.",
   "fielding": "41 catches, 1 stumpings and 10 run-outs in 127 matches.",
   "form": "Last 10 matches (2026-09-02 to 2026-12-12): 81 runs in 6 innings (strike rate 122.7, best 26), usually batting at 7 (lower order / finisher); 7 wickets from 17.0 overs at economy 6.82.",
+  "team_ranks": [
+   "🟣 5th highest wicket-taker for Cool Finishers (37 wickets in 43 matches for them)"
+  ],
   "awards": [],
   "leadership": "Played 2 tournament finals and won 1.",
   "titles": [
@@ -5127,6 +5196,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "43 wickets from 165 overs (Right-arm medium): economy 7.92, a wicket every 23 balls, average 30.4, best 4/19. 43% of his deliveries are dot balls, and he has 5 three-wicket hauls. He gives away 0.84 wides or no-balls per over.",
   "fielding": "9 catches and 2 run-outs in 56 matches.",
   "form": "Last 10 matches (2026-10-02 to 2026-12-19): 19 runs in 3 innings (strike rate 61.3, best 14), usually batting at 9 (lower order / finisher); 6 wickets from 27.0 overs at economy 7.78.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "No captaincy or finals on record.",
   "titles": [],
@@ -5276,6 +5346,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "71 wickets from 181 overs (Right-arm medium): economy 7.39, a wicket every 15.3 balls, average 18.8, best 4/16. 51% of his deliveries are dot balls, and he has 10 three-wicket hauls. He gives away 0.93 wides or no-balls per over.",
   "fielding": "30 catches and 5 run-outs in 58 matches.",
   "form": "Last 10 matches (2026-10-17 to 2026-12-19): 245 runs in 9 innings (strike rate 153.1, best 95), usually batting at 6 (middle order); 6 wickets from 29.0 overs at economy 5.41.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Played 4 tournament finals and won 4.",
   "titles": [
@@ -5440,6 +5511,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "126 wickets from 396 overs (Right-arm medium): economy 7.95, a wicket every 18.9 balls, average 25, best 4/5. 53% of his deliveries are dot balls, and he has 11 three-wicket hauls. He gives away 1.12 wides or no-balls per over.",
   "fielding": "37 catches and 13 run-outs in 143 matches.",
   "form": "Last 10 matches (2026-11-12 to 2026-12-19): 170 runs in 8 innings (strike rate 134.9, best 103), usually batting at 7 (lower order / finisher); 13 wickets from 31.0 overs at economy 7.35.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 12 matches, winning 30% of them. Teams he has led: Thunder Buddies (6 matches, won 1, 2023–2024), Unplaced Engineers (3 matches, won 0, 2026), Jai Balayya (2 matches, won 1, 2023), JAI BALAYYA (1 match, won 1, 2023). Played 5 tournament finals and won 4.",
   "titles": [
@@ -5602,6 +5674,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "134 wickets from 438 overs (Right-arm Off Break): economy 6.78, a wicket every 19.6 balls, average 22.2, best 5/7. 51% of his deliveries are dot balls, and he has 14 three-wicket hauls and 3 five-wicket hauls. He gives away 0.72 wides or no-balls per over.",
   "fielding": "24 catches and 8 run-outs in 108 matches.",
   "form": "Last 10 matches (2026-08-15 to 2026-12-19): 12 runs in 3 innings (strike rate 66.7, best 11), usually batting at 9 (lower order / finisher); 16 wickets from 39.0 overs at economy 5.28.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 4 matches, winning 0% of them. Teams he has led: Thunder Bolts (3 matches, won 0, 2024), Son Of India (1 match, won 0, 2022), Nikhil 111 (1 match, won 0, 2022).",
   "titles": [],
@@ -5748,6 +5821,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "40 wickets from 143 overs (Right-arm medium): economy 7.39, a wicket every 21.4 balls, average 26.4, best 3/15. 47% of his deliveries are dot balls, and he has 4 three-wicket hauls. He gives away 0.98 wides or no-balls per over.",
   "fielding": "4 catches, 1 stumpings and 2 run-outs in 40 matches.",
   "form": "Last 10 matches (2024-02-04 to 2026-03-08): 22 runs in 3 innings (strike rate 51.2, best 9), usually batting at 5 (middle order); 15 wickets from 49.0 overs at economy 5.98.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 1 matches, winning 0% of them. Teams he has led: CS B (1 match, won 0, 2022). Played 1 tournament final and won 1.",
   "titles": [
@@ -5895,6 +5969,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "97 wickets from 320 overs (Right-arm medium): economy 7.71, a wicket every 19.8 balls, average 25.4, best 6/49. 44% of his deliveries are dot balls, and he has 4 three-wicket hauls and 3 five-wicket hauls. He gives away 0.53 wides or no-balls per over.",
   "fielding": "13 catches and 6 run-outs in 93 matches.",
   "form": "Last 10 matches (2026-08-29 to 2026-12-19): 24 runs in 7 innings (strike rate 60, best 11), usually batting at 9 (lower order / finisher); 10 wickets from 37.3 overs at economy 7.15.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 9 matches, winning 11.1% of them. Teams he has led: Thunder Bolts (10 matches, won 2, 2023–2026). Played 1 tournament final and won 0.",
   "titles": [],
@@ -6044,6 +6119,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "102 wickets from 327 overs (Right-arm Off Break): economy 8.16, a wicket every 19.3 balls, average 26.2, best 4/27. 41% of his deliveries are dot balls, and he has 7 three-wicket hauls. He gives away 0.76 wides or no-balls per over.",
   "fielding": "72 catches and 16 run-outs in 236 matches.",
   "form": "Last 10 matches (2026-09-20 to 2026-12-05): 171 runs in 9 innings (strike rate 128.6, best 33), usually batting at 5 (middle order); 7 wickets from 30.0 overs at economy 4.87.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 15 matches, winning 46.7% of them. Teams he has led: State Street (3 matches, won 0, 2025), STATE STREET (3 matches, won 2, 2024), New Jubilee Hills (1 match, won 0, 2026), United 11 (1 match, won 1, 2026), plus 7 other teams (7 matches). Played 13 tournament finals and won 4.",
   "titles": [
@@ -6202,6 +6278,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "81 wickets from 263 overs (Right-arm medium): economy 8.13, a wicket every 19.5 balls, average 26.4, best 4/10. 46% of his deliveries are dot balls, and he has 7 three-wicket hauls. He gives away 0.83 wides or no-balls per over.",
   "fielding": "36 catches and 12 run-outs in 89 matches.",
   "form": "Last 10 matches (2026-10-11 to 2026-12-19): 32 runs in 7 innings (strike rate 88.9, best 17), usually batting at 8 (lower order / finisher); 12 wickets from 31.3 overs at economy 6.89.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 8 matches, winning 37.5% of them. Teams he has led: Nri Pgs (5 matches, won 3, 2026), NRIMC PGs (2 matches, won 0, 2026), Valerians 2016 (1 match, won 0, 2022). Played 2 tournament finals and won 0.",
   "titles": [],
@@ -6345,6 +6422,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "19 wickets from 52 overs (Right-arm medium): economy 8.83, a wicket every 16.4 balls, average 24.2, best 3/26. 37% of his deliveries are dot balls, and he has 1 three-wicket haul. He gives away 0.92 wides or no-balls per over.",
   "fielding": "0 catches, 1 stumpings and 0 run-outs in 20 matches.",
   "form": "Last 10 matches (2026-01-18 to 2026-08-01): 34 runs in 6 innings (strike rate 75.6, best 13), usually batting at 7 (lower order / finisher); 10 wickets from 27.0 overs at economy 9.81.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "No captaincy or finals on record.",
   "titles": [],
@@ -6493,6 +6571,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "54 wickets from 165 overs (Right-arm fast): economy 8.79, a wicket every 18.4 balls, average 26.9, best 4/29. 41% of his deliveries are dot balls, and he has 4 three-wicket hauls. He gives away 1.52 wides or no-balls per over.",
   "fielding": "23 catches and 13 run-outs in 190 matches.",
   "form": "Last 10 matches (2026-10-18 to 2026-12-06): 82 runs in 7 innings (strike rate 110.8, best 27), usually batting at 6 (middle order); 0 wickets from 4.4 overs at economy 7.93.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 43 matches, winning 58.1% of them. Teams he has led: Challengers-XI (24 matches, won 16, 2026), Cool Finishers (5 matches, won 4, 2023–2024), $partans (4 matches, won 1, 2024), CS Vikings (4 matches, won 2, 2023), plus 4 other teams (6 matches).",
   "titles": [],
@@ -6650,6 +6729,7 @@ window.CRIC_ANALYSIS = {
   "bowling": "69 wickets from 218 overs (Right-arm medium): economy 9, a wicket every 18.9 balls, average 28.4, best 4/5. 41% of his deliveries are dot balls, and he has 9 three-wicket hauls. He gives away 1.11 wides or no-balls per over.",
   "fielding": "7 catches and 5 run-outs in 78 matches.",
   "form": "Last 10 matches (2024-10-19 to 2026-05-01): 48 runs in 5 innings (strike rate 111.6, best 15), usually batting at 7 (lower order / finisher); 6 wickets from 20.0 overs at economy 9.5.",
+  "team_ranks": [],
   "awards": [],
   "leadership": "Captained 3 matches, winning 33.3% of them. Teams he has led: Cool Finishers (3 matches, won 1, 2023–2024).",
   "titles": [],
