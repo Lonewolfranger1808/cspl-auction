@@ -394,6 +394,12 @@
   .live::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse2 1.2s infinite}
   @keyframes pulse2{50%{opacity:.3}}
   .filters.tf button{padding:7px 12px;font-size:13px}
+  .twrap{position:relative}
+  .tarrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;padding:0;font-size:26px;line-height:1;background:var(--accent);color:#07112B;border:0;box-shadow:0 4px 16px rgba(0,0,0,.45);font-weight:800}
+  .tarrow:hover:not(:disabled){background:#FFC93C}
+  .tarrow.l{left:-14px} .tarrow.r{right:-14px}
+  .tarrow.off{opacity:0;pointer-events:none}
+  @media (max-width:640px){.tarrow{display:none}}
   .tscroll{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(290px,1fr);gap:14px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
   .tcard{scroll-snap-align:start;cursor:pointer;display:flex;flex-direction:column;gap:8px}
   .tday{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:6px}
@@ -1242,6 +1248,22 @@ function dayLabel(d, ago) {
   const dt = new Date(d + 'T00:00:00');
   return dt.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' });
 }
+function trackScroll(btn, dir) {
+  const sc = btn.parentNode.querySelector('.tscroll');
+  sc.scrollBy({ left: dir * Math.max(300, sc.clientWidth * 0.8), behavior: 'smooth' });
+}
+function trackArrows(wrap) {
+  const sc = wrap.querySelector('.tscroll'), max = sc.scrollWidth - sc.clientWidth - 2;
+  wrap.querySelector('.tarrow.l').classList.toggle('off', sc.scrollLeft <= 2);
+  wrap.querySelector('.tarrow.r').classList.toggle('off', sc.scrollLeft >= max);
+}
+// mouse wheel scrolls the tracker sideways; arrows show or hide at the ends
+document.addEventListener('wheel', e => {
+  const sc = e.target.closest?.('.tscroll'); if (!sc || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+  const max = sc.scrollWidth - sc.clientWidth;
+  if ((e.deltaY > 0 && sc.scrollLeft < max - 1) || (e.deltaY < 0 && sc.scrollLeft > 1)) { sc.scrollLeft += e.deltaY; e.preventDefault(); }
+}, { passive: false });
+new MutationObserver(() => document.querySelectorAll('.twrap').forEach(trackArrows)).observe(document.getElementById('app'), { childList: true });
 function homeTracker(H) {
   const items = (H.tracker || []).filter(t => trackFilter === 'all' || (trackFilter === 'big' && t.impact >= 40) || (trackFilter === 'won' && t.outcome === 'won') || t.role === trackFilter);
   const card = t => {
@@ -1260,7 +1282,7 @@ function homeTracker(H) {
     <div class="hhead"><div><h2>Player Tracker <span class="live">LIVE</span></h2><p>What our ${S.players.length} players have been up to, from their latest CricHeroes matches</p></div>
       <div class="filters tf"><button class="${trackFilter === 'all' ? 'active' : ''}" onclick="trackFilter='all';render()">All</button>
         ${[['big', '🔥 Big performances'], ['won', '✅ Wins'], ['Batter', '🏏 Batters'], ['Wicket-keeper', '🧤 Keepers'], ['All-rounder', '⚡ All-rounders'], ['Bowler', '🎯 Bowlers']].map(([k, l]) => `<button class="${trackFilter === k ? 'active' : ''}" onclick="trackFilter='${k}';render()">${l}</button>`).join('')}</div></div>
-    ${items.length ? `<div class="tscroll">${items.map(card).join('')}</div>` : '<div class="muted">No matches for this filter.</div>'}
+    ${items.length ? `<div class="twrap"><button class="tarrow l" onclick="trackScroll(this,-1)" aria-label="Previous">‹</button><div class="tscroll" onscroll="trackArrows(this.parentNode)">${items.map(card).join('')}</div><button class="tarrow r" onclick="trackScroll(this,1)" aria-label="Next">›</button></div>` : '<div class="muted">No matches for this filter.</div>'}
     <div class="hint">Updated ${esc(H.generated || '')}. Click a card for the full scouting report.</div>
   </section>`;
 }
