@@ -366,6 +366,63 @@
   .donut > div{width:74px;height:74px;border-radius:50%;background:var(--panel2);display:flex;flex-direction:column;align-items:center;justify-content:center}
   .donut b{font-family:var(--cd);font-size:24px;line-height:1} .donut span{font-size:8px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;text-align:center;line-height:1.2;max-width:60px}
 
+  /* ===== animation ===== */
+  @media (prefers-reduced-motion: no-preference){
+    #app.page-in > *{animation:pageIn .55s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes pageIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    /* headline lines rise out of a mask */
+    .hhero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+    .hhero h1 .ln > span{color:var(--text)} .hhero h1 .ln > span > span{color:var(--accent)}
+    .hhero h1 .ln > span{display:inline-block;animation:lineUp .8s cubic-bezier(.2,.9,.2,1) both}
+    @keyframes lineUp{from{transform:translateY(105%) skewY(4deg);opacity:0}to{transform:none;opacity:1}}
+    .hpills > *,.hcta > *{animation:popIn .5s cubic-bezier(.3,1.4,.5,1) both;animation-delay:calc(.45s + var(--d,0ms))}
+    @keyframes popIn{from{opacity:0;transform:translateY(12px) scale(.94)}to{opacity:1;transform:none}}
+    .hhero p{animation:fadeUp .7s ease both .55s}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    /* team cards fly in from both sides, VS punches in */
+    .hhero-r .hvs:first-child{animation:flyL .8s cubic-bezier(.2,.9,.2,1) both .35s}
+    .hhero-r .hvs:last-child{animation:flyR .8s cubic-bezier(.2,.9,.2,1) both .35s}
+    @keyframes flyL{from{opacity:0;transform:translateX(-60px) rotate(-6deg)}to{opacity:1;transform:none}}
+    @keyframes flyR{from{opacity:0;transform:translateX(60px) rotate(6deg)}to{opacity:1;transform:none}}
+    .hhero-r em{animation:vsIn .6s cubic-bezier(.3,1.8,.5,1) both .9s,vsGlow 2.4s ease-in-out infinite 1.6s}
+    @keyframes vsIn{from{opacity:0;transform:scale(2.4)}to{opacity:1;transform:scale(1)}}
+    @keyframes vsGlow{50%{text-shadow:0 0 22px rgba(245,184,32,.85)}}
+    /* slow zoom on the ground photo */
+    .hhero{background-size:auto,110% auto,auto;animation:kenBurns 22s ease-in-out infinite alternate}
+    @keyframes kenBurns{from{background-position:0 0,50% 30%,0 0;background-size:auto,110% auto,auto}to{background-position:0 0,50% 45%,0 0;background-size:auto,124% auto,auto}}
+    /* scroll reveal */
+    .rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0ms)}
+    .rv.in{opacity:1;transform:none}
+    .hstats.rv > *{opacity:0;transform:translateY(20px) scale(.97);transition:all .6s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0ms)}
+    .hstats.rv.in > *{opacity:1;transform:none}
+    /* gold line sweeps in under section titles */
+    .hhead{position:relative}
+    .rv .hhead::after,.hsec.rv .hhead::after{content:"";position:absolute;left:14px;bottom:-6px;height:2px;width:0;background:var(--accent);transition:width .9s cubic-bezier(.2,.8,.2,1) .2s}
+    .rv.in .hhead::after,.hsec.rv.in .hhead::after{width:120px}
+    /* tilt + light sheen */
+    .pcard.tile,.hvs,.hteam{transition:transform .25s ease-out,box-shadow .25s;transform-style:preserve-3d;will-change:transform}
+    .tilting{box-shadow:0 18px 40px -14px rgba(0,0,0,.7),0 0 0 1px var(--accent)}
+    .pcard.tile.tilting::after,.hvs.tilting::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+      background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.16),transparent 55%)}
+    .hvs{position:relative}
+    /* buttons: shine sweep */
+    button.primary{position:relative;overflow:hidden}
+    button.primary::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .6s}
+    button.primary:hover::after{left:120%}
+    /* live dot already pulses; tracker cards lift */
+    .tcard .tbody{transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .25s,box-shadow .25s}
+    .tcard:hover .tbody{box-shadow:0 14px 30px -14px rgba(245,184,32,.45)}
+  }
+  /* news ticker */
+  .ticker{display:flex;align-items:stretch;background:var(--accent);color:#07112B;border-radius:12px;overflow:hidden;font-weight:700;font-size:14px}
+  .tk-lbl{background:#07112B;color:var(--accent);padding:10px 14px;font-family:var(--cd);font-weight:800;letter-spacing:2px;display:flex;align-items:center;flex-shrink:0}
+  .tk-track{overflow:hidden;flex:1;display:flex;align-items:center;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+  .tk-move{display:flex;gap:40px;white-space:nowrap;padding-left:20px;animation:ticker 70s linear infinite}
+  .ticker:hover .tk-move{animation-play-state:paused}
+  .tk-item{flex-shrink:0}
+  @keyframes ticker{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion: reduce){.tk-move{animation:none;overflow-x:auto}}
+
   /* home page */
   .home{max-width:1400px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
   .hhero{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center;padding:48px 40px;border-radius:24px;overflow:hidden;border:1px solid var(--line);
@@ -862,7 +919,56 @@ function render() {
   const views = { home: viewHome, auction: viewAuction, cards: viewCards, teams: viewTeams, players: viewPlayers, setup: viewSetup };
   app.innerHTML = (views[view] || viewSetup)();
   tick();
+  if (view !== render.lastView) { render.lastView = view; animateView(app); } // animate page changes only, not every bid
 }
+
+/* ---------- animation (no libraries; switched off for "reduce motion" users) ---------- */
+const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let revealObs = null;
+function animateView(app) {
+  if (REDUCE) return;
+  app.classList.remove('page-in'); void app.offsetWidth; app.classList.add('page-in');
+  // hero headline: each line rises in, one after the other
+  app.querySelectorAll('.hhero h1').forEach(h => {
+    if (h.dataset.split) return; h.dataset.split = 1;
+    h.innerHTML = h.innerHTML.split(/<br\s*\/?>/i).map((ln, i) => `<span class="ln"><span style="animation-delay:${0.15 + i * 0.14}s">${ln}</span></span>`).join('');
+  });
+  // stagger children of grids
+  app.querySelectorAll('.hstats,.hteams,.hleads,.cardgrid,.hpills,.hcta,.rnums').forEach(g =>
+    [...g.children].forEach((c, i) => c.style.setProperty('--d', `${Math.min(i, 14) * 60}ms`)));
+  // reveal on scroll
+  revealObs?.disconnect();
+  revealObs = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in'); revealObs.unobserve(e.target);
+    e.target.querySelectorAll('[data-count]').forEach(countUp);
+  }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  app.querySelectorAll('.hstats,.hsec,.hteam,.hlb,.hauction,.cardgrid > *,.rbox').forEach(el => { el.classList.add('rv'); revealObs.observe(el); });
+  // numbers count up from 0
+  app.querySelectorAll('.hstats b,.hteam-nums b,.lead em,.rnums b').forEach(b => {
+    const txt = b.textContent.trim(), m = txt.match(/^([\d,]+)(.*)$/);
+    if (m && !b.dataset.count) { b.dataset.count = m[1].replace(/,/g, ''); b.dataset.suffix = m[2]; b.textContent = '0' + m[2]; }
+  });
+  app.querySelectorAll('.hhero [data-count]').forEach(countUp);
+}
+function countUp(b) {
+  if (b.dataset.done) return; b.dataset.done = 1;
+  const end = +b.dataset.count, suf = b.dataset.suffix || '', t0 = performance.now(), dur = Math.min(1600, 500 + end / 8);
+  const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    b.textContent = Math.round(end * e).toLocaleString('en-IN') + suf; if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+// 3D tilt on player cards and team cards
+document.addEventListener('pointermove', e => {
+  if (REDUCE || e.pointerType !== 'mouse') return;
+  const c = e.target.closest?.('.pcard.tile,.hvs,.hteam'); 
+  document.querySelectorAll('.tilting').forEach(x => { if (x !== c) { x.classList.remove('tilting'); x.style.transform = ''; } });
+  if (!c) return;
+  const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+  const amt = c.classList.contains('hteam') ? 3 : 8;
+  c.classList.add('tilting'); c.style.transform = `perspective(900px) rotateY(${x * amt}deg) rotateX(${-y * amt}deg) translateY(-4px)`;
+  c.style.setProperty('--gx', `${(x + 0.5) * 100}%`); c.style.setProperty('--gy', `${(y + 0.5) * 100}%`);
+});
 
 /* ---------- photos ----------
    A player's photo is the Photo URL from Setup if given, otherwise
@@ -1333,6 +1439,7 @@ function viewHome() {
       </div>
       <div class="hhero-r">${S.teams.map((T0, i) => `<div class="hvs" style="--c:${esc(T0.color)}">${logo(T0, 'hvlogo')}<b>${esc(T0.name)}</b></div>`).join('<em>VS</em>')}</div>
     </section>
+    ${(H.tracker || []).length ? `<div class="ticker"><span class="tk-lbl">LATEST</span><div class="tk-track"><div class="tk-move">${[0, 1].map(() => H.tracker.slice(0, 14).map(t => `<span class="tk-item">🏏 ${esc(t.headline)}</span>`).join("")).join("")}</div></div></div>` : ""}
     <section class="hstats">
       <div><b>${f(T.matches)}</b><span>Matches played by our players</span></div>
       <div><b>${f(T.runs)}</b><span>Runs scored</span></div>
